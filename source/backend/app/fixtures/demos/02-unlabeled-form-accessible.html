@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo 2 — Unlabeled sign-up form (accessible variant)</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: #1b2430;
+        background: #ffffff;
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 34rem;
+        margin: 0 auto;
+        padding: 2rem 1.5rem 3rem;
+      }
+      form {
+        border: 1px solid #dde1e7;
+        border-radius: 12px;
+        padding: 1.25rem;
+        margin-top: 1.25rem;
+        display: grid;
+        gap: 1rem;
+      }
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 0.25rem;
+      }
+      input,
+      select {
+        font: inherit;
+        padding: 0.5rem 0.6rem;
+        border: 1px solid #9aa3ad;
+        border-radius: 8px;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      button {
+        font: inherit;
+        font-weight: 600;
+        padding: 0.6rem 1rem;
+        border: 0;
+        border-radius: 8px;
+        background: #0b5cad;
+        color: #ffffff;
+        justify-self: start;
+      }
+      .hint {
+        color: #4a515a;
+        font-size: 0.9rem;
+      }
+      a {
+        color: #0b5cad;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Join the accessibility newsletter</h1>
+      <p class="hint">
+        One short email a month about the fixes that actually shipped. Every field in
+        this variant has a visible label, so a screen reader announces its name.
+      </p>
+
+      <form action="#" method="get">
+        <div>
+          <label for="member-name">Your name</label>
+          <input id="member-name" name="name" type="text" autocomplete="name" />
+        </div>
+        <div>
+          <label for="member-email">Email address</label>
+          <input id="member-email" name="email" type="email" autocomplete="email" />
+        </div>
+        <div>
+          <label for="member-team">Team or organisation</label>
+          <input id="member-team" name="team" type="text" />
+        </div>
+        <div>
+          <label for="frequency">How often</label>
+          <select id="frequency" name="frequency">
+            <option value="monthly">Monthly</option>
+            <option value="quarterly">Quarterly</option>
+          </select>
+        </div>
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <p><a href="#privacy">How we handle your address</a></p>
+    </main>
+  </body>
+</html>

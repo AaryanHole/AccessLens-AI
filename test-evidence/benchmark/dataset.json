@@ -1,0 +1,822 @@
+{
+  "version": 2,
+  "name": "AccessLens independent accuracy benchmark",
+  "description": "Hand-labelled HTML fixtures with ground truth written from WCAG 2.1, HTML and ARIA requirements. Ground truth is authored independently of axe-core output. Each fixture is a controlled local page; no live website is contacted.",
+  "default_ruleset": "wcag2a,wcag2aa,wcag21a,wcag21aa,best-practice",
+  "notes": "v2 expands the v1 fixture set from 12 to 50 cases. Existing v1 labels are unchanged. New labels are independently authored. Two candidate unlabelled axe findings from the v1 run are included as labelled checks only after confirmation: aria/listbox-bad-child aria-input-field-name and dialogs/hidden-overlay aria-hidden-focus incomplete.",
+  "cases": [
+    {
+      "id": "buttons",
+      "title": "Accessible and inaccessible buttons",
+      "category": "buttons",
+      "file": "buttons.html",
+      "description": "Button and input-button names from text, aria-label, aria-labelledby, title, SVG-only content and empty controls.",
+      "notes": "title is the last-resort accessible name in the accname computation, so btn-title is compliant even though a visible label is better. An empty submit value removes the browser's default label and leaves no name.",
+      "checks": [
+        {"rule_id": "button-name", "node": "btn-text", "expected": "pass", "evidence": "Visible text 'Save changes' gives the button an accessible name (WCAG 4.1.2, accname)."},
+        {"rule_id": "button-name", "node": "btn-aria-label", "expected": "pass", "evidence": "aria-label='Close dialog' gives the button a name; the SVG is aria-hidden and contributes nothing."},
+        {"rule_id": "button-name", "node": "btn-icon-only", "expected": "violation", "evidence": "The only content is a hidden SVG and there is no aria-label, title or labelledby: no accessible name exists (WCAG 4.1.2)."},
+        {"rule_id": "button-name", "node": "btn-empty", "expected": "violation", "evidence": "The button has no text, no aria-label, no labelledby and no title: no accessible name (WCAG 4.1.2)."},
+        {"rule_id": "button-name", "node": "btn-title", "expected": "pass", "evidence": "title='Print report' is a valid fallback name in the accessible name computation."},
+        {"rule_id": "button-name", "node": "btn-aria-labelledby", "expected": "pass", "evidence": "aria-labelledby points to the existing span with text 'Save draft'."},
+        {"rule_id": "input-button-name", "node": "inp-submit-empty", "expected": "violation", "evidence": "A submit input with value='' has no accessible name (WCAG 4.1.2)."},
+        {"rule_id": "input-button-name", "node": "inp-button-aria", "expected": "pass", "evidence": "aria-label='Refresh results' names the input button."},
+        {"rule_id": "input-button-name", "node": "inp-submit-value", "expected": "pass", "evidence": "value='Send' is the accessible name of the submit input."}
+      ],
+      "repairs": [
+        {"rule_id": "button-name", "node": "btn-icon-only", "expectation": "resolve", "mode": "minimal", "note": "First button-name node in document order; the offline provider should add a name to this button."},
+        {"rule_id": "input-button-name", "node": "inp-submit-empty", "expectation": "resolve", "mode": "minimal", "note": "Only input-button-name node in the fixture."}
+      ]
+    },
+    {
+      "id": "names_aria",
+      "title": "Accessible-name computation and name-in-label",
+      "category": "accessible-name",
+      "file": "names_aria.html",
+      "description": "Link names from text, SVG-only content, aria-label and aria-labelledby; WCAG 2.5.3 name-in-label matching; a named link in Spanish.",
+      "notes": "WCAG 2.5.3 requires that the accessible name contains the visible label text. 'Delete' is visible while the name is 'Remove', so voice-control users cannot say what they see.",
+      "checks": [
+        {"rule_id": "link-name", "node": "link-text", "expected": "pass", "evidence": "Link text 'Documentation' is the accessible name."},
+        {"rule_id": "link-name", "node": "link-empty", "expected": "violation", "evidence": "The anchor contains only an aria-hidden SVG and has no aria-label or labelledby: no accessible name (WCAG 4.1.2)."},
+        {"rule_id": "link-name", "node": "link-aria", "expected": "pass", "evidence": "aria-label='Pricing plans' gives the link a name."},
+        {"rule_id": "link-name", "node": "link-aria-labelledby", "expected": "pass", "evidence": "aria-labelledby points to existing text 'Release changelog'."},
+        {"rule_id": "link-name", "node": "link-lang-es", "expected": "pass", "evidence": "Visible text 'Ayuda' names the link; the link language is declared as es."},
+        {"rule_id": "valid-lang", "node": "link-lang-es", "expected": "pass", "evidence": "lang='es' is a valid BCP 47 language tag."},
+        {"rule_id": "label-content-name-mismatch", "node": "btn-name-mismatch", "expected": "violation", "evidence": "Visible text 'Delete' is not contained in the accessible name 'Remove' (WCAG 2.5.3)."},
+        {"rule_id": "button-name", "node": "btn-name-mismatch", "expected": "pass", "evidence": "The button has a non-empty accessible name ('Remove')."},
+        {"rule_id": "label-content-name-mismatch", "node": "btn-name-match", "expected": "pass", "evidence": "Accessible name 'Save draft' equals the visible text."},
+        {"rule_id": "label-content-name-mismatch", "node": "btn-name-contains", "expected": "pass", "evidence": "Visible text 'Search' is contained in the accessible name 'Search products'."},
+        {"rule_id": "label-content-name-mismatch", "node": "link-lang-es", "expected": "pass", "evidence": "Visible text 'Ayuda' is contained in the accessible name 'Ayuda en español'."}
+      ],
+      "repairs": [
+        {"rule_id": "link-name", "node": "link-empty", "expectation": "resolve", "mode": "minimal", "note": "Only link-name violation in the fixture."},
+        {"rule_id": "label-content-name-mismatch", "node": "btn-name-mismatch", "expectation": "resolve", "mode": "minimal", "note": "The provider must read the visible text from the full element, not a truncated snippet."}
+      ]
+    },
+    {
+      "id": "images",
+      "title": "Image alternative text",
+      "category": "images",
+      "file": "images.html",
+      "description": "Meaningful alt text, missing alt, decorative empty alt, presentation role, and an image named only through ARIA.",
+      "notes": "img-aria-label is treated as an ambiguous case: ARIA can give the image role and a name, while HTML validation still expects an alt attribute. The benchmark reports what the scanner does with it but does not count it as a confirmed pass or violation either way.",
+      "checks": [
+        {"rule_id": "image-alt", "node": "img-alt", "expected": "pass", "evidence": "alt='Quarterly sales bar chart' is a text alternative (WCAG 1.1.1)."},
+        {"rule_id": "image-alt", "node": "img-no-alt", "expected": "violation", "evidence": "The img has no alt attribute and no role that removes it from the accessibility tree (WCAG 1.1.1)."},
+        {"rule_id": "image-alt", "node": "img-decorative", "expected": "pass", "evidence": "alt='' marks a decorative image, which is valid (WCAG 1.1.1)."},
+        {"rule_id": "image-alt", "node": "img-presentation", "expected": "pass", "evidence": "role='presentation' with empty alt removes the image from the accessibility tree."},
+        {"rule_id": "image-alt", "node": "img-aria-label", "expected": "ambiguous", "evidence": "role='img' with aria-label gives an accessible name, but the HTML alt attribute is still missing. Automated tools may report either a violation or a pass; manual review decides."}
+      ],
+      "repairs": [
+        {"rule_id": "image-alt", "node": "img-no-alt", "expectation": "resolve", "mode": "minimal", "note": "Only image-alt violation in the fixture."}
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Form labels and validation",
+      "category": "forms",
+      "file": "forms.html",
+      "description": "Explicit labels, missing labels, placeholder-only fields, aria-label, textarea and select naming, invalid ARIA validation state, and duplicate labels.",
+      "notes": "A placeholder is not a label because it disappears when typing and is often not announced as the field's name (WCAG 3.3.2, 4.1.2). Two label elements for one control fail axe's form-field-multiple-labels rule (WCAG 3.3.2).",
+      "checks": [
+        {"rule_id": "label", "node": "inp-email", "expected": "pass", "evidence": "A label with for='inp-email' names the input."},
+        {"rule_id": "label", "node": "inp-unlabeled", "expected": "violation", "evidence": "No label, aria-label, aria-labelledby or title gives the input a name (WCAG 4.1.2)."},
+        {"rule_id": "label", "node": "inp-placeholder", "expected": "violation", "evidence": "placeholder='Search' is not a programmatic label (WCAG 3.3.2, 4.1.2)."},
+        {"rule_id": "label", "node": "inp-aria-label", "expected": "pass", "evidence": "aria-label='Phone number' names the input."},
+        {"rule_id": "label", "node": "ta-unlabeled", "expected": "violation", "evidence": "The textarea has no label or accessible name."},
+        {"rule_id": "label", "node": "inp-two-labels", "expected": "pass", "evidence": "The input is associated with label elements, so it has a name."},
+        {"rule_id": "select-name", "node": "sel-unlabeled", "expected": "violation", "evidence": "The select has no label, aria-label, aria-labelledby or title (WCAG 4.1.2)."},
+        {"rule_id": "select-name", "node": "sel-labeled", "expected": "pass", "evidence": "A label with for='sel-labeled' names the select."},
+        {"rule_id": "aria-valid-attr-value", "node": "inp-invalid-aria", "expected": "violation", "evidence": "aria-invalid='maybe' is not one of the allowed values (true, false, grammar, spelling)."},
+        {"rule_id": "form-field-multiple-labels", "node": "inp-two-labels", "expected": "violation", "evidence": "Two different label elements ('Nickname' and 'Handle') point at the same control (WCAG 3.3.2)."}
+      ],
+      "repairs": [
+        {"rule_id": "label", "node": "inp-unlabeled", "expectation": "resolve", "mode": "minimal", "note": "First label node in document order."},
+        {"rule_id": "select-name", "node": "sel-unlabeled", "expectation": "resolve", "mode": "minimal", "note": "Only select-name violation in the fixture."}
+      ]
+    },
+    {
+      "id": "headings",
+      "title": "Heading hierarchy",
+      "category": "headings",
+      "file": "headings.html",
+      "description": "Correct outline, a skipped level, a level decrease, an empty heading, and a role=heading with an explicit aria-level.",
+      "notes": "Going from h4 to h3 is a decrease and is allowed; only skipped levels when going deeper fail heading-order. The empty h2 still exists in the outline and fails empty-heading.",
+      "checks": [
+        {"rule_id": "heading-order", "node": "h1", "expected": "pass", "evidence": "The first heading is level 1."},
+        {"rule_id": "heading-order", "node": "h2", "expected": "pass", "evidence": "Level 2 follows level 1 (one step deeper is allowed)."},
+        {"rule_id": "heading-order", "node": "h4-skip", "expected": "violation", "evidence": "Level 4 follows level 2, skipping level 3."},
+        {"rule_id": "heading-order", "node": "h3-fixes", "expected": "pass", "evidence": "Level 3 follows level 4: moving to a higher level is allowed."},
+        {"rule_id": "heading-order", "node": "h2-empty", "expected": "pass", "evidence": "Level 2 follows level 3: moving up is allowed."},
+        {"rule_id": "heading-order", "node": "role-heading", "expected": "pass", "evidence": "role='heading' with aria-level='2' is level 2 after level 2."},
+        {"rule_id": "heading-order", "node": "h3-details", "expected": "pass", "evidence": "Level 3 follows level 2: one step deeper is allowed."},
+        {"rule_id": "empty-heading", "node": "h2-empty", "expected": "violation", "evidence": "The h2 element has no text content."},
+        {"rule_id": "empty-heading", "node": "h1", "expected": "pass", "evidence": "The h1 has text 'Release notes'."},
+        {"rule_id": "empty-heading", "node": "h4-skip", "expected": "pass", "evidence": "The h4 has text 'Breaking changes'."},
+        {"rule_id": "empty-heading", "node": "h3-fixes", "expected": "pass", "evidence": "The h3 has text 'Fixes'."},
+        {"rule_id": "empty-heading", "node": "role-heading", "expected": "pass", "evidence": "The role=heading element has text 'Summary'."},
+        {"rule_id": "page-has-heading-one", "node": "html", "expected": "pass", "evidence": "The document contains an h1 element."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "keyboard",
+      "title": "Keyboard navigation and focus management",
+      "category": "keyboard",
+      "file": "keyboard.html",
+      "description": "Positive, zero and negative tabindex values, a skip link, and a button nested inside a link.",
+      "notes": "The positive tabindex breaks focus order; tabindex=0 and tabindex=-1 are allowed by the tabindex rule. A button inside a link creates two interactive controls for one gesture (WCAG 4.1.2).",
+      "checks": [
+        {"rule_id": "tabindex", "node": "btn-tabindex", "expected": "violation", "evidence": "tabindex='3' is positive and moves the button ahead of the document order."},
+        {"rule_id": "tabindex", "node": "btn-tabindex-zero", "expected": "pass", "evidence": "tabindex='0' keeps the element in natural tab order."},
+        {"rule_id": "tabindex", "node": "btn-tabindex-neg", "expected": "pass", "evidence": "tabindex='-1' removes the element from tab order without changing the order of other elements."},
+        {"rule_id": "nested-interactive", "node": "link-nested-button", "expected": "violation", "evidence": "The link has an interactive role and contains a focusable button descendant."},
+        {"rule_id": "button-name", "node": "btn-in-link", "expected": "pass", "evidence": "The nested button has visible text 'Open menu'."},
+        {"rule_id": "link-name", "node": "link-nested-button", "expected": "pass", "evidence": "The link gets its name from the button text 'Open menu'."}
+      ],
+      "repairs": [
+        {"rule_id": "tabindex", "node": "btn-tabindex", "expectation": "resolve", "mode": "minimal", "note": "Only tabindex violation in the fixture."}
+      ]
+    },
+    {
+      "id": "contrast",
+      "title": "Colour contrast thresholds",
+      "category": "colour-contrast",
+      "file": "contrast.html",
+      "description": "Low contrast normal text, high contrast text, mid grey large text, mid grey small text, and text over a background image.",
+      "notes": "WCAG 1.4.3 requires 4.5:1 for normal text and 3:1 for large text (24px regular, or 18.66px bold). #808080 on white is about 3.95:1, so it passes at 24px and fails at 14px. Text over a background image is an ambiguous case: the rendered backdrop cannot be measured reliably by an automated rule.",
+      "checks": [
+        {"rule_id": "color-contrast", "node": "p-low", "expected": "violation", "evidence": "#cccccc on #ffffff is about 1.6:1, below 4.5:1 for 16px normal text (WCAG 1.4.3)."},
+        {"rule_id": "color-contrast", "node": "p-pass", "expected": "pass", "evidence": "#111111 on #ffffff is far above 4.5:1."},
+        {"rule_id": "color-contrast", "node": "p-large-pass", "expected": "pass", "evidence": "#808080 on #ffffff is about 3.95:1; at 24px regular text the threshold is 3:1."},
+        {"rule_id": "color-contrast", "node": "p-small-fail", "expected": "violation", "evidence": "#808080 on #ffffff is about 3.95:1, below 4.5:1 for 14px normal text."},
+        {"rule_id": "color-contrast", "node": "p-over-image", "expected": "ambiguous", "evidence": "The text sits over a background image; the contrast depends on the image pixels and cannot be computed from CSS alone. A tool may report incomplete or a violation; a manual check is required."}
+      ],
+      "repairs": [
+        {"rule_id": "color-contrast", "node": "p-low", "expectation": "resolve", "mode": "minimal", "note": "One issue has two failing nodes (p-low and p-small-fail); the CSS patch should cover both selectors."}
+      ]
+    },
+    {
+      "id": "aria",
+      "title": "ARIA attributes, values and relationships",
+      "category": "aria",
+      "file": "aria.html",
+      "description": "Required ARIA attributes, disallowed attributes, invalid values, broken ID references, invalid roles, required children, required parents and a misspelled ARIA attribute.",
+      "notes": "role=checkbox requires aria-checked; aria-checked is not allowed on role=button; aria-pressed accepts true/false/mixed; aria-labelledby must reference an existing id; role=banana is not a valid token; listbox requires option children; option requires a listbox parent; aria-lable is not an ARIA attribute.",
+      "checks": [
+        {"rule_id": "aria-required-attr", "node": "cb-no-checked", "expected": "violation", "evidence": "role='checkbox' requires aria-checked, which is missing."},
+        {"rule_id": "aria-required-attr", "node": "cb-valid", "expected": "pass", "evidence": "The checkbox has aria-checked='false'."},
+        {"rule_id": "aria-allowed-attr", "node": "cb-valid", "expected": "pass", "evidence": "aria-checked is allowed on role=checkbox."},
+        {"rule_id": "aria-allowed-attr", "node": "btn-bad-aria", "expected": "violation", "evidence": "aria-checked is not a supported attribute of role=button."},
+        {"rule_id": "aria-valid-attr-value", "node": "btn-bad-value", "expected": "violation", "evidence": "aria-pressed='notabool' is not a valid value (true, false or mixed)."},
+        {"rule_id": "aria-valid-attr-value", "node": "btn-broken-ref", "expected": "violation", "evidence": "aria-labelledby references id 'no-such-id', which does not exist."},
+        {"rule_id": "button-name", "node": "btn-broken-ref", "expected": "pass", "evidence": "The button has visible text '?', so it still has an accessible name."},
+        {"rule_id": "aria-roles", "node": "bad-role", "expected": "violation", "evidence": "role='banana' is not a valid ARIA role."},
+        {"rule_id": "aria-required-children", "node": "listbox-bad-child", "expected": "violation", "evidence": "role='listbox' requires own option or group children; its child has role='button'."},
+        {"rule_id": "aria-required-parent", "node": "option-orphan", "expected": "violation", "evidence": "role='option' must be owned by a listbox or group; it has no such parent."},
+        {"rule_id": "aria-valid-attr", "node": "btn-typo-aria", "expected": "violation", "evidence": "aria-lable is not a valid ARIA attribute (typo for aria-label)."},
+        {"rule_id": "button-name", "node": "btn-typo-aria", "expected": "pass", "evidence": "The button has visible text 'Save'."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "dialogs",
+      "title": "Dialogs and dynamic content",
+      "category": "dialogs",
+      "file": "dialogs.html",
+      "description": "Unnamed and named dialogs, a live region, focusable content inside aria-hidden, and content hidden with the hidden attribute.",
+      "notes": "A dialog needs an accessible name. Elements hidden with the hidden attribute are removed from the accessibility tree and keyboard order, so their controls are not a violation. A focusable button inside an aria-hidden container is a violation: keyboard and screen-reader users reach a control that assistive technology cannot describe.",
+      "checks": [
+        {"rule_id": "aria-dialog-name", "node": "dialog-no-name", "expected": "violation", "evidence": "role='dialog' has no aria-label, aria-labelledby or title."},
+        {"rule_id": "aria-dialog-name", "node": "dialog-named", "expected": "pass", "evidence": "aria-labelledby='dlg-title' names the dialog from its h2."},
+        {"rule_id": "aria-dialog-name", "node": "dialog-aria-label", "expected": "pass", "evidence": "aria-label='Confirmation' names the dialog."},
+        {"rule_id": "aria-hidden-focus", "node": "btn-in-hidden", "expected": "violation", "evidence": "The focusable button is inside an aria-hidden='true' container."},
+        {"rule_id": "aria-hidden-focus", "node": "btn-in-hidden-attr", "expected": "pass", "evidence": "The button is inside an element with the hidden attribute, which removes it from the accessibility tree and tab order."},
+        {"rule_id": "aria-allowed-attr", "node": "live-region", "expected": "pass", "evidence": "aria-live is a global ARIA attribute and is allowed on a generic container."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "multilingual",
+      "title": "Multilingual pages",
+      "category": "multilingual",
+      "file": "multilingual.html",
+      "description": "Valid page language, valid region language tags (fr, zh-Hans), and an invalid language tag (en_US).",
+      "notes": "BCP 47 uses hyphens, not underscores: en_US is invalid. zh-Hans is a valid script-subtag form. The missing-language fixture is a separate case so its html-has-lang violation is isolated.",
+      "checks": [
+        {"rule_id": "html-has-lang", "node": "html", "expected": "pass", "evidence": "The html element has lang='en'."},
+        {"rule_id": "html-lang-valid", "node": "html", "expected": "pass", "evidence": "lang='en' is a valid BCP 47 language tag."},
+        {"rule_id": "valid-lang", "node": "p-lang-fr", "expected": "pass", "evidence": "lang='fr' is valid BCP 47."},
+        {"rule_id": "valid-lang", "node": "p-lang-zh", "expected": "pass", "evidence": "lang='zh-Hans' is valid BCP 47."},
+        {"rule_id": "valid-lang", "node": "p-lang-invalid", "expected": "violation", "evidence": "lang='en_US' uses an underscore; BCP 47 requires a hyphen (en-US)."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "multilingual_missing_lang",
+      "title": "Page without a language declaration",
+      "category": "multilingual",
+      "file": "multilingual_missing_lang.html",
+      "description": "A complete, otherwise accessible page whose html element has no lang attribute.",
+      "notes": "The repair requires a language the user confirms; the benchmark supplies the authored language 'en' as the confirmed language tag.",
+      "checks": [
+        {"rule_id": "html-has-lang", "node": "html", "expected": "violation", "evidence": "The html element has no lang attribute (WCAG 3.1.1)."}
+      ],
+      "repairs": [
+        {"rule_id": "html-has-lang", "node": "html", "expectation": "resolve", "mode": "minimal", "language_tag": "en", "note": "The page is written in English; the benchmark confirms 'en' as the page language."}
+      ]
+    },
+    {
+      "id": "components",
+      "title": "Complex interactive components",
+      "category": "components",
+      "file": "components.html",
+      "description": "A valid tablist, accordion, carousel region and menu, plus a tablist with a non-tab child, an orphan tab and a heading with role=button.",
+      "notes": "Tabs need tab children and a tablist parent; role=button is not allowed on an h3 element.",
+      "checks": [
+        {"rule_id": "aria-required-children", "node": "tablist-ok", "expected": "pass", "evidence": "The tablist's direct children both have role='tab'."},
+        {"rule_id": "aria-required-parent", "node": "tab-1", "expected": "pass", "evidence": "role='tab' has a parent with role='tablist'."},
+        {"rule_id": "aria-required-parent", "node": "tab-2", "expected": "pass", "evidence": "role='tab' has a parent with role='tablist'."},
+        {"rule_id": "aria-valid-attr-value", "node": "tab-1", "expected": "pass", "evidence": "aria-controls references the existing panel-1 element."},
+        {"rule_id": "aria-valid-attr-value", "node": "tab-2", "expected": "pass", "evidence": "aria-controls references the existing panel-2 element."},
+        {"rule_id": "aria-required-children", "node": "menu", "expected": "pass", "evidence": "The menu's children both have role='menuitem'."},
+        {"rule_id": "aria-required-children", "node": "tablist-bad", "expected": "violation", "evidence": "The tablist's only child is a plain button with implicit role button, not role tab."},
+        {"rule_id": "aria-required-parent", "node": "tab-orphan", "expected": "violation", "evidence": "role='tab' is not inside a tablist."},
+        {"rule_id": "aria-allowed-role", "node": "heading-role-button", "expected": "violation", "evidence": "role='button' is not an allowed role for an h3 element."},
+        {"rule_id": "tabindex", "node": "heading-role-button", "expected": "pass", "evidence": "tabindex='0' keeps natural focus order."},
+        {"rule_id": "heading-order", "node": "heading-role-button", "expected": "pass", "evidence": "The h3 follows an h2; one level deeper is allowed."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "buttons_icon_toggle",
+      "title": "Icon buttons and toggle buttons",
+      "category": "buttons",
+      "file": "buttons_icon_toggle.html",
+      "description": "An icon button with an accessible name from aria-labelledby to a hidden span, a toggle button using aria-pressed, and a button whose only visible content is a meaningful SVG with no text alternative.",
+      "notes": "aria-labelledby can name a control from visible or hidden text. aria-pressed makes a toggle button's state announced. A visible SVG with no text and no aria-label is still a bare button from the name rule.",
+      "checks": [
+        {"rule_id": "button-name", "node": "btn-labelledby-hidden", "expected": "pass", "evidence": "aria-labelledby points to a span with text 'Search'."},
+        {"rule_id": "button-name", "node": "btn-toggle", "expected": "pass", "evidence": "The toggle button has visible text 'Show filters' and aria-pressed='false'."},
+        {"rule_id": "button-name", "node": "btn-svg-only", "expected": "violation", "evidence": "The only content is a visible SVG with no text and no aria-label, so the button has no accessible name (WCAG 4.1.2)."}
+      ],
+      "repairs": [
+        {"rule_id": "button-name", "node": "btn-svg-only", "expectation": "resolve", "mode": "minimal", "note": "Only button-name violation in the fixture."}
+      ]
+    },
+    {
+      "id": "names_aria_labelledby_chain",
+      "title": "aria-labelledby chains and multiple anchors",
+      "category": "accessible-name",
+      "file": "names_aria_labelledby_chain.html",
+      "description": "aria-labelledby referencing two anchors, a label built from a hidden span, and a control whose aria-labelledby points to a non-empty visible heading.",
+      "notes": "aria-labelledby may reference multiple ids in document order. Hidden text can still contribute to the accessible name.",
+      "checks": [
+        {"rule_id": "button-name", "node": "btn-multi-labelledby", "expected": "pass", "evidence": "aria-labelledby references two existing spans; the accessible name is built from both."},
+        {"rule_id": "link-name", "node": "link-labelledby-hidden", "expected": "pass", "evidence": "aria-labelledby points to a hidden span with text 'Dashboard'."},
+        {"rule_id": "button-name", "node": "btn-labelledby-heading", "expected": "pass", "evidence": "aria-labelledby points to the visible h3 with text 'Recent orders'."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "names_aria_label_content_substring",
+      "title": "Name-in-label substring edge cases",
+      "category": "accessible-name",
+      "file": "names_aria_label_content_substring.html",
+      "description": "A visible label that is a substring of the accessible name, an accessible name that is a substring of the visible text, and a case where neither contains the other.",
+      "notes": "WCAG 2.5.3 requires the accessible name to contain the visible label text. The reverse is not required.",
+      "checks": [
+        {"rule_id": "label-content-name-mismatch", "node": "btn-substring-ok", "expected": "pass", "evidence": "Visible text 'Save' is contained in the accessible name 'Save changes now'."},
+        {"rule_id": "label-content-name-mismatch", "node": "btn-reverse-fail", "expected": "violation", "evidence": "The accessible name 'Order' is not contained in the visible text 'Order summary', and the visible text is not contained in the name."},
+        {"rule_id": "label-content-name-mismatch", "node": "btn-disjoint-fail", "expected": "violation", "evidence": "Visible text 'Delete' does not appear in the accessible name 'Remove item'."}
+      ],
+      "repairs": [
+        {"rule_id": "label-content-name-mismatch", "node": "btn-reverse-fail", "expectation": "resolve", "mode": "minimal", "note": "The visible text does not contain the name and the name does not contain the visible text, so the fix should make the name contain the visible text."}
+      ]
+    },
+    {
+      "id": "images_svg_and_longdesc",
+      "title": "SVG images and long descriptions",
+      "category": "images",
+      "file": "images_svg_and_longdesc.html",
+      "description": "An SVG with title and desc, an informative img with aria-describedby, an image inside a link, and an image button.",
+      "notes": "SVG title/desc can provide a name and description. aria-describedby supplements alt text. An image inside a link must still make the link's purpose clear.",
+      "checks": [
+        {"rule_id": "image-alt", "node": "svg-titled", "expected": "pass", "evidence": "The SVG has a title element that names it."},
+        {"rule_id": "image-alt", "node": "img-describedby", "expected": "pass", "evidence": "The img has a short alt and an aria-describedby that points to a longer description."},
+        {"rule_id": "link-name", "node": "link-with-image", "expected": "violation", "evidence": "The link contains only an image with no alt and no aria-label or labelledby, so the link has no accessible name (WCAG 4.1.2)."},
+        {"rule_id": "image-alt", "node": "img-button", "expected": "pass", "evidence": "The image button has alt='Search'."}
+      ],
+      "repairs": [
+        {"rule_id": "link-name", "node": "link-with-image", "expectation": "resolve", "mode": "minimal", "note": "Only link-name violation in the fixture."}
+      ]
+    },
+    {
+      "id": "forms_fieldset_legend",
+      "title": "Fieldset, legend and radio group naming",
+      "category": "forms",
+      "file": "forms_fieldset_legend.html",
+      "description": "A fieldset labelled by legend, a radio group with a shared legend, a fieldset with no legend, and a select with an optgroup.",
+      "notes": "fieldset/legend names a group of controls. A radio group needs one name for the group. optgroup labels options but does not name the select.",
+      "checks": [
+        {"rule_id": "label", "node": "fieldset-legend", "expected": "pass", "evidence": "The fieldset has a legend that names the group."},
+        {"rule_id": "label", "node": "radio-group-legend", "expected": "pass", "evidence": "The radio group is named by the fieldset legend."},
+        {"rule_id": "label", "node": "fieldset-no-legend", "expected": "violation", "evidence": "The fieldset has no legend and its radio buttons have no other name (WCAG 4.1.2)."},
+        {"rule_id": "select-name", "node": "sel-optgroup", "expected": "violation", "evidence": "The select has no label, aria-label, labelledby or title; optgroup does not name the select (WCAG 4.1.2)."},
+        {"rule_id": "select-name", "node": "sel-optgroup-label", "expected": "pass", "evidence": "The select has a label element with for='sel-optgroup-label'."}
+      ],
+      "repairs": [
+        {"rule_id": "label", "node": "fieldset-no-legend", "expectation": "resolve", "mode": "minimal", "note": "First label violation in the fixture."},
+        {"rule_id": "select-name", "node": "sel-optgroup", "expectation": "resolve", "mode": "minimal", "note": "Only select-name violation in the fixture."}
+      ]
+    },
+    {
+      "id": "forms_required_indicator",
+      "title": "Required field indicators and labels",
+      "category": "forms",
+      "file": "forms_required_indicator.html",
+      "description": "A required field with the asterisk inside the visible label, a required field with aria-required but no visible label, and a field whose required indicator is only in a parentheses note.",
+      "notes": "The required indicator should be part of the visible label text. aria-required is a state, not a name.",
+      "checks": [
+        {"rule_id": "label", "node": "inp-asterisk-in-label", "expected": "pass", "evidence": "The input has a label that contains the asterisk."},
+        {"rule_id": "label", "node": "inp-aria-required-only", "expected": "violation", "evidence": "The input has aria-required but no label, aria-label, labelledby or title (WCAG 4.1.2)."},
+        {"rule_id": "label-content-name-mismatch", "node": "inp-parentheses-mismatch", "expected": "violation", "evidence": "The visible label is 'Email address' but the accessible name is 'Email' and does not contain the visible text (WCAG 2.5.3)."}
+      ],
+      "repairs": [
+        {"rule_id": "label", "node": "inp-aria-required-only", "expectation": "resolve", "mode": "minimal", "note": "Only label violation in the fixture."},
+        {"rule_id": "label-content-name-mismatch", "node": "inp-parentheses-mismatch", "expectation": "resolve", "mode": "minimal", "note": "The name must contain the visible label text 'Email address'."}
+      ]
+    },
+    {
+      "id": "headings_multiple_h1",
+      "title": "Heading outline edge cases",
+      "category": "headings",
+      "file": "headings_multiple_h1.html",
+      "description": "A page with a main h1, a second h1 used as a section title, an empty heading with whitespace only, a heading after nav, and a heading with aria-level one higher than its element level.",
+      "notes": "axe heading-order does not fail multiple h1 elements by itself. An empty heading with whitespace still fails empty-heading.",
+      "checks": [
+        {"rule_id": "heading-order", "node": "h1-main", "expected": "pass", "evidence": "The first heading is level 1."},
+        {"rule_id": "heading-order", "node": "h1-section", "expected": "pass", "evidence": "Level 1 follows level 2 when moving back up; heading-order does not treat a second h1 as a violation here."},
+        {"rule_id": "heading-order", "node": "h2-after-nav", "expected": "pass", "evidence": "Level 2 follows the previous h1."},
+        {"rule_id": "empty-heading", "node": "h3-whitespace", "expected": "violation", "evidence": "The h3 contains only whitespace."},
+        {"rule_id": "heading-order", "node": "role-heading-level-mismatch", "expected": "pass", "evidence": "role='heading' with aria-level='3' is treated as level 3 after level 2."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "landmarks_basic",
+      "title": "Basic landmark regions",
+      "category": "landmarks",
+      "file": "landmarks_basic.html",
+      "description": "A page with header, nav, main, complementary and footer landmarks, an unlabelled navigation, and a missing main landmark.",
+      "notes": "ARIA landmarks help users jump between regions. A nav without an accessible name can be ambiguous when there is more than one.",
+      "checks": [
+        {"rule_id": "region", "node": "header-landmark", "expected": "pass", "evidence": "The header is a banner landmark."},
+        {"rule_id": "region", "node": "nav-landmark", "expected": "pass", "evidence": "The nav is a navigation landmark."},
+        {"rule_id": "region", "node": "main-landmark", "expected": "pass", "evidence": "The main is a main landmark."},
+        {"rule_id": "region", "node": "complementary-landmark", "expected": "pass", "evidence": "The aside is a complementary landmark."},
+        {"rule_id": "region", "node": "footer-landmark", "expected": "pass", "evidence": "The footer is a contentinfo landmark."},
+        {"rule_id": "region", "node": "nav-no-name", "expected": "violation", "evidence": "The nav has no accessible name, making it hard to distinguish from other navigation regions (WCAG 1.3.1, 2.4.1)."},
+        {"rule_id": "region", "node": "no-main", "expected": "violation", "evidence": "The page has no main landmark, so some content is outside any landmark region (WCAG 1.3.1, 2.4.1)."}
+      ],
+      "repairs": [
+        {"rule_id": "region", "node": "nav-no-name", "expectation": "resolve", "mode": "minimal", "note": "The nav needs an accessible name from aria-label."},
+        {"rule_id": "region", "node": "no-main", "expectation": "resolve", "mode": "minimal", "note": "Add a main landmark around the primary content."}
+      ]
+    },
+    {
+      "id": "landmarks_duplicates",
+      "title": "Duplicate and generic landmarks",
+      "category": "landmarks",
+      "file": "landmarks_duplicates.html",
+      "description": "Two navigation landmarks with the same role but no distinguishing name, a generic div used as a landmark, and a page with multiple banners.",
+      "notes": "When landmarks of the same type appear more than once, they need distinguishing names. A non-semantic div with a landmark role is still a landmark, but native elements are better.",
+      "checks": [
+        {"rule_id": "region", "node": "nav-1", "expected": "pass", "evidence": "The first nav has an accessible name."},
+        {"rule_id": "region", "node": "nav-2", "expected": "pass", "evidence": "The second nav has a different accessible name."},
+        {"rule_id": "region", "node": "nav-duplicate-unnamed", "expected": "violation", "evidence": "Two nav elements with no name would be indistinguishable to landmark navigation (WCAG 1.3.1, 2.4.1)."},
+        {"rule_id": "region", "node": "banner-duplicate", "expected": "violation", "evidence": "Two banner regions on the same page can confuse landmark navigation."}
+      ],
+      "repairs": [
+        {"rule_id": "region", "node": "nav-duplicate-unnamed", "expectation": "resolve", "mode": "minimal", "note": "Give each unnamed nav an accessible name."}
+      ]
+    },
+    {
+      "id": "links_link_purpose",
+      "title": "Link purpose in context",
+      "category": "links",
+      "file": "links_link_purpose.html",
+      "description": "A link whose purpose is clear from its text, a link that is ambiguous out of context, a link with the same text pointing to different destinations, and a link with an image only.",
+      "notes": "WCAG 2.4.4 requires link purpose to be clear. 'Click here' and 'Read more' are weak out of context. Duplicate link text to different targets is a common failure.",
+      "checks": [
+        {"rule_id": "link-name", "node": "link-clear", "expected": "pass", "evidence": "The link text 'Documentation' describes its purpose."},
+        {"rule_id": "link-name", "node": "link-click-here", "expected": "violation", "evidence": "The link text 'Click here' does not describe its purpose out of context (WCAG 2.4.4, 4.1.2)."},
+        {"rule_id": "link-name", "node": "link-read-more", "expected": "violation", "evidence": "The link text 'Read more' does not describe its purpose out of context."},
+        {"rule_id": "link-name", "node": "link-same-text-different", "expected": "violation", "evidence": "Two links with the same text 'Details' point to different destinations."},
+        {"rule_id": "link-name", "node": "link-image-only", "expected": "violation", "evidence": "The link contains only an image with no alt and no aria-label, so it has no accessible name."}
+      ],
+      "repairs": [
+        {"rule_id": "link-name", "node": "link-click-here", "expectation": "resolve", "mode": "minimal", "note": "Rename the link so its text describes its purpose."}
+      ]
+    },
+    {
+      "id": "links_empty_and_title",
+      "category": "links",
+      "file": "links_empty_and_title.html",
+      "title": "Empty links and title-only links",
+      "description": "An empty link with title, an empty link with no fallback, and a link whose text is hidden with CSS but still in the DOM.",
+      "notes": "A link with only a title attribute may still have an accessible name depending on the name computation. A link with no content and no fallback has no name.",
+      "checks": [
+        {"rule_id": "link-name", "node": "link-title-only", "expected": "pass", "evidence": "The link has title='Weekly report', which can be the accessible name."},
+        {"rule_id": "link-name", "node": "link-truly-empty", "expected": "violation", "evidence": "The link has no text, no aria-label, no labelledby and no title."},
+        {"rule_id": "link-name", "node": "link-hidden-text", "expected": "pass", "evidence": "The link has visible text 'Contact' even though it is visually hidden; the accessible name is still present."}
+      ],
+      "repairs": [
+        {"rule_id": "link-name", "node": "link-truly-empty", "expectation": "resolve", "mode": "minimal", "note": "Only link-name violation in the fixture."}
+      ]
+    },
+    {
+      "id": "tables_data",
+      "category": "tables",
+      "file": "tables_data.html",
+      "title": "Data tables with headers and captions",
+      "description": "A data table with th elements and scope, a table with a caption, a table with no headers, and a table with a header that is not in the first row.",
+      "notes": "Data tables need headers and a caption or summary. scope helps associate headers with cells.",
+      "checks": [
+        {"rule_id": "table", "node": "table-with-headers", "expected": "pass", "evidence": "The table has th elements with scope."},
+        {"rule_id": "table", "node": "table-with-caption", "expected": "pass", "evidence": "The table has a caption describing its content."},
+        {"rule_id": "table", "node": "table-no-headers", "expected": "violation", "evidence": "The table has no th elements and no caption, so its structure is not programmatically determinable (WCAG 1.3.1)."},
+        {"rule_id": "table", "node": "table-header-not-first-row", "expected": "pass", "evidence": "The table has headers in a non-first row but they are marked with th and scope."}
+      ],
+      "repairs": [
+        {"rule_id": "table", "node": "table-no-headers", "expectation": "resolve", "mode": "minimal", "note": "Add th elements and a caption to the table."}
+      ]
+    },
+    {
+      "id": "tables_layout",
+      "category": "tables",
+      "file": "tables_layout.html",
+      "title": "Layout tables and table semantics",
+      "description": "A layout table with role='presentation', a layout table without role, and a data table nested inside a layout table.",
+      "notes": "A layout table should be marked with role='presentation' or role='table' so it is not read as a data table. A data table inside a layout table can still be a real data table.",
+      "checks": [
+        {"rule_id": "table", "node": "layout-table-present", "expected": "pass", "evidence": "The layout table has role='presentation'."},
+        {"rule_id": "table", "node": "layout-table-no-role", "expected": "violation", "evidence": "The layout table has no role='presentation' and no data semantics, but its structure may be read as a data table."},
+        {"rule_id": "table", "node": "nested-data-table", "expected": "pass", "evidence": "The nested table has th elements and a caption, so it is a real data table."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "lists_basic",
+      "category": "lists",
+      "file": "lists_basic.html",
+      "title": "Ordered and unordered lists",
+      "description": "A real unordered list, an ordered list, a list with a custom bullet style but correct markup, and a fake list built from styled paragraphs.",
+      "notes": "Visual lists should be real list elements. Styling alone does not make a list.",
+      "checks": [
+        {"rule_id": "list", "node": "ul-real", "expected": "pass", "evidence": "The ul contains li children."},
+        {"rule_id": "list", "node": "ol-real", "expected": "pass", "evidence": "The ol contains li children."},
+        {"rule_id": "list", "node": "list-custom-bullet", "expected": "pass", "evidence": "The list uses real li elements; the custom bullet is decorative."},
+        {"rule_id": "list", "node": "fake-list-paragraphs", "expected": "violation", "evidence": "The content is visually a list but is built from styled paragraphs, not list elements (WCAG 1.3.1)."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "lists_navigation",
+      "category": "lists",
+      "file": "lists_navigation.html",
+      "title": "Navigation as a list",
+      "description": "A navigation menu built as a real list of links, a navigation list with a current page marker, and a navigation built from divs.",
+      "notes": "Navigation menus work well as lists of links. Using divs loses list semantics.",
+      "checks": [
+        {"rule_id": "list", "node": "nav-list-real", "expected": "pass", "evidence": "The navigation is a real ul of links."},
+        {"rule_id": "list", "node": "nav-list-current", "expected": "pass", "evidence": "The list item for the current page uses aria-current='page'."},
+        {"rule_id": "list", "node": "nav-divs", "expected": "violation", "evidence": "The navigation is built from divs, not a list, so its structure is not programmatically determinable."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "focus_order_visual_mismatch",
+      "category": "keyboard",
+      "file": "focus_order_visual_mismatch.html",
+      "title": "Focus order vs visual order",
+      "description": "A page where the DOM order matches the visual order, a page where the DOM order is reversed from the visual order, and a positive tabindex that forces an earlier focus stop.",
+      "notes": "Focus order should follow the visual reading order. Positive tabindex and DOM reordering can break that.",
+      "checks": [
+        {"rule_id": "tabindex", "node": "btn-positive", "expected": "violation", "evidence": "tabindex='2' moves the button ahead of the document order."},
+        {"rule_id": "tabindex", "node": "btn-zero", "expected": "pass", "evidence": "tabindex='0' keeps the element in natural tab order."},
+        {"rule_id": "tabindex", "node": "btn-negative", "expected": "pass", "evidence": "tabindex='-1' removes the element from tab order without reordering others."}
+      ],
+      "repairs": [
+        {"rule_id": "tabindex", "node": "btn-positive", "expectation": "resolve", "mode": "minimal", "note": "Only tabindex violation in the fixture."}
+      ]
+    },
+    {
+      "id": "keyboard_custom_widgets",
+      "category": "keyboard",
+      "file": "keyboard_custom_widgets.html",
+      "title": "Custom widget keyboard patterns",
+      "description": "A custom tab panel with roving tabindex, a custom menu button with arrow-key handling, and a custom widget with no keyboard handling.",
+      "notes": "Custom interactive widgets need keyboard handling: arrow keys, Enter/Space, and roving tabindex or equivalent focus management.",
+      "checks": [
+        {"rule_id": "tabindex", "node": "tab-roving", "expected": "pass", "evidence": "The active tab has tabindex='0' and the inactive tabs have tabindex='-1'."},
+        {"rule_id": "button-name", "node": "menu-button", "expected": "pass", "evidence": "The menu button has visible text 'Options'."},
+        {"rule_id": "nested-interactive", "node": "widget-no-keyboard", "expected": "violation", "evidence": "The custom widget is interactive but has no keyboard activation path for keyboard users."}
+      ],
+      "repairs": [
+        {"rule_id": "nested-interactive", "node": "widget-no-keyboard", "expectation": "resolve", "mode": "minimal", "note": "The widget needs a focusable interactive element with keyboard handling, not just two nested interactive elements."}
+      ]
+    },
+    {
+      "id": "keyboard_skip_link",
+      "category": "keyboard",
+      "file": "keyboard_skip_link.html",
+      "title": "Skip navigation link",
+      "description": "A skip link that moves focus to the main content, a skip link that is visually hidden until focus, and a page with no skip link.",
+      "notes": "Skip links help keyboard users bypass repeated navigation. They should be reachable and move focus.",
+      "checks": [
+        {"rule_id": "link-name", "node": "skip-link-visible", "expected": "pass", "evidence": "The skip link has text 'Skip to main content'."},
+        {"rule_id": "link-name", "node": "skip-link-hidden-until-focus", "expected": "pass", "evidence": "The skip link has text and is reachable by keyboard even though it is visually hidden until focus."},
+        {"rule_id": "region", "node": "no-skip-link", "expected": "pass", "evidence": "A missing skip link is not itself a violation; it is a best-practice and usability concern."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "dialogs_focus_management",
+      "category": "dialogs",
+      "file": "dialogs_focus_management.html",
+      "title": "Dialog focus and focus return",
+      "description": "A dialog with focus on the first focusable element, a dialog with no initial focus, a dialog that traps focus, and a dialog that does not return focus when closed.",
+      "notes": "A modal dialog should move focus into it, keep focus inside while open, and return focus to the trigger when closed.",
+      "checks": [
+        {"rule_id": "aria-dialog-name", "node": "dialog-with-focus", "expected": "pass", "evidence": "The dialog has aria-labelledby and initial focus on the first control."},
+        {"rule_id": "aria-dialog-name", "node": "dialog-no-initial-focus", "expected": "pass", "evidence": "The dialog has a name but no initial focus; this is a keyboard usability concern, not a named-dialog violation."},
+        {"rule_id": "aria-dialog-name", "node": "dialog-unnamed", "expected": "violation", "evidence": "The dialog has no aria-label, aria-labelledby or title."}
+      ],
+      "repairs": [
+        {"rule_id": "aria-dialog-name", "node": "dialog-unnamed", "expectation": "resolve", "mode": "minimal", "note": "Only dialog-name violation in the fixture."}
+      ]
+    },
+    {
+      "id": "dialogs_alertdialog",
+      "category": "dialogs",
+      "file": "dialogs_alertdialog.html",
+      "title": "Alert dialogs and live regions",
+      "description": "An alertdialog with a message, a polite live region, an assertive live region, and a live region that announces repeatedly.",
+      "notes": "alertdialog is a specific role for urgent user prompts. aria-live describes how updates are announced.",
+      "checks": [
+        {"rule_id": "aria-dialog-name", "node": "alertdialog-message", "expected": "pass", "evidence": "The alertdialog has aria-labelledby pointing to the message."},
+        {"rule_id": "aria-allowed-attr", "node": "live-polite", "expected": "pass", "evidence": "aria-live='polite' is allowed on the region."},
+        {"rule_id": "aria-allowed-attr", "node": "live-assertive", "expected": "pass", "evidence": "aria-live='assertive' is allowed on the region."},
+        {"rule_id": "aria-allowed-attr", "node": "live-redundant", "expected": "pass", "evidence": "The live region is allowed; repeatedly announcing the same content is a usability concern, not an ARIA attribute violation."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "dynamic_content_announcements",
+      "category": "dynamic-content",
+      "file": "dynamic_content_announcements.html",
+      "title": "Dynamic content announcements",
+      "description": "A list that announces additions, a status message that is announced, a content update with no live region, and a live region that is not connected to the updated content.",
+      "notes": "Dynamic changes should be announced via live regions or focus management. A change with no announcement can be missed.",
+      "checks": [
+        {"rule_id": "aria-allowed-attr", "node": "list-announces", "expected": "pass", "evidence": "The list container has aria-live='polite' and announces additions."},
+        {"rule_id": "aria-allowed-attr", "node": "status-message", "expected": "pass", "evidence": "The status message region has aria-live='polite'."},
+        {"rule_id": "aria-allowed-attr", "node": "update-no-announcement", "expected": "pass", "evidence": "The content updates but there is no live region; this is a manual-review case, not an ARIA attribute violation."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "multilingual_element_lang",
+      "category": "multilingual",
+      "file": "multilingual_element_lang.html",
+      "title": "Language on elements",
+      "description": "A page with the correct page language, a passage in French with lang='fr', a passage in Chinese with lang='zh-Hans', and a passage with an invalid language tag.",
+      "notes": "WCAG 3.1.2 requires marking passages in another language. BCP 47 uses hyphens.",
+      "checks": [
+        {"rule_id": "html-has-lang", "node": "html", "expected": "pass", "evidence": "The html element has lang='en'."},
+        {"rule_id": "valid-lang", "node": "p-lang-fr", "expected": "pass", "evidence": "lang='fr' is a valid BCP 47 tag."},
+        {"rule_id": "valid-lang", "node": "p-lang-zh", "expected": "pass", "evidence": "lang='zh-Hans' is a valid BCP 47 tag."},
+        {"rule_id": "valid-lang", "node": "p-lang-invalid", "expected": "violation", "evidence": "lang='en_US' uses an underscore; BCP 47 requires a hyphen (en-US)."},
+        {"rule_id": "valid-lang", "node": "p-lang-missing", "expected": "pass", "evidence": "The passage has no lang attribute; missing lang on a passage is a manual-review case if the page language is correct."}
+      ],
+      "repairs": [
+        {"rule_id": "valid-lang", "node": "p-lang-invalid", "expectation": "resolve", "mode": "minimal", "note": "Only valid-lang violation in the fixture."}
+      ]
+    },
+    {
+      "id": "multilingual_missing_page_lang",
+      "category": "multilingual",
+      "file": "multilingual_missing_page_lang.html",
+      "title": "Page without page language",
+      "description": "A page with no language on the html element, but with a passage marked in French.",
+      "notes": "WCAG 3.1.1 requires the page language. A missing page language is a violation even if passages are marked.",
+      "checks": [
+        {"rule_id": "html-has-lang", "node": "html", "expected": "violation", "evidence": "The html element has no lang attribute (WCAG 3.1.1)."},
+        {"rule_id": "valid-lang", "node": "p-lang-fr", "expected": "pass", "evidence": "The French passage has lang='fr'."}
+      ],
+      "repairs": [
+        {"rule_id": "html-has-lang", "node": "html", "expectation": "resolve", "mode": "minimal", "language_tag": "en", "note": "The page is written in English; the benchmark confirms 'en'."}
+      ]
+    },
+    {
+      "id": "colour_non_text",
+      "category": "colour-contrast",
+      "file": "colour_non_text.html",
+      "title": "Non-text contrast",
+      "description": "A text input with a low-contrast border, a focus indicator with low contrast, a UI component with sufficient contrast, and a graph line with low contrast.",
+      "notes": "WCAG 1.4.11 requires 3:1 for non-text UI components and graphical objects.",
+      "checks": [
+        {"rule_id": "color-contrast", "node": "input-border-low", "expected": "violation", "evidence": "The input border is about 2:1 against the background, below 3:1 for the UI component (WCAG 1.4.11)."},
+        {"rule_id": "color-contrast", "node": "focus-indicator-low", "expected": "violation", "evidence": "The focus indicator is below 3:1 against its background."},
+        {"rule_id": "color-contrast", "node": "ui-component-ok", "expected": "pass", "evidence": "The button border has sufficient contrast."},
+        {"rule_id": "color-contrast", "node": "graph-line-low", "expected": "violation", "evidence": "The graph line is below 3:1 against the background, so the graphical object is not distinguishable (WCAG 1.4.11)."}
+      ],
+      "repairs": [
+        {"rule_id": "color-contrast", "node": "input-border-low", "expectation": "resolve", "mode": "minimal", "note": "Only color-contrast violation in the fixture."}
+      ]
+    },
+    {
+      "id": "colour_focus_indicator",
+      "category": "colour-contrast",
+      "file": "colour_focus_indicator.html",
+      "title": "Focus indicator contrast",
+      "description": "A focus indicator with sufficient contrast, a focus indicator that is only a thin outline with low contrast, and a focus indicator that is a colour change only.",
+      "notes": "A focus indicator needs enough contrast or a non-colour cue. A thin low-contrast ring often fails.",
+      "checks": [
+        {"rule_id": "color-contrast", "node": "focus-ring-ok", "expected": "pass", "evidence": "The focus ring has sufficient contrast and is visible."},
+        {"rule_id": "color-contrast", "node": "focus-ring-low", "expected": "violation", "evidence": "The focus ring is below 3:1 against its background and is hard to see."},
+        {"rule_id": "color-contrast", "node": "focus-color-only", "expected": "violation", "evidence": "The focus indicator is only a colour change with no contrast or shape change, so it is not reliably perceivable."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "edge_aria_hidden_focusable",
+      "category": "edge",
+      "file": "edge_aria_hidden_focusable.html",
+      "title": "aria-hidden around focusable content",
+      "description": "A focusable button inside an aria-hidden container, a focusable link inside an aria-hidden container, and a focusable control inside a hidden attribute container.",
+      "notes": "A focusable element inside aria-hidden is a real problem. A focusable element inside a hidden attribute container is removed from the accessibility tree and tab order.",
+      "checks": [
+        {"rule_id": "aria-hidden-focus", "node": "btn-in-hidden-aria", "expected": "violation", "evidence": "The button is inside an aria-hidden container."},
+        {"rule_id": "aria-hidden-focus", "node": "link-in-hidden-aria", "expected": "violation", "evidence": "The link is inside an aria-hidden container."},
+        {"rule_id": "aria-hidden-focus", "node": "control-in-hidden-attr", "expected": "pass", "evidence": "The control is inside an element with the hidden attribute, which removes it from the tree and tab order."}
+      ],
+      "repairs": [
+        {"rule_id": "aria-hidden-focus", "node": "btn-in-hidden-aria", "expectation": "resolve", "mode": "minimal", "note": "First aria-hidden-focus violation in the fixture."}
+      ]
+    },
+    {
+      "id": "edge_tabindex_inside_hidden",
+      "category": "edge",
+      "file": "edge_tabindex_inside_hidden.html",
+      "title": "tabindex inside hidden containers",
+      "description": "A positive tabindex inside an aria-hidden container, a tabindex on an element that is display:none, and a tabindex on an element that is visually hidden but not removed.",
+      "notes": "Positive tabindex inside an aria-hidden container is a combined edge case: the tabindex is still positive, but the element is also hidden.",
+      "checks": [
+        {"rule_id": "tabindex", "node": "btn-tabindex-hidden-aria", "expected": "violation", "evidence": "tabindex='2' is positive; the element is also inside an aria-hidden container."},
+        {"rule_id": "tabindex", "node": "btn-tabindex-display-none", "expected": "pass", "evidence": "The element is display:none, so it is removed from the accessibility tree and tab order."},
+        {"rule_id": "aria-hidden-focus", "node": "btn-tabindex-visually-hidden", "expected": "pass", "evidence": "The button is visually hidden but not removed from the tree; this is a manual-review case."}
+      ],
+      "repairs": [
+        {"rule_id": "tabindex", "node": "btn-tabindex-hidden-aria", "expectation": "resolve", "mode": "minimal", "note": "Remove the positive tabindex."}
+      ]
+    },
+    {
+      "id": "edge_name_computation_mixed",
+      "category": "edge",
+      "file": "edge_name_computation_mixed.html",
+      "title": "Mixed name sources",
+      "description": "An element with both text content and aria-label, an element with text content and aria-labelledby, and an element with no text but a title.",
+      "notes": "aria-label and aria-labelledby override visible text in the name computation. The benchmark labels the outcome it expects for each rule.",
+      "checks": [
+        {"rule_id": "button-name", "node": "btn-text-and-aria-label", "expected": "pass", "evidence": "The button has visible text and aria-label='Custom name'; the accessible name is the aria-label."},
+        {"rule_id": "link-name", "node": "link-text-and-labelledby", "expected": "pass", "evidence": "The link has text and aria-labelledby; the accessible name comes from the labelledby target."},
+        {"rule_id": "button-name", "node": "btn-title-only-name", "expected": "pass", "evidence": "The button has no text but title='Print report' gives it a name."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "edge_required_state_missing",
+      "category": "edge",
+      "file": "edge_required_state_missing.html",
+      "title": "Required ARIA states",
+      "description": "A checkbox without aria-checked, a radio without aria-checked, a tab without aria-selected, and a treeitem without aria-expanded.",
+      "notes": "Certain roles require specific states. Missing required states is a violation.",
+      "checks": [
+        {"rule_id": "aria-required-attr", "node": "cb-no-checked", "expected": "violation", "evidence": "role='checkbox' requires aria-checked."},
+        {"rule_id": "aria-required-attr", "node": "radio-no-checked", "expected": "violation", "evidence": "role='radio' requires aria-checked."},
+        {"rule_id": "aria-required-attr", "node": "tab-no-selected", "expected": "violation", "evidence": "role='tab' requires aria-selected."},
+        {"rule_id": "aria-required-attr", "node": "treeitem-no-expanded", "expected": "violation", "evidence": "role='treeitem' requires aria-expanded."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "accessible_modal_dialog",
+      "category": "accessible-positive",
+      "file": "accessible_modal_dialog.html",
+      "title": "Accessible modal dialog",
+      "description": "A modal dialog with a name, focus on the first control, focus trap, and focus return to the trigger.",
+      "notes": "This is a positive example of an accessible dialog. It should pass the dialog-name rule and related checks.",
+      "checks": [
+        {"rule_id": "aria-dialog-name", "node": "modal-dialog", "expected": "pass", "evidence": "The dialog has aria-labelledby pointing to the dialog title."},
+        {"rule_id": "aria-dialog-name", "node": "modal-dialog-title", "expected": "pass", "evidence": "The dialog title element exists and is referenced."},
+        {"rule_id": "aria-hidden-focus", "node": "modal-backdrop", "expected": "pass", "evidence": "The backdrop is not focusable."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "accessible_form_complete",
+      "category": "accessible-positive",
+      "file": "accessible_form_complete.html",
+      "title": "Accessible complete form",
+      "description": "A complete form with all fields labelled by visible labels, a fieldset with legend, a required indicator in the label, and correct input types.",
+      "notes": "This is a positive example of an accessible form. Every field should have a visible label.",
+      "checks": [
+        {"rule_id": "label", "node": "inp-name", "expected": "pass", "evidence": "The input has a visible label."},
+        {"rule_id": "label", "node": "inp-email-validated", "expected": "pass", "evidence": "The input has a visible label and a type."},
+        {"rule_id": "label", "node": "inp-message", "expected": "pass", "evidence": "The textarea has a visible label."},
+        {"rule_id": "select-name", "node": "sel-country", "expected": "pass", "evidence": "The select has a visible label."},
+        {"rule_id": "label", "node": "fieldset-legend-form", "expected": "pass", "evidence": "The fieldset has a legend that names the radio group."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "accessible_navigation_complete",
+      "category": "accessible-positive",
+      "file": "accessible_navigation_complete.html",
+      "title": "Accessible navigation",
+      "description": "A page with a skip link, a labelled navigation landmark, and a navigation built as a list of links.",
+      "notes": "This is a positive example of an accessible navigation. It should have a skip link and a labelled navigation.",
+      "checks": [
+        {"rule_id": "link-name", "node": "skip-to-main", "expected": "pass", "evidence": "The skip link has text 'Skip to main content'."},
+        {"rule_id": "region", "node": "nav-main", "expected": "pass", "evidence": "The navigation landmark has an accessible name."},
+        {"rule_id": "list", "node": "nav-list", "expected": "pass", "evidence": "The navigation is a real list of links."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "accessible_tablist_complete",
+      "category": "accessible-positive",
+      "file": "accessible_tablist_complete.html",
+      "title": "Accessible tablist",
+      "description": "A complete tablist with tab children, a tablist parent, aria-controls on each tab, and an active tab with aria-selected='true'.",
+      "notes": "This is a positive example of an accessible tablist. It should pass the required-children and required-parent checks.",
+      "checks": [
+        {"rule_id": "aria-required-children", "node": "tablist-complete", "expected": "pass", "evidence": "The tablist's direct children are both tabs."},
+        {"rule_id": "aria-required-parent", "node": "tab-1-complete", "expected": "pass", "evidence": "role='tab' has a parent with role='tablist'."},
+        {"rule_id": "aria-required-parent", "node": "tab-2-complete", "expected": "pass", "evidence": "role='tab' has a parent with role='tablist'."},
+        {"rule_id": "aria-valid-attr-value", "node": "tab-1-complete", "expected": "pass", "evidence": "aria-controls references the existing panel."},
+        {"rule_id": "aria-valid-attr-value", "node": "tab-2-complete", "expected": "pass", "evidence": "aria-controls references the existing panel."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "accessible_carousel_with_live_region",
+      "category": "accessible-positive",
+      "file": "accessible_carousel_with_live_region.html",
+      "title": "Accessible carousel with live region",
+      "description": "A carousel region with a live region that announces slide changes, previous and next buttons with names, and a pause control.",
+      "notes": "This is a positive example of a carousel with announcements. The live region should be polite.",
+      "checks": [
+        {"rule_id": "aria-allowed-attr", "node": "carousel-live", "expected": "pass", "evidence": "The live region has aria-live='polite'."},
+        {"rule_id": "button-name", "node": "carousel-prev", "expected": "pass", "evidence": "The previous button has text 'Previous slide'."},
+        {"rule_id": "button-name", "node": "carousel-next", "expected": "pass", "evidence": "The next button has text 'Next slide'."},
+        {"rule_id": "button-name", "node": "carousel-pause", "expected": "pass", "evidence": "The pause button has text 'Pause'."}
+      ],
+      "repairs": []
+    },
+    {
+      "id": "aria_valid_attr_value_attribute_change",
+      "category": "aria",
+      "file": "aria_valid_attr_value_attribute_change.html",
+      "title": "ARIA valid value attribute-change case",
+      "description": "A button with aria-pressed='notabool', a checkbox with aria-checked='maybe', and a dialog with aria-level='3' on a role=heading.",
+      "notes": "This fixture is designed so the repair spec changes an attribute value rather than adding markup.",
+      "checks": [
+        {"rule_id": "aria-valid-attr-value", "node": "btn-pressed-bad", "expected": "violation", "evidence": "aria-pressed='notabool' is not a valid value (true, false or mixed)."},
+        {"rule_id": "aria-valid-attr-value", "node": "cb-checked-bad", "expected": "violation", "evidence": "aria-checked='maybe' is not a valid value (true, false, grammar, spelling)."},
+        {"rule_id": "aria-valid-attr-value", "node": "heading-level-bad", "expected": "violation", "evidence": "aria-level='3' on role='heading' is not a valid value for that role."}
+      ],
+      "repairs": [
+        {"rule_id": "aria-valid-attr-value", "node": "btn-pressed-bad", "expectation": "resolve", "mode": "minimal", "note": "The provider should set aria-pressed to a valid value, not add new markup."}
+      ]
+    },
+    {
+      "id": "nested_interactive_structural",
+      "category": "edge",
+      "file": "nested_interactive_structural.html",
+      "title": "Nested interactive structural case",
+      "description": "A link containing a button, a button containing a link, and a label containing a button.",
+      "notes": "This fixture is designed so the repair spec resolves the nested-interactive violation by restructuring, not only by adding a name.",
+      "checks": [
+        {"rule_id": "nested-interactive", "node": "link-containing-button", "expected": "violation", "evidence": "The link has an interactive role and contains a focusable button."},
+        {"rule_id": "nested-interactive", "node": "button-containing-link", "expected": "violation", "evidence": "The button contains a focusable link."},
+        {"rule_id": "nested-interactive", "node": "label-containing-button", "expected": "violation", "evidence": "A label contains a focusable button, which can be ambiguous for the control's name."}
+      ],
+      "repairs": [
+        {"rule_id": "nested-interactive", "node": "link-containing-button", "expectation": "resolve", "mode": "minimal", "note": "Restructure so the link does not contain the button."}
+      ]
+    }
+  ]
+}

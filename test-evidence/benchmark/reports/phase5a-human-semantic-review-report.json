@@ -1,0 +1,91 @@
+{
+  "report_version": "phase5a-human-semantic-review-report-v1",
+  "status": "pending_no_completed_reviews",
+  "human_validation_complete": false,
+  "human_validation_note": "No human semantic validation is claimed until at least two independent reviewers complete every item and all disagreements are adjudicated. Automated semantic heuristics are stored separately and are not human judgements.",
+  "automated_semantics_included": false,
+  "packet": {
+    "items": 21,
+    "canonical_sha256": "ee24da94a6ceca31295251319360d036de9db5e3cee21e96e0a80851759cbcf4",
+    "file": "benchmark/human_semantic_review/blinded_packet.json",
+    "file_sha256": "237530e6465f40702d501aa9563ddcb54397ed7b1094436c4d5c9275abcf9b50",
+    "built_from": [
+      "benchmark/reports/phase4-comparison.json",
+      "benchmark/reports/phase4-independent-comparison.json"
+    ]
+  },
+  "review_inputs": {
+    "reviewer_files": [],
+    "adjudication_file": null
+  },
+  "reviewers": [],
+  "reviewer_count": 0,
+  "packet_items": 21,
+  "completed_review_rows": 0,
+  "paired_items": 0,
+  "items_missing_second_review": [
+    "HSR-001",
+    "HSR-002",
+    "HSR-003",
+    "HSR-004",
+    "HSR-005",
+    "HSR-006",
+    "HSR-007",
+    "HSR-008",
+    "HSR-009",
+    "HSR-010",
+    "HSR-011",
+    "HSR-012",
+    "HSR-013",
+    "HSR-014",
+    "HSR-015",
+    "HSR-016",
+    "HSR-017",
+    "HSR-018",
+    "HSR-019",
+    "HSR-020",
+    "HSR-021"
+  ],
+  "overall_agreement": {
+    "agree": 0,
+    "total": 0,
+    "rate": null
+  },
+  "cohens_kappa_accept_vs_not_accept": null,
+  "cohens_kappa_note": "Not computed: no paired reviews.",
+  "dimension_agreement": {
+    "usefulness": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    },
+    "accessible_name_quality": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    },
+    "preservation": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    },
+    "aria_correctness": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    },
+    "regression_risk": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    }
+  },
+  "overall_decision_disagreements": [],
+  "dimension_disagreements": [],
+  "disagreements_requiring_adjudication": [],
+  "adjudications": [],
+  "unadjudicated_disagreements": [],
+  "adjudication_status": "none_required",
+  "validation_errors": [],
+  "reproducibility": "This report is a deterministic function of the blinded packet, supplied review CSV files, optional adjudication CSV and their SHA-256 hashes. No timestamp is included."
+}

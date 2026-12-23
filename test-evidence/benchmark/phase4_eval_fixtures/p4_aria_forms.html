@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Phase 4 independent fixture: ARIA and form controls</title>
+</head>
+<body>
+  <main>
+    <h1>ARIA and forms</h1>
+    <div id="p4-bad-checkbox" role="checkbox">Accept terms</div>
+    <div id="p4-good-checkbox" role="checkbox" aria-checked="false">Accept terms</div>
+    <button id="p4-bad-aria" type="button" aria-checked="true">Toggle</button>
+    <button id="p4-good-aria" type="button" aria-pressed="false">Mute</button>
+    <input id="p4-required-input" name="fullname" type="text" aria-required="true">
+    <label for="p4-labeled-input">Name</label>
+    <input id="p4-labeled-input" name="name" type="text">
+    <input id="p4-placeholder-input" name="email" type="email" placeholder="Email">
+    <select id="p4-unlabeled-select" name="country">
+      <option value="us">United States</option>
+    </select>
+  </main>
+</body>
+</html>

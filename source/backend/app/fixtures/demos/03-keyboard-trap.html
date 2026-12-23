@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo 3 — Keyboard trap in a carousel</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: #1b2430;
+        background: #ffffff;
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 40rem;
+        margin: 0 auto;
+        padding: 2rem 1.5rem 3rem;
+      }
+      .carousel {
+        border: 1px solid #dde1e7;
+        border-radius: 12px;
+        padding: 1rem 1.25rem 1.25rem;
+        margin: 1.25rem 0;
+      }
+      .carousel[data-accesslens-trap-active="true"] {
+        border-color: #b25c00;
+        box-shadow: 0 0 0 3px #ffe2bf;
+      }
+      .controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 0.75rem;
+      }
+      button,
+      .leave {
+        font: inherit;
+        font-weight: 600;
+        padding: 0.5rem 0.8rem;
+        border-radius: 8px;
+        border: 1px solid #0b5cad;
+        background: #ffffff;
+        color: #0b5cad;
+      }
+      .leave {
+        display: inline-block;
+        text-decoration: none;
+      }
+      .note {
+        color: #4a515a;
+        font-size: 0.9rem;
+      }
+      a {
+        color: #0b5cad;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Quarterly product tour</h1>
+      <p class="note">
+        This carousel is a teaching fixture. axe-core reports no violation on this
+        page, yet the keyboard behaves wrongly. Tab into the carousel and it keeps
+        cycling inside it. Press Escape to leave the practice area.
+      </p>
+
+      <div
+        class="carousel"
+        data-accesslens-trap="Product tour carousel"
+        data-accesslens-trap-active="false"
+      >
+        <h2>Slide 1 of 3 — What's new</h2>
+        <p>A short tour of the changes in this release.</p>
+        <div class="controls">
+          <button type="button">Previous slide</button>
+          <button type="button">Pause carousel</button>
+          <button type="button">Next slide</button>
+        </div>
+      </div>
+
+      <p>
+        <a class="leave" id="after-trap" href="#transcript">Read the slide transcript instead</a>
+      </p>
+    </main>
+
+    <script>
+      (function () {
+        var trap = document.querySelector("[data-accesslens-trap]");
+        if (!trap) return;
+        var controls = Array.prototype.slice.call(trap.querySelectorAll("button, a[href]"));
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && trap.getAttribute("data-accesslens-trap-active") === "true") {
+            trap.setAttribute("data-accesslens-trap-active", "false");
+            var after = document.getElementById("after-trap");
+            if (after) after.focus();
+            return;
+          }
+          if (event.key !== "Tab") return;
+          if (!trap.contains(document.activeElement)) return;
+          event.preventDefault();
+          trap.setAttribute("data-accesslens-trap-active", "true");
+          var index = controls.indexOf(document.activeElement);
+          var next = event.shiftKey ? index - 1 : index + 1;
+          if (next < 0) next = controls.length - 1;
+          if (next >= controls.length) next = 0;
+          controls[next].focus();
+        });
+      })();
+    </script>
+  </body>
+</html>

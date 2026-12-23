@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" id="html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark: complex interactive components</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;color:#111;background:#fff}section,div{margin:1rem 0}</style>
+</head>
+<body>
+<main>
+<h1>Complex interactive components</h1>
+<h2>Product tabs</h2>
+<div role="tablist" aria-label="Product sections" id="tablist-ok">
+<button type="button" role="tab" id="tab-1" aria-selected="true" aria-controls="panel-1">Overview</button>
+<button type="button" role="tab" id="tab-2" aria-selected="false" aria-controls="panel-2" tabindex="-1">Details</button>
+</div>
+<div role="tabpanel" id="panel-1" aria-labelledby="tab-1"><p>Product overview text.</p></div>
+<div role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden><p>Product details text.</p></div>
+<h2>Shipping accordion</h2>
+<button type="button" id="accordion-btn" aria-expanded="false" aria-controls="acc-panel">Shipping options</button>
+<div id="acc-panel" hidden><p>Standard delivery takes three days.</p></div>
+<h2>Featured carousel</h2>
+<div role="region" aria-label="Featured products" id="carousel"><p>Featured product list.</p></div>
+<h2>File actions menu</h2>
+<div role="menu" aria-label="File actions" id="menu">
+<div role="menuitem" tabindex="-1" id="menuitem-open">Open</div>
+<div role="menuitem" tabindex="-1" id="menuitem-save">Save</div>
+</div>
+<h2>Broken component markup</h2>
+<div role="tablist" aria-label="Order sections" id="tablist-bad">
+<button type="button" id="tablist-bad-btn">One</button>
+</div>
+<button type="button" role="tab" aria-selected="false" id="tab-orphan">Standalone</button>
+<h3 role="button" tabindex="0" id="heading-role-button">Heading used as button</h3>
+</main>
+</body>
+</html>

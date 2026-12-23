@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tables: layout tables</title>
+</head>
+<body>
+<h1>Tables: layout tables and table semantics</h1>
+<table id="layout-table-present" role="presentation">
+  <tr><td>Left</td><td>Right</td></tr>
+</table>
+
+<table id="layout-table-no-role">
+  <tr><td>Left</td><td>Right</td></tr>
+</table>
+
+<div id="nested-data-table">
+  <table role="table">
+    <caption>Nested data</caption>
+    <thead><tr><th scope="col">Item</th><th scope="col">Value</th></tr></thead>
+    <tbody><tr><td>A</td><td>1</td></tr></tbody>
+  </table>
+</div>
+</body>
+</html>

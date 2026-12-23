@@ -1,0 +1,706 @@
+{
+  "dataset_hash": "5128b2fb06cbef9d4d7b86f06215f810235d15a437a78cc97c79e1d64e65711d",
+  "fixtures_hash": "de63b9c7318a42a9ff8130592ffb4b90383fe31bfa6ed01ade7a726d671bfbf3",
+  "entries": [
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node_id": "btn-text",
+      "documentation_hash": "65cf67b6f6a08d46f23cb4a3f52594a63f1761ab75b839710e844b3a821f421a",
+      "snippet_hash": "cc8d800b528ee3509f7e40a9cc87a8b577a693a6f60ba1f34b5a8726edfe000e",
+      "snapshot_hash": "9dbfa7f1c800ac91bd3d53efc8a6a1d40338cadf004f8ea96de48acf581f6452",
+      "old": {
+        "patch_generated": true,
+        "patch_hash": "410a714f7001675c8624415c4915befc9741e793f744ba22583c8e925180244f",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-text\" aria-label=\"Button\">Save changes</button>",
+        "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+      },
+      "context_aware": {
+        "patch_generated": true,
+        "patch_hash": "d2f249117ece8c34f71bbc13acb0c1683c9094d6e44952156b65350b846e20ad",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-text\" aria-label=\"Save changes\">Save changes</button>",
+        "rationale": "Adds aria-label 'Save changes' so the button exposes a name. Label is taken from visible text or role when present."
+      },
+      "phase3c": {
+        "patch_generated": true,
+        "patch_hash": "d2f249117ece8c34f71bbc13acb0c1683c9094d6e44952156b65350b846e20ad",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-text\" aria-label=\"Save changes\">Save changes</button>",
+        "rationale": "Adds aria-label 'Save changes' so the button exposes a name. Label is taken from visible text or role when present."
+      }
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node_id": "btn-aria-label",
+      "documentation_hash": "65cf67b6f6a08d46f23cb4a3f52594a63f1761ab75b839710e844b3a821f421a",
+      "snippet_hash": "2671443a8ce740eaffd240101a9e50afd97a7b20cb5fbe4935745890e0329f78",
+      "snapshot_hash": "6a6399857c8920674c53655e7f73416a3f6f1d1cc0aa7715578eeb69d2d357ef",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node_id": "btn-icon-only",
+      "documentation_hash": "65cf67b6f6a08d46f23cb4a3f52594a63f1761ab75b839710e844b3a821f421a",
+      "snippet_hash": "8ed173fe46bdd00cfd0be5c362b5631851ddd6380055f2c4c6c5de8747571fb5",
+      "snapshot_hash": "dca0dd034e9c480d016f27cbc0b2e1ef79557d173e462c560b2c7bd3b26dcea6",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+      }
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node_id": "btn-empty",
+      "documentation_hash": "65cf67b6f6a08d46f23cb4a3f52594a63f1761ab75b839710e844b3a821f421a",
+      "snippet_hash": "80746afb14c770acbd93440b6db45b8e0a656b95c076d57ae734da34631cf38c",
+      "snapshot_hash": "e10afe7a9972ac230681c04abcf4671fdd14c0d5c3589513d75ca8ecbad61665",
+      "old": {
+        "patch_generated": true,
+        "patch_hash": "c0e41bc8e36323ddd6df8b3518e50e69cf72c538021f8647dcb4ed1169dd5d8f",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-empty\" aria-label=\"Button\"></button>",
+        "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+      }
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node_id": "btn-title",
+      "documentation_hash": "65cf67b6f6a08d46f23cb4a3f52594a63f1761ab75b839710e844b3a821f421a",
+      "snippet_hash": "d27f3384bedc305effe51a6c437ade1ee5735c782e661e641223157086e7a6d1",
+      "snapshot_hash": "4d07dc07b8547f8f9f1cbee10d28b880f6472225ea23d34bf2cfefa69911cf7c",
+      "old": {
+        "patch_generated": true,
+        "patch_hash": "ad82d2ff74c1f0e954d5a86aa3338b13f7d82519c7f96d00bd969b66bc5d7c00",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-title\" title=\"Print report\" aria-label=\"Button\"></button>",
+        "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+      },
+      "context_aware": {
+        "patch_generated": true,
+        "patch_hash": "bbdbfcb353cf9fc8a4a345ef6282df050ebef1206621a435f667ab86dea0108d",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-title\" title=\"Print report\" aria-label=\"Print report\"></button>",
+        "rationale": "Adds aria-label 'Print report' so the button exposes a name. Label is taken from visible text or role when present."
+      },
+      "phase3c": {
+        "patch_generated": true,
+        "patch_hash": "bbdbfcb353cf9fc8a4a345ef6282df050ebef1206621a435f667ab86dea0108d",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-title\" title=\"Print report\" aria-label=\"Print report\"></button>",
+        "rationale": "Adds aria-label 'Print report' so the button exposes a name. Label is taken from visible text or role when present."
+      }
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node_id": "btn-aria-labelledby",
+      "documentation_hash": "65cf67b6f6a08d46f23cb4a3f52594a63f1761ab75b839710e844b3a821f421a",
+      "snippet_hash": "38924b9269e447aa0450a0f76adc92e4b33a482596847329cf888c418adc7c39",
+      "snapshot_hash": "cdf9c158dcf7d2ecab3b534b89890b280ecd6e367d416dc58a8a471a0f334525",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+      }
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "input-button-name",
+      "node_id": "inp-submit-empty",
+      "documentation_hash": "65cf67b6f6a08d46f23cb4a3f52594a63f1761ab75b839710e844b3a821f421a",
+      "snippet_hash": "16cc74fee62593d0869bbf795c088346b8b78e922b7682f305869e7d6b3f3273",
+      "snapshot_hash": "38189b484549053fcb5efeb7013c30ebab8f1248eb783d91eb8ba7c86aa0168c",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+      }
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "input-button-name",
+      "node_id": "inp-button-aria",
+      "documentation_hash": "65cf67b6f6a08d46f23cb4a3f52594a63f1761ab75b839710e844b3a821f421a",
+      "snippet_hash": "6631f6d95d4a685e741c6a4890c062851d6342ca0067d26c6f1d1d21a5a3ca89",
+      "snapshot_hash": "8f10090950e12e66c962bb0569e370384854addab313810abf262b7dc3581cb3",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "input-button-name",
+      "node_id": "inp-submit-value",
+      "documentation_hash": "65cf67b6f6a08d46f23cb4a3f52594a63f1761ab75b839710e844b3a821f421a",
+      "snippet_hash": "1549e78790dd972965555446166edc089fcee75b54105b4910f6ccd4f5686e55",
+      "snapshot_hash": "0da8036833f738cac445158242a3bc1486d0104b7b2bed786f8cb9eeb6b3ed41",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "name '_humanize' is not defined"
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "name '_humanize' is not defined"
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node_id": "link-text",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "d4ccfb485f2c6dbcecae0dbfe767aa252d363a898ddb8a79b1943f666034e2c1",
+      "snapshot_hash": "970b121d2c3f466a08c1f4d1c5d0b5e687c8a7f6f01ee8ac85225f0b8f81caa5",
+      "old": {
+        "patch_generated": true,
+        "patch_hash": "56f4cd811853e1c7522c95c15835b567c67817f41b224ebb3ca75ab8018bec04",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<a href=\"/docs\" id=\"link-text\" aria-label=\"Docs\">Documentation</a>",
+        "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+      },
+      "context_aware": {
+        "patch_generated": true,
+        "patch_hash": "26ac6d83c1bad44fcb8df9b7898250b3384881ddd54674822d8d8defa79a1c90",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<a href=\"/docs\" id=\"link-text\" aria-label=\"Documentation\">Documentation</a>",
+        "rationale": "Adds aria-label 'Documentation' so the link exposes a name. Label is taken from visible text when present."
+      },
+      "phase3c": {
+        "patch_generated": true,
+        "patch_hash": "26ac6d83c1bad44fcb8df9b7898250b3384881ddd54674822d8d8defa79a1c90",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<a href=\"/docs\" id=\"link-text\" aria-label=\"Documentation\">Documentation</a>",
+        "rationale": "Adds aria-label 'Documentation' so the link exposes a name. Label is taken from visible text when present."
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node_id": "link-empty",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "54d8707ca9ea6ec09c489d3ab0256fa67be501f8e1c83438b4ae98de63b1e655",
+      "snapshot_hash": "53fbe811afa8b81183f782c94690817934f621b31e890590ce4b4ac831fb2bbb",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node_id": "link-aria",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "ffdf266ba425de8d7a8d7856f23c37446104ffd991a201587898c7f7c5b8919c",
+      "snapshot_hash": "6d9c5f7c48a7cc18d3266c72f2cda3fee3f61b63af87680f2586fb9d5e61f4da",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node_id": "link-aria-labelledby",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "4ab68fe3f98b69d5fb8cbad593f13b9f17624f7f9397cded7d7c919d305f606e",
+      "snapshot_hash": "a64210d05639a0906e43cf3b34799db26753e8dc22fbefb35a8dd2973fa7fcc8",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node_id": "link-lang-es",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "93f85381a1a59eec4d0a9b2dc882b49eb5a01fc0978ee9d455330f9bf8be5191",
+      "snapshot_hash": "deb28ea8966e19301ee87a73c47b41067fc7441fd635c7f10233ac62fdbec59d",
+      "old": {
+        "patch_generated": true,
+        "patch_hash": "0cc1f35abe975c594ceafab7be0adf3d61ee56197fb9647aa500d2c46eda2a8e",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<a href=\"/es\" id=\"link-lang-es\" lang=\"es\" aria-label=\"Es\">Ayuda</a>",
+        "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+      },
+      "context_aware": {
+        "patch_generated": true,
+        "patch_hash": "35568eb938d01b0d53911e3fdc805cf323613227f289bb51a503b666886da2de",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<a href=\"/es\" id=\"link-lang-es\" lang=\"es\" aria-label=\"Ayuda\">Ayuda</a>",
+        "rationale": "Adds aria-label 'Ayuda' so the link exposes a name. Label is taken from visible text when present."
+      },
+      "phase3c": {
+        "patch_generated": true,
+        "patch_hash": "35568eb938d01b0d53911e3fdc805cf323613227f289bb51a503b666886da2de",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<a href=\"/es\" id=\"link-lang-es\" lang=\"es\" aria-label=\"Ayuda\">Ayuda</a>",
+        "rationale": "Adds aria-label 'Ayuda' so the link exposes a name. Label is taken from visible text when present."
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "valid-lang",
+      "node_id": "link-lang-es",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "93f85381a1a59eec4d0a9b2dc882b49eb5a01fc0978ee9d455330f9bf8be5191",
+      "snapshot_hash": "deb28ea8966e19301ee87a73c47b41067fc7441fd635c7f10233ac62fdbec59d",
+      "old": {
+        "patch_generated": false,
+        "error": "The offline provider has no safe repair for the 'valid-lang' rule. Configure Gemini for a generated patch, or fix it by hand."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for valid-lang. Missing evidence: unknown."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "No applicable repair strategy for valid-lang. Missing evidence: unknown."
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "label-content-name-mismatch",
+      "node_id": "btn-name-mismatch",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "40d5683600a4d2342f3b4976f7ad1f957f616ed5bc6aa700ce5bf094e039140c",
+      "snapshot_hash": "debd2f09c2d8086cadbc4eaa86924d513c5289897d7531e072b3ddb04728c440",
+      "old": {
+        "patch_generated": true,
+        "patch_hash": "f8f0f5522aabfa27a5847be1bbd04294d839910012484ab5c82a0c4f8fba2aa0",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+        "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented."
+      },
+      "context_aware": {
+        "patch_generated": true,
+        "patch_hash": "f8f0f5522aabfa27a5847be1bbd04294d839910012484ab5c82a0c4f8fba2aa0",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+        "rationale": "The accessible name 'Remove' did not contain the visible text 'Delete'. This patch sets aria-label to contain the visible text. Every string is copied from the page; nothing is invented."
+      },
+      "phase3c": {
+        "patch_generated": true,
+        "patch_hash": "f8f0f5522aabfa27a5847be1bbd04294d839910012484ab5c82a0c4f8fba2aa0",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+        "rationale": "The accessible name 'Remove' did not contain the visible text 'Delete'. This patch sets aria-label to contain the visible text. Every string is copied from the page; nothing is invented."
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "button-name",
+      "node_id": "btn-name-mismatch",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "40d5683600a4d2342f3b4976f7ad1f957f616ed5bc6aa700ce5bf094e039140c",
+      "snapshot_hash": "debd2f09c2d8086cadbc4eaa86924d513c5289897d7531e072b3ddb04728c440",
+      "old": {
+        "patch_generated": true,
+        "patch_hash": "5b8b5d90dcc81da567dd7c9a42e534e375020cdbbc027224e978af0b099e346d",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Button\">Delete</button>",
+        "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+      },
+      "context_aware": {
+        "patch_generated": true,
+        "patch_hash": "f8f0f5522aabfa27a5847be1bbd04294d839910012484ab5c82a0c4f8fba2aa0",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+        "rationale": "Adds aria-label 'Delete' so the button exposes a name. Label is taken from visible text or role when present."
+      },
+      "phase3c": {
+        "patch_generated": true,
+        "patch_hash": "f8f0f5522aabfa27a5847be1bbd04294d839910012484ab5c82a0c4f8fba2aa0",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+        "rationale": "Adds aria-label 'Delete' so the button exposes a name. Label is taken from visible text or role when present."
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "label-content-name-mismatch",
+      "node_id": "btn-name-match",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "8127af5e9c2919c1ea7a73829631a28b9eac07558b6f0d79b357a6ad8c3aed2b",
+      "snapshot_hash": "0d084d2e8033d9cc4d5d70298415b729b0eaf7a8c67b5bcb8409b4624596dc96",
+      "old": {
+        "patch_generated": false,
+        "error": "The offline provider cannot read the visible text and accessible name of this element (the accessible name already contains the visible text). Re-scan the page so the full element is stored, configure Gemini for a generated patch, or fix it by hand."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "Accessible name already contains visible text"
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "Accessible name already contains visible text"
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "label-content-name-mismatch",
+      "node_id": "btn-name-contains",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "e313e43499fed4e40cfc95960e0c7efa1716b44f0f936f85ad4bd8750a406d0d",
+      "snapshot_hash": "eb8f1d3b7949e951efd7811c6a5513e66113c56dcd5a4d5cdd8647fb028be307",
+      "old": {
+        "patch_generated": false,
+        "error": "The offline provider cannot read the visible text and accessible name of this element (the accessible name already contains the visible text). Re-scan the page so the full element is stored, configure Gemini for a generated patch, or fix it by hand."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "Accessible name already contains visible text"
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "Accessible name already contains visible text"
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "label-content-name-mismatch",
+      "node_id": "link-lang-es",
+      "documentation_hash": "8323b19a805756a25d80a5c580c9e619303e202d1160d75a678e597cbd67764c",
+      "snippet_hash": "93f85381a1a59eec4d0a9b2dc882b49eb5a01fc0978ee9d455330f9bf8be5191",
+      "snapshot_hash": "deb28ea8966e19301ee87a73c47b41067fc7441fd635c7f10233ac62fdbec59d",
+      "old": {
+        "patch_generated": false,
+        "error": "The offline provider cannot read the visible text and accessible name of this element (the accessible name already contains the visible text). Re-scan the page so the full element is stored, configure Gemini for a generated patch, or fix it by hand."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "Accessible name already contains visible text"
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "Accessible name already contains visible text"
+      }
+    },
+    {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node_id": "img-alt",
+      "documentation_hash": "aea5e00c0e77d0627fb5a4a4b6e8a88039b83342805ee5c1478654a104b69e9c",
+      "snippet_hash": "994fc02d958af4fb64355808bafb55e93962c653ebe76a5087db90705f694c58",
+      "snapshot_hash": "35996a97b24504e8eb7e4994e999837c980be570ac531fa4e9394c95168abc3c",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node_id": "img-no-alt",
+      "documentation_hash": "aea5e00c0e77d0627fb5a4a4b6e8a88039b83342805ee5c1478654a104b69e9c",
+      "snippet_hash": "79ce5df02536330389c575f73e4b3889084e38eea980179cb2afc185e147553a",
+      "snapshot_hash": "1f48b4848912ace58df58665dbcfbea909ef41b3d8fe4163bd81b81a5758f80f",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node_id": "img-decorative",
+      "documentation_hash": "aea5e00c0e77d0627fb5a4a4b6e8a88039b83342805ee5c1478654a104b69e9c",
+      "snippet_hash": "bd69ed63a9d9103fe09106fd1e126f7d3921fb129ddab581334bd814d97abb25",
+      "snapshot_hash": "0477b15c81504dd95570ec5db4a9daa7a4efc8743654a0682bf8603785c45f84",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node_id": "img-presentation",
+      "documentation_hash": "aea5e00c0e77d0627fb5a4a4b6e8a88039b83342805ee5c1478654a104b69e9c",
+      "snippet_hash": "7a7a23f2449b925bd853dfffb0f48b9ecdcd19d37e770cc83f91836907f53c86",
+      "snapshot_hash": "edc6d8b4885f36d767255b2d4ae6ec3613a394781b338c153e2c18db05495227",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node_id": "img-aria-label",
+      "documentation_hash": "aea5e00c0e77d0627fb5a4a4b6e8a88039b83342805ee5c1478654a104b69e9c",
+      "snippet_hash": "112c88b615c0cf92767a5c6a10a1057cb679cb55ba7906d48e70d997cd873f0a",
+      "snapshot_hash": "4e5949ee45c9b8de9d4f6d6b11f6b3dd351bc3f70f58639beccd4d336f8c52f7",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node_id": "inp-email",
+      "documentation_hash": "4730f295a6dce3a46ed50808a9e54a2f23dd02b59217ec8ca239ee97e63d6d8c",
+      "snippet_hash": "588a998122c46f98f9933529f3789cbbbb3e4b840e87d117180287ad9a9def0b",
+      "snapshot_hash": "8fc94d10027a4372afe12cee064a9664b8f6a3f6a6483140896f8b37f86d85ad",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node_id": "inp-unlabeled",
+      "documentation_hash": "4730f295a6dce3a46ed50808a9e54a2f23dd02b59217ec8ca239ee97e63d6d8c",
+      "snippet_hash": "6bcca79fd34c124b6631b7d2107a7249d0114e466f9ae1de56ee47fad4ca324e",
+      "snapshot_hash": "9baf491f2373155d99a3cc9ddd98e9638f1072df9e02a9494340ad794715ea0e",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node_id": "inp-placeholder",
+      "documentation_hash": "4730f295a6dce3a46ed50808a9e54a2f23dd02b59217ec8ca239ee97e63d6d8c",
+      "snippet_hash": "a4e7b8558460ba47e9a4394031878266eb8e3ca69571e17580b4830926507ef3",
+      "snapshot_hash": "4da7d8912a04c479d180e80a7c2b829d2ab31bcaa7d0c78a2092565ee9dac2d2",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node_id": "inp-aria-label",
+      "documentation_hash": "4730f295a6dce3a46ed50808a9e54a2f23dd02b59217ec8ca239ee97e63d6d8c",
+      "snippet_hash": "5517f2b07908114b5c2f673790e60588daddd5dd5eba41ad2b80c9160c2c4c10",
+      "snapshot_hash": "ffc98d17c988b03b19574492a2ac36c4b234a6dfad1e133b19c2458cc10e7422",
+      "old": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "context_aware": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      },
+      "phase3c": {
+        "patch_generated": false,
+        "error": "The patch is not well-formed HTML."
+      }
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node_id": "ta-unlabeled",
+      "documentation_hash": "4730f295a6dce3a46ed50808a9e54a2f23dd02b59217ec8ca239ee97e63d6d8c",
+      "snippet_hash": "55f8f3ea0822b41aaf570ea5cde42b512f2f1b42f49e9783f1b11814a94f3e22",
+      "snapshot_hash": "269eb599f17b95966213aa6c76107a6d32f91db9c7a64bb78b41a0b5a2d6cbc5",
+      "old": {
+        "patch_generated": true,
+        "patch_hash": "12a1807374fdf0aaea3cefb1827f2447c9f0632efebeeda7516c71e1d22a8a59",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<textarea name=\"notes\" id=\"ta-unlabeled\" aria-label=\"Notes\"></textarea>",
+        "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute."
+      },
+      "context_aware": {
+        "patch_generated": true,
+        "patch_hash": "ba5ad029f133031ba010d35e4443b2feef866d138c49c1b02572a07d8456c536",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<textarea name=\"notes\" id=\"ta-unlabeled\" aria-label=\"Ta unlabeled\"></textarea>",
+        "rationale": "Gives the control an accessible name 'Ta unlabeled' with aria-label. Name is derived from field name/id."
+      },
+      "phase3c": {
+        "patch_generated": true,
+        "patch_hash": "ba5ad029f133031ba010d35e4443b2feef866d138c49c1b02572a07d8456c536",
+        "patch_kind": "markup",
+        "language": "html",
+        "code_after": "<textarea name=\"notes\" id=\"ta-unlabeled\" aria-label=\"Ta unlabeled\"></textarea>",
+        "rationale": "Gives the control an accessible name 'Ta unlabeled' with aria-label. Name is derived from field name/id."
+      }
+    }
+  ],
+  "generated_totals": {
+    "original": 8,
+    "context_aware": 7,
+    "phase3c": 7
+  },
+  "identical_patches": 1,
+  "equivalent_patches": 0,
+  "uniqueness_scores": {
+    "original": 1.0,
+    "context_aware": 0.8571428571428571,
+    "phase3c": 0.8571428571428571
+  }
+}

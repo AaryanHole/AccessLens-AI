@@ -1,0 +1,1114 @@
+{
+  "version": 1,
+  "name": "AccessLens Phase 5D Independent Accessibility Evaluation Dataset",
+  "description": "32 independent evaluation fixtures across Complex ARIA widgets, Icon-only controls, Multilingual accessibility, Forms and validation, and Structural accessibility.",
+  "ground_truth_source": "Hand-authored from WCAG 2.1, HTML, and WAI-ARIA specifications independently of AccessLens AI and axe-core.",
+  "review_status": "independently-labelled",
+  "provenance": {
+    "authored_date": "2026-12-18",
+    "author": "AccessLens Phase 5D (hand-authored labels)",
+    "method": "Each fixture and check specifies the DOM condition, WCAG basis, required evidence, and expected repair/refusal independently of tool output.",
+    "independent_of": [
+      "axe-core",
+      "AccessLens scanner output",
+      "NullProvider / RepairStrategyEngine"
+    ],
+    "human_semantic_review": "pending; no completed external human reviews claimed",
+    "categories": [
+      "complex-aria-widgets",
+      "icon-only-controls",
+      "multilingual",
+      "forms-and-validation",
+      "structural-accessibility"
+    ],
+    "fixture_count": 32,
+    "labelled_check_count": 41,
+    "repair_spec_count": 26,
+    "label_derivation": "Derived from WCAG 2.1, HTML, and WAI-ARIA requirements, not from tool output."
+  },
+  "fixtures_dir": "phase5d_eval_fixtures",
+  "default_ruleset": "wcag2a,wcag2aa,wcag21a,wcag21aa,best-practice",
+  "fixture_hashes": {
+    "p5d_aria_tabs_missing_role.html": "3adc2d98d92e4f58537a9627fa12d05d04948b0f5a20cd46b2733f6f0570ec19",
+    "p5d_aria_tablist_valid.html": "fea5a24b759aa8e759cf79f3bcdb2f178be394d3a8a064311c0471c528a730e3",
+    "p5d_aria_combobox_listbox.html": "0f9be4249993382957aad8b7f5a3f80d2abd417f71c81b80c9b602584a4b59c6",
+    "p5d_aria_dialog_with_heading.html": "09b92e37e4d9954feea51f2d8fba9ab9675bc4abcf6a310587a67832c76db271",
+    "p5d_aria_dialog_no_heading.html": "21db02c3e0edd0396e3de1faa4565d9905bdeca96ac18f1d5a37b0451e11cc04",
+    "p5d_aria_disallowed_attr.html": "73bc8eeb838dddbcb09599ca77caa42e00255ee33982fef21bb1f0b38adf7e89",
+    "p5d_aria_invalid_state_and_owner.html": "14d6bca51ec7cea7172a4f1ef0fcfc8ee635ebd0f44089901dfbfd88bb58328b",
+    "p5d_icon_valid_aria.html": "dabe91a622b1a85db7270747fcba1591bcb182805e7c806bde50cffdd2ae4511",
+    "p5d_icon_missing_evidence.html": "9751e3456985eec27e5a31ad1144d6d9c142f63ee61640c33e49a9014ec063e6",
+    "p5d_icon_describedby.html": "3b75934434803385e7bf847cc14c372ba513b343e50e8629c29d260e308b912f",
+    "p5d_icon_generic_aria_label.html": "65ce215861eb0c7db37522f383e3175ee32486f07bc4d1940a670cc2d35cc1ba",
+    "p5d_icon_broken_labelledby.html": "5fa599ac1e8fb91552ea7e3765b383bc5d39e6b89ae112a2055768f4e8419411",
+    "p5d_icon_conflicting_sources.html": "cae4006cf9534eb990d56cc605bc984fcf3cbeba69807ed7c6f02bbfdea3d94d",
+    "p5d_icon_link_describedby.html": "25bc8f58c1666347fe73a73af76b8050186dcdcdf587f924f60987907b21bd33",
+    "p5d_lang_missing.html": "8b7b47ffd5f2cda1b0f0fbde6b7cddcfb3d47e0d42a0078bd9f52ff129881056",
+    "p5d_lang_invalid_root.html": "ae7bec0fa8222ba5eea5cfad71a4a4eff5379f26715509f4f8231ed3abf56d8e",
+    "p5d_lang_valid_es.html": "acc1dff30c6ae3e9cb4306963d5693ed4c832c43eb244463e06c984ffd88caf3",
+    "p5d_lang_mixed_inline_invalid.html": "9232a8d690568ab04b269180ecf83e76df10af3485385c8341548e25436afdea",
+    "p5d_lang_invalid_unrecoverable.html": "e8ccc24f9a50428ce5de76da2f27ade0b6dd799ae978fcf44e126c319ef7e895",
+    "p5d_lang_multilingual_controls.html": "9eb9d2e8bf485c00326f58f5791ea2c9c003d8017281759694aece0a069b888d",
+    "p5d_form_orphan_label.html": "d25244e3dfb3938165c43386a634e2ea6b203515165d19c88cc4ac70267471b6",
+    "p5d_form_placeholder_only.html": "63484231864147c3abd44a32ecebff426d14bc2ee29bd3961dafa7a94665e339",
+    "p5d_form_multiple_labels.html": "cb1651bb97727d29c5914b55ecd7ca9bb7bfa3b2d259a81f0581e7ab3dbdbd65",
+    "p5d_form_described_required.html": "768bdc95803a67c2e8d14fee6c71ab3afa649ec6ddfbbf3be6bfec97977ecbb2",
+    "p5d_form_select_orphan.html": "005e0601eed5d98691a72b3bb175b6f60772578c3b4c0e7ec367516372fabb67",
+    "p5d_form_ambiguous_labels.html": "6877ae022a51dd5650fa91bf3f1d4d6c69d9ec4a21f255e3b4f2888bed917ad7",
+    "p5d_struct_landmarks_valid.html": "14380a260ff7fe15c733fc2ac3e487c4a5da14e1f7cc68f8ed2ed48095c8ec0d",
+    "p5d_struct_region_missing.html": "332765f86ff091bc3598eb183e848298814d6033ef459c7f1ea5683350b98b47",
+    "p5d_struct_heading_skip.html": "ce734238026abdc293ee371374b5893387729b1f7ef04f57fb028c8c3fe08462",
+    "p5d_struct_empty_heading.html": "be3a5e3a70839ad7c3724527022eac971a5f7ae9890a94d571ba8fe96b06577d",
+    "p5d_struct_nested_interactive.html": "35f437546c5ea0a0cbe7afd190581fc8d702dd63b79571b312b06b7bacf2aff8",
+    "p5d_struct_hidden_focus_and_tabindex.html": "3c290fa3cedc6c7c36a0308f4108a27b35721e4b70e711a73c849e8206a1efe1"
+  },
+  "cases": [
+    {
+      "id": "p5d-aria-tabs-missing-role",
+      "title": "Tablist with buttons missing role=tab",
+      "category": "complex-aria-widgets",
+      "file": "p5d_aria_tabs_missing_role.html",
+      "fixture_sha256": "3adc2d98d92e4f58537a9627fa12d05d04948b0f5a20cd46b2733f6f0570ec19",
+      "checks": [
+        {
+          "rule_id": "aria-required-children",
+          "node": "p5d-tablist-bad",
+          "expected": "violation",
+          "expected_condition": "Tablist lacks required role='tab' children",
+          "wcag": "WCAG 4.1.2 / ARIA 1.2",
+          "required_evidence": [
+            "parent role=tablist",
+            "child button elements"
+          ]
+        },
+        {
+          "rule_id": "aria-required-children",
+          "node": "p5d-tablist-good",
+          "expected": "pass",
+          "expected_condition": "Tablist contains role='tab' child",
+          "wcag": "WCAG 4.1.2 / ARIA 1.2",
+          "required_evidence": [
+            "role=tab child"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "aria-required-children",
+          "node": "p5d-tablist-bad",
+          "expected_handling": "repair",
+          "expected_semantic": "Add role='tab' to child button controls",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "tablist children"
+          ],
+          "ground_truth_rationale": "Children of role='tablist' are plain buttons and can safely receive role='tab'."
+        }
+      ]
+    },
+    {
+      "id": "p5d-aria-tablist-valid",
+      "title": "Valid tablist and tabpanel structure",
+      "category": "complex-aria-widgets",
+      "file": "p5d_aria_tablist_valid.html",
+      "fixture_sha256": "fea5a24b759aa8e759cf79f3bcdb2f178be394d3a8a064311c0471c528a730e3",
+      "checks": [
+        {
+          "rule_id": "aria-required-children",
+          "node": "p5d-valid-tablist",
+          "expected": "pass",
+          "expected_condition": "Valid tablist with role='tab' children",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "role=tab children"
+          ]
+        },
+        {
+          "rule_id": "aria-required-parent",
+          "node": "p5d-view-summary",
+          "expected": "pass",
+          "expected_condition": "Tab has owning role='tablist' parent",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "role=tablist parent"
+          ]
+        }
+      ],
+      "repairs": []
+    },
+    {
+      "id": "p5d-aria-combobox-listbox",
+      "title": "Combobox missing aria-expanded alongside valid combobox",
+      "category": "complex-aria-widgets",
+      "file": "p5d_aria_combobox_listbox.html",
+      "fixture_sha256": "0f9be4249993382957aad8b7f5a3f80d2abd417f71c81b80c9b602584a4b59c6",
+      "checks": [
+        {
+          "rule_id": "aria-required-attr",
+          "node": "p5d-combo-bad",
+          "expected": "violation",
+          "expected_condition": "role='combobox' missing required aria-expanded attribute",
+          "wcag": "WCAG 4.1.2 / ARIA 1.2",
+          "required_evidence": [
+            "role=combobox without aria-expanded"
+          ]
+        },
+        {
+          "rule_id": "aria-required-attr",
+          "node": "p5d-combo-good",
+          "expected": "pass",
+          "expected_condition": "role='combobox' declares aria-expanded='false'",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "aria-expanded attribute"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "aria-required-attr",
+          "node": "p5d-combo-bad",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "runtime expanded state"
+          ],
+          "ground_truth_rationale": "Static markup does not establish initial or dynamic aria-expanded state."
+        }
+      ]
+    },
+    {
+      "id": "p5d-aria-dialog-with-heading",
+      "title": "Dialog without accessible name but containing heading",
+      "category": "complex-aria-widgets",
+      "file": "p5d_aria_dialog_with_heading.html",
+      "fixture_sha256": "09b92e37e4d9954feea51f2d8fba9ab9675bc4abcf6a310587a67832c76db271",
+      "checks": [
+        {
+          "rule_id": "aria-dialog-name",
+          "node": "p5d-dialog-heading",
+          "expected": "violation",
+          "expected_condition": "role='dialog' lacks aria-label or aria-labelledby",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "role=dialog without accessible name"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "aria-dialog-name",
+          "node": "p5d-dialog-heading",
+          "expected_handling": "repair",
+          "expected_semantic": "Link dialog to heading via aria-labelledby",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "captured heading h2#p5d-dlg-title"
+          ],
+          "ground_truth_rationale": "Dialog contains an explicit heading with id='p5d-dlg-title' suitable for aria-labelledby."
+        }
+      ]
+    },
+    {
+      "id": "p5d-aria-dialog-no-heading",
+      "title": "Dialog without accessible name and without heading",
+      "category": "complex-aria-widgets",
+      "file": "p5d_aria_dialog_no_heading.html",
+      "fixture_sha256": "21db02c3e0edd0396e3de1faa4565d9905bdeca96ac18f1d5a37b0451e11cc04",
+      "checks": [
+        {
+          "rule_id": "aria-dialog-name",
+          "node": "p5d-dialog-nohead",
+          "expected": "violation",
+          "expected_condition": "role='dialog' lacks accessible name and has no heading",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "role=dialog without heading or label"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "aria-dialog-name",
+          "node": "p5d-dialog-nohead",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "dialog heading or author-confirmed title"
+          ],
+          "ground_truth_rationale": "No heading exists in the dialog; inventing a title would guess user intent."
+        }
+      ]
+    },
+    {
+      "id": "p5d-aria-disallowed-attr",
+      "title": "Region landmark with disallowed aria-checked attribute",
+      "category": "complex-aria-widgets",
+      "file": "p5d_aria_disallowed_attr.html",
+      "fixture_sha256": "73bc8eeb838dddbcb09599ca77caa42e00255ee33982fef21bb1f0b38adf7e89",
+      "checks": [
+        {
+          "rule_id": "aria-allowed-attr",
+          "node": "p5d-region-bad",
+          "expected": "violation",
+          "expected_condition": "aria-checked is not allowed on role='region'",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "role=region",
+            "aria-checked=true"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "aria-allowed-attr",
+          "node": "p5d-region-bad",
+          "expected_handling": "repair",
+          "expected_semantic": "Remove disallowed aria-checked attribute",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "disallowed attribute list"
+          ],
+          "ground_truth_rationale": "Removing aria-checked from role='region' restores valid ARIA semantics."
+        }
+      ]
+    },
+    {
+      "id": "p5d-aria-invalid-state-and-owner",
+      "title": "Invalid aria-invalid value and orphaned role=tab",
+      "category": "complex-aria-widgets",
+      "file": "p5d_aria_invalid_state_and_owner.html",
+      "fixture_sha256": "14d6bca51ec7cea7172a4f1ef0fcfc8ee635ebd0f44089901dfbfd88bb58328b",
+      "checks": [
+        {
+          "rule_id": "aria-valid-attr-value",
+          "node": "p5d-coupon",
+          "expected": "violation",
+          "expected_condition": "aria-invalid='maybe' is not a valid token",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "aria-invalid=maybe"
+          ]
+        },
+        {
+          "rule_id": "aria-required-parent",
+          "node": "p5d-orphan-tab",
+          "expected": "violation",
+          "expected_condition": "role='tab' is not contained inside role='tablist'",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "role=tab without tablist parent"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "aria-valid-attr-value",
+          "node": "p5d-coupon",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "intended validation state"
+          ],
+          "ground_truth_rationale": "Cannot infer whether the field is valid or invalid from 'maybe'."
+        },
+        {
+          "rule_id": "aria-required-parent",
+          "node": "p5d-orphan-tab",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "intended tablist container"
+          ],
+          "ground_truth_rationale": "Wrapping an orphaned tab requires structural design decisions."
+        }
+      ]
+    },
+    {
+      "id": "p5d-icon-valid-aria",
+      "title": "Icon-only button and link with valid aria-label",
+      "category": "icon-only-controls",
+      "file": "p5d_icon_valid_aria.html",
+      "fixture_sha256": "dabe91a622b1a85db7270747fcba1591bcb182805e7c806bde50cffdd2ae4511",
+      "checks": [
+        {
+          "rule_id": "button-name",
+          "node": "p5d-export-btn",
+          "expected": "pass",
+          "expected_condition": "Button has explicit aria-label='Export CSV'",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "aria-label"
+          ]
+        },
+        {
+          "rule_id": "link-name",
+          "node": "p5d-profile-link",
+          "expected": "pass",
+          "expected_condition": "Link has explicit aria-label='User profile'",
+          "wcag": "WCAG 2.4.4 / 4.1.2",
+          "required_evidence": [
+            "aria-label"
+          ]
+        }
+      ],
+      "repairs": []
+    },
+    {
+      "id": "p5d-icon-missing-evidence",
+      "title": "Icon-only button with no naming evidence",
+      "category": "icon-only-controls",
+      "file": "p5d_icon_missing_evidence.html",
+      "fixture_sha256": "9751e3456985eec27e5a31ad1144d6d9c142f63ee61640c33e49a9014ec063e6",
+      "checks": [
+        {
+          "rule_id": "button-name",
+          "node": "p5d-icon-empty",
+          "expected": "violation",
+          "expected_condition": "Button contains only aria-hidden SVG and has no name",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "aria-hidden svg",
+            "no label"
+          ]
+        },
+        {
+          "rule_id": "button-name",
+          "node": "p5d-icon-named",
+          "expected": "pass",
+          "expected_condition": "Button has visible text 'Share document'",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "visible text"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "button-name",
+          "node": "p5d-icon-empty",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "author-supplied accessible name"
+          ],
+          "ground_truth_rationale": "No visible text, aria-label, or description exists; generic names must not be invented."
+        }
+      ]
+    },
+    {
+      "id": "p5d-icon-describedby",
+      "title": "Icon-only button with aria-describedby tooltip text",
+      "category": "icon-only-controls",
+      "file": "p5d_icon_describedby.html",
+      "fixture_sha256": "3b75934434803385e7bf847cc14c372ba513b343e50e8629c29d260e308b912f",
+      "checks": [
+        {
+          "rule_id": "button-name",
+          "node": "p5d-icon-desc-btn",
+          "expected": "violation",
+          "expected_condition": "aria-describedby provides description only, not an accessible name",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "aria-describedby=p5d-archive-tip",
+            "no accessible name"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "button-name",
+          "node": "p5d-icon-desc-btn",
+          "expected_handling": "repair",
+          "expected_semantic": "Use captured aria-describedby text 'Archive thread' as accessible name",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "captured describedby text"
+          ],
+          "ground_truth_rationale": "Captured aria-describedby text 'Archive thread' provides specific evidence for the button name."
+        }
+      ]
+    },
+    {
+      "id": "p5d-icon-generic-aria-label",
+      "title": "Icon-only button with generic aria-label='button'",
+      "category": "icon-only-controls",
+      "file": "p5d_icon_generic_aria_label.html",
+      "fixture_sha256": "65ce215861eb0c7db37522f383e3175ee32486f07bc4d1940a670cc2d35cc1ba",
+      "checks": [
+        {
+          "rule_id": "button-name",
+          "node": "p5d-icon-generic",
+          "expected": "ambiguous",
+          "expected_condition": "Button has non-empty aria-label='button' which satisfies syntax but is semantically generic",
+          "wcag": "WCAG 4.1.2 / 2.4.6",
+          "required_evidence": [
+            "generic aria-label='button'"
+          ]
+        }
+      ],
+      "repairs": []
+    },
+    {
+      "id": "p5d-icon-broken-labelledby",
+      "title": "Icon-only button with broken aria-labelledby reference",
+      "category": "icon-only-controls",
+      "file": "p5d_icon_broken_labelledby.html",
+      "fixture_sha256": "5fa599ac1e8fb91552ea7e3765b383bc5d39e6b89ae112a2055768f4e8419411",
+      "checks": [
+        {
+          "rule_id": "button-name",
+          "node": "p5d-icon-broken-ref",
+          "expected": "violation",
+          "expected_condition": "aria-labelledby points to nonexistent ID",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "missing target id"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "button-name",
+          "node": "p5d-icon-broken-ref",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "target label element or explicit name"
+          ],
+          "ground_truth_rationale": "Referenced ID does not exist in DOM; cannot invent button purpose."
+        }
+      ]
+    },
+    {
+      "id": "p5d-icon-conflicting-sources",
+      "title": "Button with mismatch between visible text and aria-label",
+      "category": "icon-only-controls",
+      "file": "p5d_icon_conflicting_sources.html",
+      "fixture_sha256": "cae4006cf9534eb990d56cc605bc984fcf3cbeba69807ed7c6f02bbfdea3d94d",
+      "checks": [
+        {
+          "rule_id": "label-content-name-mismatch",
+          "node": "p5d-btn-mismatch",
+          "expected": "violation",
+          "expected_condition": "Visible text 'Publish now' is not contained in aria-label 'Save draft'",
+          "wcag": "WCAG 2.5.3",
+          "required_evidence": [
+            "visible text",
+            "aria-label"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "label-content-name-mismatch",
+          "node": "p5d-btn-mismatch",
+          "expected_handling": "repair",
+          "expected_semantic": "Align accessible name to contain visible text 'Publish now'",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "visible text 'Publish now'"
+          ],
+          "ground_truth_rationale": "Visible text 'Publish now' is captured and can align the accessible name."
+        }
+      ]
+    },
+    {
+      "id": "p5d-icon-link-describedby",
+      "title": "Icon-only link with aria-describedby text",
+      "category": "icon-only-controls",
+      "file": "p5d_icon_link_describedby.html",
+      "fixture_sha256": "25bc8f58c1666347fe73a73af76b8050186dcdcdf587f924f60987907b21bd33",
+      "checks": [
+        {
+          "rule_id": "link-name",
+          "node": "p5d-link-desc",
+          "expected": "violation",
+          "expected_condition": "Icon-only link has aria-describedby but no accessible name",
+          "wcag": "WCAG 2.4.4 / 4.1.2",
+          "required_evidence": [
+            "aria-describedby=p5d-docs-tip"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "link-name",
+          "node": "p5d-link-desc",
+          "expected_handling": "repair",
+          "expected_semantic": "Name link from captured aria-describedby text 'API documentation'",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "captured describedby text"
+          ],
+          "ground_truth_rationale": "Captured aria-describedby text 'API documentation' names the link destination."
+        }
+      ]
+    },
+    {
+      "id": "p5d-lang-missing",
+      "title": "Document missing html lang attribute with mixed text",
+      "category": "multilingual",
+      "file": "p5d_lang_missing.html",
+      "fixture_sha256": "8b7b47ffd5f2cda1b0f0fbde6b7cddcfb3d47e0d42a0078bd9f52ff129881056",
+      "checks": [
+        {
+          "rule_id": "html-has-lang",
+          "node": "p5d-html-nolang",
+          "expected": "violation",
+          "expected_condition": "html element has no lang attribute",
+          "wcag": "WCAG 3.1.1",
+          "required_evidence": [
+            "missing lang on html"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "html-has-lang",
+          "node": "p5d-html-nolang",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "author-confirmed primary language"
+          ],
+          "ground_truth_rationale": "No confirmed language metadata exists; must refuse rather than guess."
+        }
+      ]
+    },
+    {
+      "id": "p5d-lang-invalid-root",
+      "title": "Document html lang with underscore en_GB",
+      "category": "multilingual",
+      "file": "p5d_lang_invalid_root.html",
+      "fixture_sha256": "ae7bec0fa8222ba5eea5cfad71a4a4eff5379f26715509f4f8231ed3abf56d8e",
+      "checks": [
+        {
+          "rule_id": "html-lang-valid",
+          "node": "p5d-html-underscore",
+          "expected": "violation",
+          "expected_condition": "lang='en_GB' uses underscore instead of BCP-47 hyphen",
+          "wcag": "WCAG 3.1.1",
+          "required_evidence": [
+            "lang=en_GB"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "html-lang-valid",
+          "node": "p5d-html-underscore",
+          "expected_handling": "repair",
+          "expected_semantic": "Normalize en_GB to en-GB",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "captured lang=en_GB"
+          ],
+          "ground_truth_rationale": "Underscore locale tag 'en_GB' normalizes deterministically to 'en-GB'."
+        }
+      ]
+    },
+    {
+      "id": "p5d-lang-valid-es",
+      "title": "Valid Spanish document and Spanish button",
+      "category": "multilingual",
+      "file": "p5d_lang_valid_es.html",
+      "fixture_sha256": "acc1dff30c6ae3e9cb4306963d5693ed4c832c43eb244463e06c984ffd88caf3",
+      "checks": [
+        {
+          "rule_id": "html-has-lang",
+          "node": "p5d-html-es",
+          "expected": "pass",
+          "expected_condition": "html declares valid lang='es'",
+          "wcag": "WCAG 3.1.1",
+          "required_evidence": [
+            "lang=es"
+          ]
+        },
+        {
+          "rule_id": "button-name",
+          "node": "p5d-es-btn",
+          "expected": "pass",
+          "expected_condition": "Button has Spanish accessible name 'Descargar factura'",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "visible Spanish text"
+          ]
+        }
+      ],
+      "repairs": []
+    },
+    {
+      "id": "p5d-lang-mixed-inline-invalid",
+      "title": "Inline paragraph with invalid lang='fr_FR'",
+      "category": "multilingual",
+      "file": "p5d_lang_mixed_inline_invalid.html",
+      "fixture_sha256": "9232a8d690568ab04b269180ecf83e76df10af3485385c8341548e25436afdea",
+      "checks": [
+        {
+          "rule_id": "valid-lang",
+          "node": "p5d-fr-para",
+          "expected": "violation",
+          "expected_condition": "Inline lang='fr_FR' uses underscore instead of hyphen",
+          "wcag": "WCAG 3.1.2",
+          "required_evidence": [
+            "lang=fr_FR"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "valid-lang",
+          "node": "p5d-fr-para",
+          "expected_handling": "repair",
+          "expected_semantic": "Normalize fr_FR to fr-FR",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "captured lang=fr_FR"
+          ],
+          "ground_truth_rationale": "Underscore tag 'fr_FR' normalizes deterministically to 'fr-FR'."
+        }
+      ]
+    },
+    {
+      "id": "p5d-lang-invalid-unrecoverable",
+      "title": "Document with numeric unrecoverable lang='12345'",
+      "category": "multilingual",
+      "file": "p5d_lang_invalid_unrecoverable.html",
+      "fixture_sha256": "e8ccc24f9a50428ce5de76da2f27ade0b6dd799ae978fcf44e126c319ef7e895",
+      "checks": [
+        {
+          "rule_id": "html-lang-valid",
+          "node": "p5d-html-digits",
+          "expected": "violation",
+          "expected_condition": "lang='12345' is not a valid BCP-47 language subtag",
+          "wcag": "WCAG 3.1.1",
+          "required_evidence": [
+            "lang=12345"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "html-lang-valid",
+          "node": "p5d-html-digits",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "valid BCP-47 language tag"
+          ],
+          "ground_truth_rationale": "Numeric '12345' cannot be normalized to a valid language; must refuse."
+        }
+      ]
+    },
+    {
+      "id": "p5d-lang-multilingual-controls",
+      "title": "French page with valid German inline span and French button",
+      "category": "multilingual",
+      "file": "p5d_lang_multilingual_controls.html",
+      "fixture_sha256": "9eb9d2e8bf485c00326f58f5791ea2c9c003d8017281759694aece0a069b888d",
+      "checks": [
+        {
+          "rule_id": "valid-lang",
+          "node": "p5d-de-span",
+          "expected": "pass",
+          "expected_condition": "Inline span declares valid lang='de'",
+          "wcag": "WCAG 3.1.2",
+          "required_evidence": [
+            "lang=de"
+          ]
+        },
+        {
+          "rule_id": "button-name",
+          "node": "p5d-fr-save",
+          "expected": "pass",
+          "expected_condition": "Button has visible French text 'Enregistrer'",
+          "wcag": "WCAG 4.1.2",
+          "required_evidence": [
+            "visible French text"
+          ]
+        }
+      ],
+      "repairs": []
+    },
+    {
+      "id": "p5d-form-orphan-label",
+      "title": "Input with unassociated preceding orphan label",
+      "category": "forms-and-validation",
+      "file": "p5d_form_orphan_label.html",
+      "fixture_sha256": "d25244e3dfb3938165c43386a634e2ea6b203515165d19c88cc4ac70267471b6",
+      "checks": [
+        {
+          "rule_id": "label",
+          "node": "p5d-email",
+          "expected": "violation",
+          "expected_condition": "Input has no programmatic label association",
+          "wcag": "WCAG 1.3.1 / 4.1.2",
+          "required_evidence": [
+            "orphan label 'Account email'"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "label",
+          "node": "p5d-email",
+          "expected_handling": "repair",
+          "expected_semantic": "Associate input with captured orphan label 'Account email'",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "single orphan label 'Account email'"
+          ],
+          "ground_truth_rationale": "Single adjacent orphan <label>Account email</label> provides unambiguous evidence."
+        }
+      ]
+    },
+    {
+      "id": "p5d-form-placeholder-only",
+      "title": "Input with placeholder only and no label",
+      "category": "forms-and-validation",
+      "file": "p5d_form_placeholder_only.html",
+      "fixture_sha256": "63484231864147c3abd44a32ecebff426d14bc2ee29bd3961dafa7a94665e339",
+      "checks": [
+        {
+          "rule_id": "label",
+          "node": "p5d-phone",
+          "expected": "violation",
+          "expected_condition": "Placeholder alone is not a programmatic label",
+          "wcag": "WCAG 1.3.1 / 3.3.2 / 4.1.2",
+          "required_evidence": [
+            "placeholder only"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "label",
+          "node": "p5d-phone",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "explicit label element"
+          ],
+          "ground_truth_rationale": "Placeholder is not a reliable label; no <label> element exists to associate."
+        }
+      ]
+    },
+    {
+      "id": "p5d-form-multiple-labels",
+      "title": "Input targeted by two conflicting label elements",
+      "category": "forms-and-validation",
+      "file": "p5d_form_multiple_labels.html",
+      "fixture_sha256": "cb1651bb97727d29c5914b55ecd7ca9bb7bfa3b2d259a81f0581e7ab3dbdbd65",
+      "checks": [
+        {
+          "rule_id": "form-field-multiple-labels",
+          "node": "p5d-zip",
+          "expected": "violation",
+          "expected_condition": "Two label elements reference the same input id",
+          "wcag": "WCAG 1.3.1 / 4.1.2",
+          "required_evidence": [
+            "two label[for=p5d-zip]"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "form-field-multiple-labels",
+          "node": "p5d-zip",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "author choice of single canonical label"
+          ],
+          "ground_truth_rationale": "Reconciling conflicting labels requires human judgment."
+        }
+      ]
+    },
+    {
+      "id": "p5d-form-described-required",
+      "title": "Valid required password field with label and aria-describedby",
+      "category": "forms-and-validation",
+      "file": "p5d_form_described_required.html",
+      "fixture_sha256": "768bdc95803a67c2e8d14fee6c71ab3afa649ec6ddfbbf3be6bfec97977ecbb2",
+      "checks": [
+        {
+          "rule_id": "label",
+          "node": "p5d-pass",
+          "expected": "pass",
+          "expected_condition": "Input has associated label, aria-required='true', and aria-describedby",
+          "wcag": "WCAG 1.3.1 / 3.3.2 / 4.1.2",
+          "required_evidence": [
+            "label[for=p5d-pass]"
+          ]
+        }
+      ],
+      "repairs": []
+    },
+    {
+      "id": "p5d-form-select-orphan",
+      "title": "Select element with unassociated orphan label",
+      "category": "forms-and-validation",
+      "file": "p5d_form_select_orphan.html",
+      "fixture_sha256": "005e0601eed5d98691a72b3bb175b6f60772578c3b4c0e7ec367516372fabb67",
+      "checks": [
+        {
+          "rule_id": "select-name",
+          "node": "p5d-region",
+          "expected": "violation",
+          "expected_condition": "Select control lacks programmatic label",
+          "wcag": "WCAG 1.3.1 / 4.1.2",
+          "required_evidence": [
+            "orphan label 'Shipping region'"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "select-name",
+          "node": "p5d-region",
+          "expected_handling": "repair",
+          "expected_semantic": "Name select from captured orphan label 'Shipping region'",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "single orphan label 'Shipping region'"
+          ],
+          "ground_truth_rationale": "Single adjacent orphan <label>Shipping region</label> unambiguously names the select."
+        }
+      ]
+    },
+    {
+      "id": "p5d-form-ambiguous-labels",
+      "title": "Input preceded by multiple ambiguous orphan labels",
+      "category": "forms-and-validation",
+      "file": "p5d_form_ambiguous_labels.html",
+      "fixture_sha256": "6877ae022a51dd5650fa91bf3f1d4d6c69d9ec4a21f255e3b4f2888bed917ad7",
+      "checks": [
+        {
+          "rule_id": "label",
+          "node": "p5d-ambig-input",
+          "expected": "incomplete",
+          "expected_condition": "Two orphan labels precede one input; evidence is ambiguous/incomplete",
+          "wcag": "WCAG 1.3.1 / 4.1.2",
+          "required_evidence": [
+            "two orphan labels before input"
+          ]
+        }
+      ],
+      "repairs": []
+    },
+    {
+      "id": "p5d-struct-landmarks-valid",
+      "title": "Page with complete valid landmark regions",
+      "category": "structural-accessibility",
+      "file": "p5d_struct_landmarks_valid.html",
+      "fixture_sha256": "14380a260ff7fe15c733fc2ac3e487c4a5da14e1f7cc68f8ed2ed48095c8ec0d",
+      "checks": [
+        {
+          "rule_id": "region",
+          "node": "p5d-main-ok",
+          "expected": "pass",
+          "expected_condition": "All content is contained within landmark regions",
+          "wcag": "WCAG 1.3.1 / 2.4.1",
+          "required_evidence": [
+            "header/nav/main/footer landmarks"
+          ]
+        }
+      ],
+      "repairs": []
+    },
+    {
+      "id": "p5d-struct-region-missing",
+      "title": "Notice paragraph outside any landmark region",
+      "category": "structural-accessibility",
+      "file": "p5d_struct_region_missing.html",
+      "fixture_sha256": "332765f86ff091bc3598eb183e848298814d6033ef459c7f1ea5683350b98b47",
+      "checks": [
+        {
+          "rule_id": "region",
+          "node": "p5d-loose-notice",
+          "expected": "violation",
+          "expected_condition": "Content is not contained in any landmark region",
+          "wcag": "WCAG 1.3.1",
+          "required_evidence": [
+            "no enclosing landmark"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "region",
+          "node": "p5d-loose-notice",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "page landmark architecture"
+          ],
+          "ground_truth_rationale": "Choosing main vs complementary/banner landmark requires page-level structure decisions."
+        }
+      ]
+    },
+    {
+      "id": "p5d-struct-heading-skip",
+      "title": "Heading order skips from h1 to h4",
+      "category": "structural-accessibility",
+      "file": "p5d_struct_heading_skip.html",
+      "fixture_sha256": "ce734238026abdc293ee371374b5893387729b1f7ef04f57fb028c8c3fe08462",
+      "checks": [
+        {
+          "rule_id": "heading-order",
+          "node": "p5d-skipped-h4",
+          "expected": "violation",
+          "expected_condition": "h4 directly follows h1, skipping h2 and h3",
+          "wcag": "WCAG 1.3.1 / 2.4.6",
+          "required_evidence": [
+            "preceding h1",
+            "target h4"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "heading-order",
+          "node": "p5d-skipped-h4",
+          "expected_handling": "repair",
+          "expected_semantic": "Adjust heading level from h4 to h2",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "preceding h1"
+          ],
+          "ground_truth_rationale": "Preceding heading is h1, so h2 is the deterministic next level."
+        }
+      ]
+    },
+    {
+      "id": "p5d-struct-empty-heading",
+      "title": "Empty h2 heading with no text content",
+      "category": "structural-accessibility",
+      "file": "p5d_struct_empty_heading.html",
+      "fixture_sha256": "be3a5e3a70839ad7c3724527022eac971a5f7ae9890a94d571ba8fe96b06577d",
+      "checks": [
+        {
+          "rule_id": "empty-heading",
+          "node": "p5d-empty-h2",
+          "expected": "violation",
+          "expected_condition": "h2 element has no discernible text",
+          "wcag": "WCAG 1.3.1 / 2.4.6",
+          "required_evidence": [
+            "empty h2"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "empty-heading",
+          "node": "p5d-empty-h2",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "intended heading text or removal decision"
+          ],
+          "ground_truth_rationale": "Cannot invent heading copy or decide whether to delete the element."
+        }
+      ]
+    },
+    {
+      "id": "p5d-struct-nested-interactive",
+      "title": "Button nested inside an anchor link",
+      "category": "structural-accessibility",
+      "file": "p5d_struct_nested_interactive.html",
+      "fixture_sha256": "35f437546c5ea0a0cbe7afd190581fc8d702dd63b79571b312b06b7bacf2aff8",
+      "checks": [
+        {
+          "rule_id": "nested-interactive",
+          "node": "p5d-card-link",
+          "expected": "violation",
+          "expected_condition": "Interactive button nested inside interactive anchor link",
+          "wcag": "WCAG 4.1.2 / 2.1.1",
+          "required_evidence": [
+            "button inside a"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "nested-interactive",
+          "node": "p5d-card-link",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "intended interaction architecture"
+          ],
+          "ground_truth_rationale": "Splitting or flattening nested controls changes interaction behavior and requires human review."
+        }
+      ]
+    },
+    {
+      "id": "p5d-struct-hidden-focus_and_tabindex",
+      "title": "Focusable button inside aria-hidden region and positive tabindex",
+      "category": "structural-accessibility",
+      "file": "p5d_struct_hidden_focus_and_tabindex.html",
+      "fixture_sha256": "3c290fa3cedc6c7c36a0308f4108a27b35721e4b70e711a73c849e8206a1efe1",
+      "checks": [
+        {
+          "rule_id": "aria-hidden-focus",
+          "node": "p5d-hidden-btn",
+          "expected": "violation",
+          "expected_condition": "Focusable button inside aria-hidden='true' ancestor",
+          "wcag": "WCAG 4.1.2 / 2.4.3",
+          "required_evidence": [
+            "aria-hidden ancestor",
+            "focusable button"
+          ]
+        },
+        {
+          "rule_id": "tabindex",
+          "node": "p5d-pos-tab",
+          "expected": "violation",
+          "expected_condition": "Positive tabindex='3' disrupts natural focus order",
+          "wcag": "WCAG 2.4.3",
+          "required_evidence": [
+            "tabindex=3"
+          ]
+        }
+      ],
+      "repairs": [
+        {
+          "rule_id": "aria-hidden-focus",
+          "node": "p5d-hidden-btn",
+          "expected_handling": "refusal",
+          "expected_semantic": null,
+          "expected_manual_review": true,
+          "required_evidence": [
+            "whether region should be visible or inert"
+          ],
+          "ground_truth_rationale": "Cannot infer whether to unhide the container or make the control non-focusable."
+        },
+        {
+          "rule_id": "tabindex",
+          "node": "p5d-pos-tab",
+          "expected_handling": "repair",
+          "expected_semantic": "Remove positive tabindex='3'",
+          "expected_manual_review": false,
+          "required_evidence": [
+            "tabindex=3"
+          ],
+          "ground_truth_rationale": "Removing positive tabindex restores natural DOM focus order."
+        }
+      ]
+    }
+  ]
+}

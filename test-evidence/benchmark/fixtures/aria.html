@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" id="html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark: ARIA attributes and relationships</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;color:#111;background:#fff}main>*{margin:1rem 0}</style>
+</head>
+<body>
+<main>
+<h1>ARIA attributes and relationships</h1>
+<div role="checkbox" tabindex="0" id="cb-no-checked">Accept terms</div>
+<div role="checkbox" tabindex="0" aria-checked="false" id="cb-valid">Newsletter</div>
+<div role="button" tabindex="0" aria-checked="true" id="btn-bad-aria">Toggle</div>
+<div role="button" tabindex="0" aria-pressed="notabool" id="btn-bad-value">Bold</div>
+<div role="button" tabindex="0" aria-labelledby="no-such-id" id="btn-broken-ref">?</div>
+<div role="banana" id="bad-role">Fruit</div>
+<div role="listbox" id="listbox-bad-child"><div role="button" tabindex="0" id="listbox-bad-btn">One</div></div>
+<div role="option" aria-selected="false" id="option-orphan">Standalone option</div>
+<button type="button" aria-lable="Save" id="btn-typo-aria">Save</button>
+</main>
+</body>
+</html>

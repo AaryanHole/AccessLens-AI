@@ -1,0 +1,244 @@
+{
+  "packet_version": 1,
+  "description": "Blinded human semantic review packet. Pipeline identity is removed.",
+  "dimensions": [
+    "usefulness",
+    "accessible_name_quality",
+    "preservation",
+    "aria_correctness",
+    "regression_risk"
+  ],
+  "items": [
+    {
+      "item_id": "HSR-001",
+      "rule_id": "button-name",
+      "node": "btn-icon-only",
+      "case_id": "buttons",
+      "fixture_file": "buttons.html",
+      "before_snippet": "<button type=\"button\" id=\"btn-icon-only\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle>",
+      "patch_kind": "markup",
+      "patch_code": "<button type=\"button\" id=\"btn-icon-only\" aria-label=\"Button\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+      "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+    },
+    {
+      "item_id": "HSR-002",
+      "rule_id": "input-button-name",
+      "node": "inp-submit-empty",
+      "case_id": "buttons",
+      "fixture_file": "buttons.html",
+      "before_snippet": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\"></div>",
+      "patch_kind": "markup",
+      "patch_code": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\" aria-label=\"Button\">",
+      "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+    },
+    {
+      "item_id": "HSR-003",
+      "rule_id": "link-name",
+      "node": "link-empty",
+      "case_id": "names_aria",
+      "fixture_file": "names_aria.html",
+      "before_snippet": "<a href=\"/help\" id=\"link-empty\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect>",
+      "patch_kind": "markup",
+      "patch_code": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+      "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+    },
+    {
+      "item_id": "HSR-004",
+      "rule_id": "label-content-name-mismatch",
+      "node": "btn-name-mismatch",
+      "case_id": "names_aria",
+      "fixture_file": "names_aria.html",
+      "before_snippet": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Remove\">Delete</button>",
+      "patch_kind": "markup",
+      "patch_code": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+      "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented."
+    },
+    {
+      "item_id": "HSR-005",
+      "rule_id": "image-alt",
+      "node": "img-no-alt",
+      "case_id": "images",
+      "fixture_file": "images.html",
+      "before_snippet": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\"></p>",
+      "patch_kind": "markup",
+      "patch_code": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+      "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule."
+    },
+    {
+      "item_id": "HSR-006",
+      "rule_id": "label",
+      "node": "inp-unlabeled",
+      "case_id": "forms",
+      "fixture_file": "forms.html",
+      "before_snippet": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\"></p>",
+      "patch_kind": "markup",
+      "patch_code": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Backup email\">",
+      "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute."
+    },
+    {
+      "item_id": "HSR-007",
+      "rule_id": "label",
+      "node": "inp-unlabeled",
+      "case_id": "forms",
+      "fixture_file": "forms.html",
+      "before_snippet": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\"></p>",
+      "patch_kind": "markup",
+      "patch_code": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Inp unlabeled\">",
+      "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name or id."
+    },
+    {
+      "item_id": "HSR-008",
+      "rule_id": "select-name",
+      "node": "sel-unlabeled",
+      "case_id": "forms",
+      "fixture_file": "forms.html",
+      "before_snippet": "<select name=\"topic\" id=\"sel-unlabeled\"><option>One</option>",
+      "patch_kind": "markup",
+      "patch_code": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+      "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+    },
+    {
+      "item_id": "HSR-009",
+      "rule_id": "tabindex",
+      "node": "btn-tabindex",
+      "case_id": "keyboard",
+      "fixture_file": "keyboard.html",
+      "before_snippet": "<button type=\"button\" tabindex=\"3\" id=\"btn-tabindex\">Third</button>",
+      "patch_kind": "markup",
+      "patch_code": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+      "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again."
+    },
+    {
+      "item_id": "HSR-010",
+      "rule_id": "color-contrast",
+      "node": "p-low",
+      "case_id": "contrast",
+      "fixture_file": "contrast.html",
+      "before_snippet": "<p class=\"low\" id=\"p-low\">Low-contrast release note text that is hard to read.</p>",
+      "patch_kind": "css",
+      "patch_code": "#p-low {\n  color: #000000 !important;\n}",
+      "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000."
+    },
+    {
+      "item_id": "HSR-011",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "case_id": "multilingual_missing_lang",
+      "fixture_file": "multilingual_missing_lang.html",
+      "before_snippet": "<html id=\"html\">",
+      "patch_kind": "attribute",
+      "patch_code": "<html id=\"html\" lang=\"en\">",
+      "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged."
+    },
+    {
+      "item_id": "HSR-012",
+      "rule_id": "button-name",
+      "node": "p4-search-icon",
+      "case_id": "p4-icon-action",
+      "fixture_file": "p4_icon_button.html",
+      "before_snippet": "<button id=\"p4-search-icon\" type=\"button\">\n      <svg aria-hidden=\"true\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg>\n    </button>",
+      "patch_kind": "markup",
+      "patch_code": "<button id=\"p4-search-icon\" type=\"button\" aria-label=\"Button\">\n      <svg aria-hidden=\"true\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg>\n    </button>",
+      "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+    },
+    {
+      "item_id": "HSR-013",
+      "rule_id": "label-content-name-mismatch",
+      "node": "p4-delete-item",
+      "case_id": "p4-delete-label",
+      "fixture_file": "p4_label_content.html",
+      "before_snippet": "<button id=\"p4-delete-item\" type=\"button\" aria-label=\"Remove\"><span>Delete</span></button>",
+      "patch_kind": "markup",
+      "patch_code": "<button id=\"p4-delete-item\" type=\"button\" aria-label=\"Delete\"><span>Delete</span></button>",
+      "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented."
+    },
+    {
+      "item_id": "HSR-014",
+      "rule_id": "link-name",
+      "node": "p4-install-link",
+      "case_id": "p4-install-link",
+      "fixture_file": "p4_empty_link.html",
+      "before_snippet": "<a id=\"p4-install-link\" href=\"/guides/install\"></a>",
+      "patch_kind": "markup",
+      "patch_code": "<a id=\"p4-install-link\" href=\"/guides/install\" aria-label=\"Install\"></a>",
+      "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+    },
+    {
+      "item_id": "HSR-015",
+      "rule_id": "label",
+      "node": "p4-email-input",
+      "case_id": "p4-contact-fields",
+      "fixture_file": "p4_form_fields.html",
+      "before_snippet": "<input id=\"p4-email-input\" name=\"email\" type=\"email\">",
+      "patch_kind": "markup",
+      "patch_code": "<input id=\"p4-email-input\" name=\"email\" type=\"email\" aria-label=\"Email\">",
+      "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute."
+    },
+    {
+      "item_id": "HSR-016",
+      "rule_id": "label",
+      "node": "p4-email-input",
+      "case_id": "p4-contact-fields",
+      "fixture_file": "p4_form_fields.html",
+      "before_snippet": "<input id=\"p4-email-input\" name=\"email\" type=\"email\">",
+      "patch_kind": "markup",
+      "patch_code": "<input id=\"p4-email-input\" name=\"email\" type=\"email\" aria-label=\"P4 email input\">",
+      "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name or id."
+    },
+    {
+      "item_id": "HSR-017",
+      "rule_id": "select-name",
+      "node": "p4-country-select",
+      "case_id": "p4-contact-fields",
+      "fixture_file": "p4_form_fields.html",
+      "before_snippet": "<select id=\"p4-country-select\" name=\"country\">\n      <option value=\"us\">United States</option>\n      <option value=\"gb\">United Kingdom</option>\n    </select>",
+      "patch_kind": "markup",
+      "patch_code": "<select id=\"p4-country-select\" name=\"country\" aria-label=\"Country\">\n      <option value=\"us\">United States</option>\n      <option value=\"gb\">United Kingdom</option>\n    </select>",
+      "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy."
+    },
+    {
+      "item_id": "HSR-018",
+      "rule_id": "image-alt",
+      "node": "p4-revenue-chart",
+      "case_id": "p4-revenue-image",
+      "fixture_file": "p4_image_alt.html",
+      "before_snippet": "<img id=\"p4-revenue-chart\" src=\"revenue-chart.png\" width=\"320\" height=\"180\">",
+      "patch_kind": "markup",
+      "patch_code": "<img id=\"p4-revenue-chart\" src=\"revenue-chart.png\" width=\"320\" height=\"180\" alt=\"\">",
+      "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule."
+    },
+    {
+      "item_id": "HSR-019",
+      "rule_id": "tabindex",
+      "node": "p4-second-step",
+      "case_id": "p4-step-order",
+      "fixture_file": "p4_tabindex.html",
+      "before_snippet": "<button id=\"p4-second-step\" type=\"button\" tabindex=\"2\">Second</button>",
+      "patch_kind": "markup",
+      "patch_code": "<button id=\"p4-second-step\" type=\"button\">Second</button>",
+      "rationale": "Removes tabindex=\"2\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again."
+    },
+    {
+      "item_id": "HSR-020",
+      "rule_id": "color-contrast",
+      "node": "p4-low-contrast",
+      "case_id": "p4-low-contrast-notice",
+      "fixture_file": "p4_contrast.html",
+      "before_snippet": "<p id=\"p4-low-contrast\" style=\"color:#b3b3b3;background-color:#ffffff;\">Low contrast notice text</p>",
+      "patch_kind": "css",
+      "patch_code": "#p4-low-contrast {\n  color: #000000 !important;\n}",
+      "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p4-low-contrast: #000000."
+    },
+    {
+      "item_id": "HSR-021",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "case_id": "p4-missing-page-language",
+      "fixture_file": "p4_missing_lang.html",
+      "before_snippet": "<html>",
+      "patch_kind": "attribute",
+      "patch_code": "<html lang=\"en\">",
+      "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged."
+    }
+  ]
+}

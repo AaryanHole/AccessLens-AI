@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Edge: nested interactive structural case</title>
+</head>
+<body>
+<h1>Edge: nested interactive structural case</h1>
+<a id="link-containing-button" href="/x">
+  <button id="inner-btn">Click</button>
+</a>
+<button id="button-containing-link">
+  <a id="inner-link" href="/y">Link</a>
+</button>
+<label for="tied-input" id="label-containing-button">
+  <button id="button-in-label">Button in label</button>
+</label>
+<input id="tied-input" type="text">
+</body>
+</html>

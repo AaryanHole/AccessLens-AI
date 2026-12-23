@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Phase 4 independent fixture: ambiguous cases</title>
+  <style>
+    .over-image { color:#777777; background-color:#ffffff; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Crect width='10' height='10' fill='%23000000'/%3E%3C/svg%3E"); }
+    .plain-pass { color:#111111; background-color:#ffffff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Ambiguous cases</h1>
+    <img id="p4-empty-alt-meaningful" src="chart.png" alt="" width="120" height="80">
+    <p id="p4-over-image" class="over-image">Text over a patterned image background.</p>
+    <p id="p4-plain-pass" class="plain-pass">Plain readable text.</p>
+    <button id="p4-icon-with-aria-label" type="button" aria-label="Open settings">
+      <svg aria-hidden="true" width="16" height="16"><circle cx="8" cy="8" r="5"></circle></svg>
+    </button>
+    <input id="p4-aria-label-input" type="search" aria-label="Search products">
+  </main>
+</body>
+</html>

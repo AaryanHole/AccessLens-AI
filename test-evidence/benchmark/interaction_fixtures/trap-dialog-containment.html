@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Interaction fixture</title></head><body>
+<button id="outside">Outside</button>
+<div id="cdlg" role="dialog" aria-modal="true" aria-label="Trapped dialog">
+  <button id="cdlg-a">First</button>
+  <button id="cdlg-b">Second</button>
+</div>
+<script>
+document.addEventListener('keydown', function (event) {
+  if (event.key !== 'Tab') return;
+  var active = document.activeElement;
+  if (!active || (active.id !== 'cdlg-a' && active.id !== 'cdlg-b')) return;
+  event.preventDefault();
+  document.getElementById(active.id === 'cdlg-a' ? 'cdlg-b' : 'cdlg-a').focus();
+});
+</script>
+</body></html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" id="html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark: keyboard navigation and focus</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;color:#111;background:#fff}p{margin:1rem 0}</style>
+</head>
+<body>
+<main id="content">
+<h1>Keyboard navigation and focus</h1>
+<p><a href="#content" id="skip-link">Skip to content</a></p>
+<p><button type="button" tabindex="3" id="btn-tabindex">Third</button></p>
+<p><button type="button" tabindex="0" id="btn-tabindex-zero">Normal</button></p>
+<p><button type="button" tabindex="-1" id="btn-tabindex-neg">Programmatic</button></p>
+<p><a href="/menu" id="link-nested-button"><button type="button" id="btn-in-link">Open menu</button></a></p>
+</main>
+</body>
+</html>

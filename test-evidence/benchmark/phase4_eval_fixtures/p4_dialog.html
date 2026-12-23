@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Phase 4 independent fixture: dialog names</title>
+</head>
+<body>
+  <main>
+    <h1>Dialogs</h1>
+    <div id="p4-unnamed-dialog" role="dialog">
+      <p>Unsaved changes will be lost.</p>
+      <button id="p4-dialog-discard-button" type="button">Discard</button>
+    </div>
+    <div id="p4-named-dialog" role="dialog" aria-labelledby="p4-dialog-title">
+      <h2 id="p4-dialog-title">Confirm action</h2>
+      <p>Continue?</p>
+      <button id="p4-dialog-confirm-button" type="button">Confirm</button>
+    </div>
+    <div id="p4-hidden-region" aria-hidden="true">
+      <button id="p4-hidden-button" type="button">Hidden action</button>
+    </div>
+  </main>
+  <footer><p>Dialog fixture footer</p></footer>
+</body>
+</html>

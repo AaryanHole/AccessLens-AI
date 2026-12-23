@@ -1,0 +1,2437 @@
+{
+  "generated_at": "2026-12-17T06:07:29.695350+00:00",
+  "dataset": "benchmark/dataset.frozen.v1.json",
+  "dataset_sha256": "a81f6a76dbde5bad9a87af7391cfe360d9634e7d6875cb944dd11dd781582986",
+  "dataset_name": "AccessLens independent accuracy benchmark",
+  "ground_truth_source": null,
+  "review_status": null,
+  "fixture_independence": {
+    "fixtures_dir": "fixtures",
+    "fixture_count": 12,
+    "overlaps_with_frozen_v1_names": [
+      "aria.html",
+      "buttons.html",
+      "components.html",
+      "contrast.html",
+      "dialogs.html",
+      "forms.html",
+      "headings.html",
+      "images.html",
+      "keyboard.html",
+      "multilingual.html",
+      "multilingual_missing_lang.html",
+      "names_aria.html"
+    ],
+    "overlaps_with_interaction_names": [],
+    "overlaps_with_frozen_v1_content": [
+      "aria.html",
+      "buttons.html",
+      "components.html",
+      "contrast.html",
+      "dialogs.html",
+      "forms.html",
+      "headings.html",
+      "images.html",
+      "keyboard.html",
+      "multilingual.html",
+      "multilingual_missing_lang.html",
+      "names_aria.html"
+    ],
+    "overlaps_with_interaction_content": [
+      "aria.html",
+      "buttons.html",
+      "components.html",
+      "contrast.html",
+      "dialogs.html",
+      "forms.html",
+      "headings.html",
+      "images.html",
+      "keyboard.html",
+      "multilingual.html",
+      "multilingual_missing_lang.html",
+      "names_aria.html"
+    ],
+    "independent_unseen": false
+  },
+  "ground_truth": null,
+  "axe_version": "4.14.1",
+  "browser": {
+    "driver": "Playwright Python",
+    "chromium_version": "159.0.8154.6",
+    "headless": true,
+    "note": "Chromium used for live finding capture and sandbox verification; Firefox is measured separately in the interaction fixture benchmark."
+  },
+  "settings": {
+    "repeats_per_spec_per_pipeline": 5,
+    "repair_provider": "null",
+    "repair_mode": "minimal",
+    "pipelines": [
+      "original",
+      "context_aware",
+      "phase3c",
+      "phase4"
+    ]
+  },
+  "specs": [
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node": "btn-icon-only",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5",
+          "code_after": "<button type=\"button\" id=\"btn-icon-only\" aria-label=\"Button\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+          "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "partially_acceptable"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5",
+          "code_after": "<button type=\"button\" id=\"btn-icon-only\" aria-label=\"Button\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+          "rationale": "Adds an aria-label so the button exposes a name. The label is taken from the visible text or role when present.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "partially_acceptable"
+        },
+        "phase3c": {
+          "generated": false,
+          "status": "refused",
+          "patch_kind": null,
+          "patch_hash": null,
+          "code_after": null,
+          "rationale": null,
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            },
+            {
+              "repeat": 2,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            },
+            {
+              "repeat": 3,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            },
+            {
+              "repeat": 4,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            },
+            {
+              "repeat": 5,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            }
+          ],
+          "repeatable": true,
+          "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+        },
+        "phase4": {
+          "generated": false,
+          "status": "refused",
+          "patch_kind": null,
+          "patch_hash": null,
+          "code_after": null,
+          "rationale": null,
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            },
+            {
+              "repeat": 2,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            },
+            {
+              "repeat": 3,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            },
+            {
+              "repeat": 4,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            },
+            {
+              "repeat": 5,
+              "status": "refused",
+              "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+            }
+          ],
+          "repeatable": true,
+          "error": "No applicable repair strategy for button-name. Missing evidence: no existing aria-label, no title attribute, no visible text in captured markup."
+        }
+      }
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "input-button-name",
+      "node": "inp-submit-empty",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7",
+          "code_after": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\" aria-label=\"Button\">",
+          "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "partially_acceptable"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7",
+          "code_after": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\" aria-label=\"Button\">",
+          "rationale": "Adds an aria-label so the button exposes a name. The label is taken from the visible text or role when present.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "partially_acceptable"
+        },
+        "phase3c": {
+          "generated": false,
+          "status": "refused",
+          "patch_kind": null,
+          "patch_hash": null,
+          "code_after": null,
+          "rationale": null,
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            },
+            {
+              "repeat": 2,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            },
+            {
+              "repeat": 3,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            },
+            {
+              "repeat": 4,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            },
+            {
+              "repeat": 5,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            }
+          ],
+          "repeatable": true,
+          "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+        },
+        "phase4": {
+          "generated": false,
+          "status": "refused",
+          "patch_kind": null,
+          "patch_hash": null,
+          "code_after": null,
+          "rationale": null,
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            },
+            {
+              "repeat": 2,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            },
+            {
+              "repeat": 3,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            },
+            {
+              "repeat": 4,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            },
+            {
+              "repeat": 5,
+              "status": "refused",
+              "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+            }
+          ],
+          "repeatable": true,
+          "error": "No applicable repair strategy for input-button-name. Missing evidence: input has empty value, no existing aria-label."
+        }
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node": "link-empty",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "d0d246e0f52c229b7e643203c2c99605",
+          "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+          "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "d0d246e0f52c229b7e643203c2c99605",
+          "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+          "rationale": "Adds an aria-label so the link exposes a name. The label is taken from the visible text when present.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase3c": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "d0d246e0f52c229b7e643203c2c99605",
+          "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+          "rationale": "Adds aria-label 'Help' so the link exposes a name. Label is taken from visible text when present.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase4": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "d0d246e0f52c229b7e643203c2c99605",
+          "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+          "rationale": "Adds aria-label 'Help' so the link exposes a name. Label is taken from visible text when present.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "d0d246e0f52c229b7e643203c2c99605"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "confidence": {
+            "level": "probable",
+            "reasons": [
+              "name repair with partial evidence for link-name"
+            ],
+            "manual_review": false,
+            "manual_review_reason": null
+          },
+          "semantic_name_issues": [],
+          "manual_review": false,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        }
+      }
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "label-content-name-mismatch",
+      "node": "btn-name-mismatch",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "f494961777babac93231faa36575f725",
+          "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+          "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "f494961777babac93231faa36575f725",
+          "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+          "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase3c": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "f494961777babac93231faa36575f725",
+          "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+          "rationale": "The accessible name 'Remove' did not contain the visible text 'Delete'. This patch sets aria-label to contain the visible text. Every string is copied from the page; nothing is invented.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase4": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "f494961777babac93231faa36575f725",
+          "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+          "rationale": "The accessible name 'Remove' did not contain the visible text 'Delete'. This patch sets aria-label to contain the visible text. Every string is copied from the page; nothing is invented.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "f494961777babac93231faa36575f725"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "confidence": {
+            "level": "probable",
+            "reasons": [
+              "name repair with partial evidence for label-content-name-mismatch"
+            ],
+            "manual_review": false,
+            "manual_review_reason": null
+          },
+          "semantic_name_issues": [],
+          "manual_review": false,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        }
+      }
+    },
+    {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node": "img-no-alt",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4",
+          "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+          "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable_with_caveat"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4",
+          "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+          "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable_with_caveat"
+        },
+        "phase3c": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4",
+          "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+          "rationale": "Adds empty alt attribute, marking image as decorative so assistive technology skips it. This is the smallest change that resolves the rule.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable_with_caveat"
+        },
+        "phase4": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4",
+          "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+          "rationale": "Adds empty alt attribute, marking image as decorative so assistive technology skips it. This is the smallest change that resolves the rule.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "confidence": {
+            "level": "probable",
+            "reasons": [
+              "empty alt is a safe default but the decorative assumption must be verified"
+            ],
+            "manual_review": false,
+            "manual_review_reason": null
+          },
+          "semantic_name_issues": [],
+          "manual_review": false,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable_with_caveat"
+        }
+      }
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node": "inp-unlabeled",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "7efc219c9f28a4579e7de3a3a4dad0d4",
+          "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Backup email\">",
+          "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "7efc219c9f28a4579e7de3a3a4dad0d4"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "7efc219c9f28a4579e7de3a3a4dad0d4"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "7efc219c9f28a4579e7de3a3a4dad0d4"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "7efc219c9f28a4579e7de3a3a4dad0d4"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "7efc219c9f28a4579e7de3a3a4dad0d4"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "aab92bba7830e80b36cea3ecd4830071",
+          "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Inp unlabeled\">",
+          "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name or id.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase3c": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "aab92bba7830e80b36cea3ecd4830071",
+          "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Inp unlabeled\">",
+          "rationale": "Gives the control an accessible name 'Inp unlabeled' with aria-label. Name is derived from field name/id.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase4": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "aab92bba7830e80b36cea3ecd4830071",
+          "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Inp unlabeled\">",
+          "rationale": "Gives the control an accessible name 'Inp unlabeled' with aria-label. Name is derived from field name/id.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "aab92bba7830e80b36cea3ecd4830071"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "confidence": {
+            "level": "probable",
+            "reasons": [
+              "name repair with partial evidence for label"
+            ],
+            "manual_review": false,
+            "manual_review_reason": null
+          },
+          "semantic_name_issues": [],
+          "manual_review": false,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        }
+      }
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "select-name",
+      "node": "sel-unlabeled",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "6992c829e3130046ca7b0faa1b62545c",
+          "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+          "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "6992c829e3130046ca7b0faa1b62545c",
+          "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+          "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase3c": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "6992c829e3130046ca7b0faa1b62545c",
+          "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+          "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase4": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "6992c829e3130046ca7b0faa1b62545c",
+          "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+          "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "6992c829e3130046ca7b0faa1b62545c"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "confidence": {
+            "level": "probable",
+            "reasons": [
+              "name repair with partial evidence for select-name"
+            ],
+            "manual_review": false,
+            "manual_review_reason": null
+          },
+          "semantic_name_issues": [],
+          "manual_review": false,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        }
+      }
+    },
+    {
+      "case_id": "keyboard",
+      "rule_id": "tabindex",
+      "node": "btn-tabindex",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41",
+          "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+          "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41",
+          "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+          "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase3c": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41",
+          "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+          "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase4": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "markup",
+          "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41",
+          "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+          "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "markup",
+              "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "confidence": {
+            "level": "verified",
+            "reasons": [
+              "deterministic strategy for tabindex"
+            ],
+            "manual_review": false,
+            "manual_review_reason": null
+          },
+          "semantic_name_issues": [],
+          "manual_review": false,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        }
+      }
+    },
+    {
+      "case_id": "contrast",
+      "rule_id": "color-contrast",
+      "node": "p-low",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "css",
+          "patch_hash": "66ecfb7e5a220e0518343135907d6938",
+          "code_after": "#p-low {\n  color: #000000 !important;\n}",
+          "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable_with_caveat"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "css",
+          "patch_hash": "66ecfb7e5a220e0518343135907d6938",
+          "code_after": "#p-low {\n  color: #000000 !important;\n}",
+          "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable_with_caveat"
+        },
+        "phase3c": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "css",
+          "patch_hash": "66ecfb7e5a220e0518343135907d6938",
+          "code_after": "#p-low {\n  color: #000000 !important;\n}",
+          "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable_with_caveat"
+        },
+        "phase4": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "css",
+          "patch_hash": "66ecfb7e5a220e0518343135907d6938",
+          "code_after": "#p-low {\n  color: #000000 !important;\n}",
+          "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "css",
+              "patch_hash": "66ecfb7e5a220e0518343135907d6938"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "confidence": {
+            "level": "verified",
+            "reasons": [
+              "deterministic strategy for color-contrast"
+            ],
+            "manual_review": false,
+            "manual_review_reason": null
+          },
+          "semantic_name_issues": [],
+          "manual_review": false,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable_with_caveat"
+        }
+      }
+    },
+    {
+      "case_id": "multilingual_missing_lang",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "mode": "minimal",
+      "pipelines": {
+        "original": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "attribute",
+          "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643",
+          "code_after": "<html id=\"html\" lang=\"en\">",
+          "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "context_aware": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "attribute",
+          "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643",
+          "code_after": "<html id=\"html\" lang=\"en\">",
+          "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase3c": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "attribute",
+          "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643",
+          "code_after": "<html id=\"html\" lang=\"en\">",
+          "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        },
+        "phase4": {
+          "generated": true,
+          "status": "ok",
+          "patch_kind": "attribute",
+          "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643",
+          "code_after": "<html id=\"html\" lang=\"en\">",
+          "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+          "repeats": 5,
+          "generations": [
+            {
+              "repeat": 1,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 2,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 3,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 4,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            },
+            {
+              "repeat": 5,
+              "status": "ok",
+              "patch_kind": "attribute",
+              "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643"
+            }
+          ],
+          "repeatable": true,
+          "error": null,
+          "confidence": {
+            "level": "verified",
+            "reasons": [
+              "deterministic strategy for html-has-lang"
+            ],
+            "manual_review": false,
+            "manual_review_reason": null
+          },
+          "semantic_name_issues": [],
+          "manual_review": false,
+          "verification": {
+            "resolved": true,
+            "new_violations": 0,
+            "unrelated_preserved": true,
+            "patch_applied": true
+          },
+          "semantic_acceptability": "acceptable"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "original": {
+      "specs": 10,
+      "patch_generation": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0,
+        "ci95": {
+          "proportion": 1.0,
+          "lower": 0.7224598312333834,
+          "upper": 1.0
+        }
+      },
+      "repair_coverage": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "resolved": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "verified_fix": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0,
+        "ci95": {
+          "proportion": 1.0,
+          "lower": 0.7224598312333834,
+          "upper": 1.0
+        }
+      },
+      "unrelated_preservation": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "regression": {
+        "count": 0,
+        "total": 10,
+        "rate": 0.0
+      },
+      "repeatability": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "refused": 0,
+      "invalid": 0,
+      "errors": 0,
+      "unique_patches": 10,
+      "semantic_acceptability": {
+        "acceptable": 6,
+        "acceptable_with_caveat": 2,
+        "partially_acceptable": 2
+      }
+    },
+    "context_aware": {
+      "specs": 10,
+      "patch_generation": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0,
+        "ci95": {
+          "proportion": 1.0,
+          "lower": 0.7224598312333834,
+          "upper": 1.0
+        }
+      },
+      "repair_coverage": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "resolved": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "verified_fix": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0,
+        "ci95": {
+          "proportion": 1.0,
+          "lower": 0.7224598312333834,
+          "upper": 1.0
+        }
+      },
+      "unrelated_preservation": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "regression": {
+        "count": 0,
+        "total": 10,
+        "rate": 0.0
+      },
+      "repeatability": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "refused": 0,
+      "invalid": 0,
+      "errors": 0,
+      "unique_patches": 10,
+      "semantic_acceptability": {
+        "acceptable": 6,
+        "acceptable_with_caveat": 2,
+        "partially_acceptable": 2
+      }
+    },
+    "phase3c": {
+      "specs": 10,
+      "patch_generation": {
+        "count": 8,
+        "total": 10,
+        "rate": 0.8,
+        "ci95": {
+          "proportion": 0.8,
+          "lower": 0.49015684672072335,
+          "upper": 0.9433190520193067
+        }
+      },
+      "repair_coverage": {
+        "count": 8,
+        "total": 10,
+        "rate": 0.8
+      },
+      "resolved": {
+        "count": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "verified_fix": {
+        "count": 8,
+        "total": 10,
+        "rate": 0.8,
+        "ci95": {
+          "proportion": 0.8,
+          "lower": 0.49015684672072335,
+          "upper": 0.9433190520193067
+        }
+      },
+      "unrelated_preservation": {
+        "count": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "regression": {
+        "count": 0,
+        "total": 8,
+        "rate": 0.0
+      },
+      "repeatability": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "refused": 2,
+      "invalid": 0,
+      "errors": 0,
+      "unique_patches": 8,
+      "semantic_acceptability": {
+        "acceptable": 6,
+        "acceptable_with_caveat": 2
+      }
+    },
+    "phase4": {
+      "specs": 10,
+      "patch_generation": {
+        "count": 8,
+        "total": 10,
+        "rate": 0.8,
+        "ci95": {
+          "proportion": 0.8,
+          "lower": 0.49015684672072335,
+          "upper": 0.9433190520193067
+        }
+      },
+      "repair_coverage": {
+        "count": 8,
+        "total": 10,
+        "rate": 0.8
+      },
+      "resolved": {
+        "count": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "verified_fix": {
+        "count": 8,
+        "total": 10,
+        "rate": 0.8,
+        "ci95": {
+          "proportion": 0.8,
+          "lower": 0.49015684672072335,
+          "upper": 0.9433190520193067
+        }
+      },
+      "unrelated_preservation": {
+        "count": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "regression": {
+        "count": 0,
+        "total": 8,
+        "rate": 0.0
+      },
+      "repeatability": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "refused": 2,
+      "invalid": 0,
+      "errors": 0,
+      "unique_patches": 8,
+      "semantic_acceptability": {
+        "acceptable": 6,
+        "acceptable_with_caveat": 2
+      }
+    }
+  },
+  "patch_equivalence": {
+    "original_vs_context_aware": 9,
+    "original_vs_phase3c": 7,
+    "original_vs_phase4": 7,
+    "phase3c_vs_phase4_identical": 8
+  },
+  "phase4_confidence": {
+    "levels": {
+      "none": 2,
+      "probable": 5,
+      "verified": 3
+    },
+    "manual_review_specs": []
+  },
+  "limitations": [
+    "Patches are verified in headless Chromium with the pinned axe bundle only; Firefox sandbox verification is not part of this comparison.",
+    "Phase 4 uses the same deterministic strategy-engine patch text as Phase 3C for these specs; its measured difference is the added confidence, semantic quality and manual-review metadata.",
+    "Ground truth for semantic acceptability is a deterministic rubric over generated names and verification results, not an external human review.",
+    "Gemini evaluation is pending: no API key is configured."
+  ]
+}

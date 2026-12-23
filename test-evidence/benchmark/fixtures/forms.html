@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" id="html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark: form labels and validation</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;color:#111;background:#fff}p{margin:1rem 0}input,select,textarea{font:inherit}</style>
+</head>
+<body>
+<main>
+<h1>Form labels and validation</h1>
+<form>
+<p><label for="inp-email" id="lbl-email">Email</label> <input id="inp-email" type="email" name="email"></p>
+<p><input type="email" name="backup_email" id="inp-unlabeled"></p>
+<p><input type="text" name="search" placeholder="Search" id="inp-placeholder"></p>
+<p><input type="text" name="phone" aria-label="Phone number" id="inp-aria-label"></p>
+<p><textarea name="notes" id="ta-unlabeled"></textarea></p>
+<p><select name="topic" id="sel-unlabeled"><option>One</option><option>Two</option></select></p>
+<p><label for="sel-labeled" id="lbl-country">Country</label> <select id="sel-labeled" name="country"><option>Australia</option><option>Canada</option></select></p>
+<p><input type="email" name="validate" aria-label="Contact email" aria-invalid="maybe" id="inp-invalid-aria"></p>
+<p><label for="inp-two-labels">Nickname</label><label for="inp-two-labels">Handle</label> <input id="inp-two-labels" type="text" name="nickname"></p>
+</form>
+</main>
+</body>
+</html>

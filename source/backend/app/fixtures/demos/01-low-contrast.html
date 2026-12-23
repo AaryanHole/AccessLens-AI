@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo 1 — Low-contrast body copy</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: #1b2430;
+        background: #ffffff;
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2rem 1.5rem 3rem;
+      }
+      .lede {
+        color: #33373d;
+      }
+      .low {
+        /* 1.6:1 against white on purpose. */
+        color: #cccccc;
+        background: #ffffff;
+      }
+      .card {
+        border: 1px solid #dde1e7;
+        border-radius: 12px;
+        padding: 0.5rem 1.25rem 1rem;
+        margin-top: 1.25rem;
+      }
+      a {
+        color: #0b5cad;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Release notes for the spring redesign</h1>
+      <p class="lede">
+        This page is a teaching fixture. Its body copy was set in a grey that looked
+        tasteful in the design file and is unreadable for many people in a browser.
+      </p>
+
+      <section class="card">
+        <h2>What changed</h2>
+        <p class="low">
+          Navigation now collapses into a single menu on narrow screens, and the
+          account controls moved to the top right corner.
+        </p>
+        <p class="low">
+          Search results show a short summary under every title, with the matching
+          phrase highlighted in the body text.
+        </p>
+        <p class="low">
+          The footer groups legal links, the status page and the support address into
+          three short columns.
+        </p>
+      </section>
+
+      <p><a href="#details">Read the full change log</a></p>
+    </main>
+  </body>
+</html>

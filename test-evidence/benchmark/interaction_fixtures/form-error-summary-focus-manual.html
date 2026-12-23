@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Interaction fixture</title></head><body>
+<form id="signup" novalidate>
+  <label for="email">Email</label>
+  <input id="email" name="email">
+  <button id="submit" type="submit">Send</button>
+  <div id="err-summary" role="alert" tabindex="-1" style="display:none"></div>
+</form>
+<script>
+document.getElementById('signup').addEventListener('submit', function (event) {
+  event.preventDefault();
+  var summary = document.getElementById('err-summary');
+  summary.style.display = 'block';
+  summary.textContent = 'There is one error: enter your email.';
+  summary.focus();
+});
+</script>
+</body></html>

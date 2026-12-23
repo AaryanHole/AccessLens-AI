@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Edge: tabindex inside hidden containers</title>
+</head>
+<body>
+<h1>Edge: tabindex inside hidden containers</h1>
+<div aria-hidden="true" id="hidden-aria-tab">
+  <button id="btn-tabindex-hidden-aria" tabindex="2">Positive tabindex in hidden</button>
+</div>
+<div style="display:none;" id="display-none-tab">
+  <button id="btn-tabindex-display-none" tabindex="2">Display none button</button>
+</div>
+<div style="position:absolute;left:-9999px;" id="visually-hidden-tab">
+  <button id="btn-tabindex-visually-hidden" tabindex="0">Visually hidden button</button>
+</div>
+</body>
+</html>

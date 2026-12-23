@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" id="html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark: accessible name computation</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;color:#111;background:#fff}p{margin:1rem 0}</style>
+</head>
+<body>
+<main>
+<h1>Accessible name computation</h1>
+<p><a href="/docs" id="link-text">Documentation</a></p>
+<p><a href="/help" id="link-empty"><svg aria-hidden="true" focusable="false" width="16" height="16"><rect width="16" height="16"></rect></svg></a></p>
+<p><a href="/pricing" id="link-aria" aria-label="Pricing plans"><svg aria-hidden="true" focusable="false" width="16" height="16"><rect width="16" height="16"></rect></svg></a></p>
+<p><a href="/changelog" id="link-aria-labelledby" aria-labelledby="changelog-label"><svg aria-hidden="true" focusable="false" width="16" height="16"><rect width="16" height="16"></rect></svg></a> <span id="changelog-label">Release changelog</span></p>
+<p><button type="button" id="btn-name-mismatch" aria-label="Remove">Delete</button></p>
+<p><button type="button" id="btn-name-match" aria-label="Save draft">Save draft</button></p>
+<p><button type="button" id="btn-name-contains" aria-label="Search products">Search</button></p>
+<p><a href="/es" id="link-lang-es" lang="es" aria-label="Ayuda en español">Ayuda</a></p>
+</main>
+</body>
+</html>

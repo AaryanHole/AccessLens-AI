@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Combobox Required Attributes</title></head>
+<body>
+<main>
+  <h1>Country Selector</h1>
+  <label for="p5d-combo-bad">Country</label>
+  <input id="p5d-combo-bad" type="text" role="combobox" aria-controls="p5d-country-list" aria-autocomplete="list">
+  <ul id="p5d-country-list" role="listbox" aria-label="Countries">
+    <li role="option" aria-selected="false">Canada</li>
+    <li role="option" aria-selected="false">Japan</li>
+  </ul>
+  <label for="p5d-combo-good">Region</label>
+  <input id="p5d-combo-good" type="text" role="combobox" aria-expanded="false" aria-controls="p5d-region-list">
+  <ul id="p5d-region-list" role="listbox" aria-label="Regions">
+    <li role="option" aria-selected="false">North America</li>
+  </ul>
+</main>
+</body>
+</html>

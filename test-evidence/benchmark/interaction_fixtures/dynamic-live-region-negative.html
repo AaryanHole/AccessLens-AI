@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Interaction fixture</title></head><body>
+<button id="refresh2" type="button" data-safe-interaction>Refresh</button>
+<div id="content" aria-live="polite">Initial status</div>
+<script>
+document.getElementById('refresh2').addEventListener('click', function () {
+  document.getElementById('content').textContent = 'Updated status';
+});
+</script>
+</body></html>

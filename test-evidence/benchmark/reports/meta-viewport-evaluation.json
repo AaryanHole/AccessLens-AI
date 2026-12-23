@@ -1,0 +1,188 @@
+{
+  "suite": "independent-meta-viewport-phase5d",
+  "cases": 7,
+  "correct_repairs": 4,
+  "incorrect_repairs": 0,
+  "correct_refusals": 3,
+  "incorrect_refusals": 0,
+  "deterministic_strategy_repeatability": 7,
+  "chrome_evaluation": {
+    "browser": {
+      "name": "installed Google Chrome",
+      "version": "159.0.8154.110"
+    },
+    "correct_repairs": 4,
+    "incorrect_repairs": 0,
+    "correct_refusals": 3,
+    "incorrect_refusals": 0,
+    "new_violations": 0,
+    "repeatable_cases": 7,
+    "semantic_verification_accuracy": 4,
+    "semantic_verification_cases": 4
+  },
+  "results": [
+    {
+      "case": "repair-user-scalable-no",
+      "expected": "repair",
+      "actual": "repair",
+      "correct": true,
+      "after": "<meta name=\"viewport\" content=\"width=device-width\">"
+    },
+    {
+      "case": "repair-maximum-scale-1",
+      "expected": "repair",
+      "actual": "repair",
+      "correct": true,
+      "after": "<meta name=\"viewport\" content=\"width=device-width\">"
+    },
+    {
+      "case": "repair-maximum-scale-1-5",
+      "expected": "repair",
+      "actual": "repair",
+      "correct": true,
+      "after": "<meta name=\"viewport\" content=\"width=device-width\">"
+    },
+    {
+      "case": "repair-both",
+      "expected": "repair",
+      "actual": "repair",
+      "correct": true,
+      "after": "<meta name=\"viewport\" content=\"width=device-width\">"
+    },
+    {
+      "case": "refuse-malformed-number",
+      "expected": "refuse",
+      "actual": "refuse",
+      "correct": true,
+      "gemini_relevant": false
+    },
+    {
+      "case": "refuse-conflicting-duplicates",
+      "expected": "refuse",
+      "actual": "refuse",
+      "correct": true,
+      "gemini_relevant": false
+    },
+    {
+      "case": "no-op-valid-viewport",
+      "expected": "refuse",
+      "actual": "refuse",
+      "correct": true,
+      "gemini_relevant": false
+    }
+  ],
+  "chrome_results": [
+    {
+      "case": "repair-user-scalable-no",
+      "handling": "repair",
+      "expected": "repair",
+      "correct": true,
+      "target_before": 1,
+      "target_after": 0,
+      "new_violations": [],
+      "semantic_outcome": "VERIFIED",
+      "semantic_checks": {
+        "axe_resolved": true,
+        "target_modified": true,
+        "preservation_ok": true,
+        "accessible_name_ok": true,
+        "widget_and_keyboard_ok": true,
+        "references_valid": true,
+        "zero_new_violations": true,
+        "viewport_semantics_ok": true
+      },
+      "semantic_reasons": [],
+      "repeatable": true
+    },
+    {
+      "case": "repair-maximum-scale-1",
+      "handling": "repair",
+      "expected": "repair",
+      "correct": true,
+      "target_before": 1,
+      "target_after": 0,
+      "new_violations": [],
+      "semantic_outcome": "VERIFIED",
+      "semantic_checks": {
+        "axe_resolved": true,
+        "target_modified": true,
+        "preservation_ok": true,
+        "accessible_name_ok": true,
+        "widget_and_keyboard_ok": true,
+        "references_valid": true,
+        "zero_new_violations": true,
+        "viewport_semantics_ok": true
+      },
+      "semantic_reasons": [],
+      "repeatable": true
+    },
+    {
+      "case": "repair-maximum-scale-1-5",
+      "handling": "repair",
+      "expected": "repair",
+      "correct": true,
+      "target_before": 1,
+      "target_after": 0,
+      "new_violations": [],
+      "semantic_outcome": "VERIFIED",
+      "semantic_checks": {
+        "axe_resolved": true,
+        "target_modified": true,
+        "preservation_ok": true,
+        "accessible_name_ok": true,
+        "widget_and_keyboard_ok": true,
+        "references_valid": true,
+        "zero_new_violations": true,
+        "viewport_semantics_ok": true
+      },
+      "semantic_reasons": [],
+      "repeatable": true
+    },
+    {
+      "case": "repair-both",
+      "handling": "repair",
+      "expected": "repair",
+      "correct": true,
+      "target_before": 1,
+      "target_after": 0,
+      "new_violations": [],
+      "semantic_outcome": "VERIFIED",
+      "semantic_checks": {
+        "axe_resolved": true,
+        "target_modified": true,
+        "preservation_ok": true,
+        "accessible_name_ok": true,
+        "widget_and_keyboard_ok": true,
+        "references_valid": true,
+        "zero_new_violations": true,
+        "viewport_semantics_ok": true
+      },
+      "semantic_reasons": [],
+      "repeatable": true
+    },
+    {
+      "case": "refuse-malformed-number",
+      "handling": "refuse",
+      "expected": "refuse",
+      "correct": true,
+      "gemini_relevant": false,
+      "repeatable": true
+    },
+    {
+      "case": "refuse-conflicting-duplicates",
+      "handling": "refuse",
+      "expected": "refuse",
+      "correct": true,
+      "gemini_relevant": false,
+      "repeatable": true
+    },
+    {
+      "case": "no-op-valid-viewport",
+      "handling": "refuse",
+      "expected": "refuse",
+      "correct": true,
+      "gemini_relevant": false,
+      "repeatable": true
+    }
+  ]
+}

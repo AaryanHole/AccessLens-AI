@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AccessLens contrast fixture</title>
+    <style>
+      body {
+        margin: 2rem;
+        font-family: system-ui, sans-serif;
+        background: #ffffff;
+        color: #1b2430;
+      }
+      .low {
+        /* 1.6:1 against white: three real color-contrast findings. */
+        color: #cccccc;
+        background-color: #ffffff;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Contrast fixture</h1>
+    <p id="one" class="low">First low-contrast paragraph.</p>
+    <p id="two" class="low">Second low-contrast paragraph.</p>
+    <p id="three" class="low">Third low-contrast paragraph.</p>
+  </body>
+</html>

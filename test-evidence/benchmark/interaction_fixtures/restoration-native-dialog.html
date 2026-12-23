@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Interaction fixture</title></head><body>
+<button id="open" aria-haspopup="dialog" aria-controls="natdlg">Open</button>
+<dialog id="natdlg" aria-label="Native dialog">
+  <button id="nat-ok">OK</button>
+</dialog>
+<script>
+document.getElementById('open').addEventListener('click', function () {
+  document.getElementById('natdlg').showModal();
+});
+</script>
+</body></html>

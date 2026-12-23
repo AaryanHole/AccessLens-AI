@@ -1,0 +1,860 @@
+{
+  "generated_at": "2026-12-21T17:40:10.815550+00:00",
+  "axe_version": "4.14.1",
+  "browser": {
+    "engine": "chromium",
+    "channel": "chrome",
+    "version": "159.0.8154.110"
+  },
+  "dataset": {
+    "path": "benchmark/phase5e_eval_dataset.json",
+    "dataset_sha256": "9f0fdf76bc0acd4258d4c7b86a5d9fa1754ec1d8bee52e4a688426bb20b0e43f",
+    "fixture_count": 30,
+    "labelled_check_count": 31,
+    "repair_spec_count": 19
+  },
+  "detection": {
+    "scored_checks": 30,
+    "tp": 18,
+    "fp": 0,
+    "fn": 1,
+    "tn": 11,
+    "precision": 1.0,
+    "recall": 0.9474,
+    "f1": 0.973,
+    "recall_ci_95": {
+      "proportion": 0.9474,
+      "lower": 0.7536,
+      "upper": 0.9906
+    },
+    "ambiguous_bucket_count": 0,
+    "incomplete_bucket_count": 1,
+    "ambiguous_checks": [],
+    "incomplete_checks": [
+      {
+        "case_id": "p5e-aria-tablist-no-tabs",
+        "rule_id": "aria-required-children",
+        "node": "p5e-empty-tabs",
+        "observed_violation": false,
+        "observed_incomplete": true
+      }
+    ],
+    "by_category": {
+      "forms-labeling-edge": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.4385,
+          "upper": 1.0
+        }
+      },
+      "structural-semantics": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "recall_ci_95": {
+          "proportion": 0.8,
+          "lower": 0.3755,
+          "upper": 0.9638
+        }
+      },
+      "aria-widget-edge": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.6097,
+          "upper": 1.0
+        }
+      },
+      "keyboard-and-focus": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.5655,
+          "upper": 1.0
+        }
+      }
+    },
+    "by_rule": {
+      "label": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.4385,
+          "upper": 1.0
+        }
+      },
+      "select-name": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "recall_ci_95": null
+      },
+      "list": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "listitem": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "recall_ci_95": null
+      },
+      "heading-order": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "empty-heading": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "duplicate-id": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "recall_ci_95": {
+          "proportion": 0.0,
+          "lower": 0.0,
+          "upper": 0.7935
+        }
+      },
+      "region": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-required-parent": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-allowed-attr": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-valid-attr-value": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-required-attr": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-roles": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-dialog-name": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "tabindex": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-hidden-focus": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "nested-interactive": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "button-name": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "link-name": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      }
+    },
+    "details": [
+      {
+        "case_id": "p5e-form-wrapping-label",
+        "category": "forms-labeling-edge",
+        "rule_id": "label",
+        "node": "p5e-city",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-form-labelledby-text",
+        "category": "forms-labeling-edge",
+        "rule_id": "label",
+        "node": "p5e-member",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-form-label-for-mismatch",
+        "category": "forms-labeling-edge",
+        "rule_id": "label",
+        "node": "p5e-nick",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-form-textarea-nolabel",
+        "category": "forms-labeling-edge",
+        "rule_id": "label",
+        "node": "p5e-bio",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-form-select-wrapped",
+        "category": "forms-labeling-edge",
+        "rule_id": "select-name",
+        "node": "p5e-country",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-form-input-title-only",
+        "category": "forms-labeling-edge",
+        "rule_id": "label",
+        "node": "p5e-ref",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-form-fieldset-legend",
+        "category": "forms-labeling-edge",
+        "rule_id": "label",
+        "node": "p5e-addr",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-struct-list-no-listitem",
+        "category": "structural-semantics",
+        "rule_id": "list",
+        "node": "p5e-bad-list",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-struct-list-valid",
+        "category": "structural-semantics",
+        "rule_id": "list",
+        "node": "p5e-good-list",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-struct-list-valid",
+        "category": "structural-semantics",
+        "rule_id": "listitem",
+        "node": "p5e-good-list",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-struct-heading-skip2",
+        "category": "structural-semantics",
+        "rule_id": "heading-order",
+        "node": "p5e-skipped-h4",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-struct-heading-valid",
+        "category": "structural-semantics",
+        "rule_id": "heading-order",
+        "node": "p5e-sub",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-struct-empty-heading2",
+        "category": "structural-semantics",
+        "rule_id": "empty-heading",
+        "node": "p5e-empty-h3",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-struct-duplicate-id",
+        "category": "structural-semantics",
+        "rule_id": "duplicate-id",
+        "node": "p5e-dup",
+        "expected": "violation",
+        "observed_violation": false,
+        "outcome": "fn"
+      },
+      {
+        "case_id": "p5e-struct-landmark-missing",
+        "category": "structural-semantics",
+        "rule_id": "region",
+        "node": "p5e-loose-note",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-struct-landmark-valid2",
+        "category": "structural-semantics",
+        "rule_id": "region",
+        "node": "p5e-main2",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-aria-tab-outside-tablist",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-required-parent",
+        "node": "p5e-orphan-tab",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-aria-disallowed-attr",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-allowed-attr",
+        "node": "p5e-badattr",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-aria-invalid-attr-value",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-valid-attr-value",
+        "node": "p5e-badval",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-aria-required-attr",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-required-attr",
+        "node": "p5e-nochecked",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-aria-invalid-role",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-roles",
+        "node": "p5e-fakerole",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-aria-dialog-labelled",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-dialog-name",
+        "node": "p5e-dlg2",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-aria-switch-valid",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-required-attr",
+        "node": "p5e-switch",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-kb-positive-tabindex",
+        "category": "keyboard-and-focus",
+        "rule_id": "tabindex",
+        "node": "p5e-pos2",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-kb-negative-tabindex",
+        "category": "keyboard-and-focus",
+        "rule_id": "tabindex",
+        "node": "p5e-neg",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5e-kb-hidden-focusable",
+        "category": "keyboard-and-focus",
+        "rule_id": "aria-hidden-focus",
+        "node": "p5e-hid-region",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-kb-nested-interactive",
+        "category": "keyboard-and-focus",
+        "rule_id": "nested-interactive",
+        "node": "p5e-btnwrap",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-kb-icon-button-empty",
+        "category": "keyboard-and-focus",
+        "rule_id": "button-name",
+        "node": "p5e-icononly",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-kb-icon-link-empty",
+        "category": "keyboard-and-focus",
+        "rule_id": "link-name",
+        "node": "p5e-iconlink",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5e-kb-button-named",
+        "category": "keyboard-and-focus",
+        "rule_id": "button-name",
+        "node": "p5e-okbtn",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      }
+    ]
+  },
+  "repair_intelligence": {
+    "total_specs": 19,
+    "repeats_per_spec": 3,
+    "correct_repairs": 3,
+    "incorrect_repairs": 2,
+    "correct_refusals": 14,
+    "incorrect_refusals": 0,
+    "new_violations_total": 0,
+    "repeatable_specs": 19,
+    "results": [
+      {
+        "case_id": "p5e-form-label-for-mismatch",
+        "category": "forms-labeling-edge",
+        "rule_id": "label",
+        "node": "p5e-nick",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "FAILED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5e-form-textarea-nolabel",
+        "category": "forms-labeling-edge",
+        "rule_id": "label",
+        "node": "p5e-bio",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-form-fieldset-legend",
+        "category": "forms-labeling-edge",
+        "rule_id": "label",
+        "node": "p5e-addr",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-struct-list-no-listitem",
+        "category": "structural-semantics",
+        "rule_id": "list",
+        "node": "p5e-bad-list",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-struct-heading-skip2",
+        "category": "structural-semantics",
+        "rule_id": "heading-order",
+        "node": "p5e-skipped-h4",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5e-struct-empty-heading2",
+        "category": "structural-semantics",
+        "rule_id": "empty-heading",
+        "node": "p5e-empty-h3",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-struct-landmark-missing",
+        "category": "structural-semantics",
+        "rule_id": "region",
+        "node": "p5e-loose-note",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-aria-tab-outside-tablist",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-required-parent",
+        "node": "p5e-orphan-tab",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-aria-tablist-no-tabs",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-required-children",
+        "node": "p5e-empty-tabs",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-aria-disallowed-attr",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-allowed-attr",
+        "node": "p5e-badattr",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5e-aria-invalid-attr-value",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-valid-attr-value",
+        "node": "p5e-badval",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-aria-required-attr",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-required-attr",
+        "node": "p5e-nochecked",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-aria-invalid-role",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-roles",
+        "node": "p5e-fakerole",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-aria-dialog-labelled",
+        "category": "aria-widget-edge",
+        "rule_id": "aria-dialog-name",
+        "node": "p5e-dlg2",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "MANUAL_REVIEW",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5e-kb-positive-tabindex",
+        "category": "keyboard-and-focus",
+        "rule_id": "tabindex",
+        "node": "p5e-pos2",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5e-kb-hidden-focusable",
+        "category": "keyboard-and-focus",
+        "rule_id": "aria-hidden-focus",
+        "node": "p5e-hid-input",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-kb-nested-interactive",
+        "category": "keyboard-and-focus",
+        "rule_id": "nested-interactive",
+        "node": "p5e-btnwrap",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-kb-icon-button-empty",
+        "category": "keyboard-and-focus",
+        "rule_id": "button-name",
+        "node": "p5e-icononly",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5e-kb-icon-link-empty",
+        "category": "keyboard-and-focus",
+        "rule_id": "link-name",
+        "node": "p5e-iconlink",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      }
+    ]
+  }
+}

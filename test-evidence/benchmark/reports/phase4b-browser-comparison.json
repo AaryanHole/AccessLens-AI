@@ -1,0 +1,1390 @@
+{
+  "generated_at": "2026-12-17T06:49:23.842469+00:00",
+  "datasets": {
+    "chromium": "benchmark/phase4_eval_dataset.json",
+    "firefox": "benchmark/phase4_eval_dataset.json",
+    "chromium_sha256": "cb1906ea88b7559ca7c79674a68354f1e3a3feabe38b1cd4bcc971a14d40c424",
+    "firefox_sha256": "cb1906ea88b7559ca7c79674a68354f1e3a3feabe38b1cd4bcc971a14d40c424"
+  },
+  "browsers": {
+    "chromium": {
+      "engine": "chromium",
+      "version": "159.0.8154.6",
+      "status": "ran",
+      "browser_errors": [],
+      "verified_screenshot_patches": 34,
+      "page_error_patches": 0,
+      "ground_truth": {
+        "original": {
+          "expected_repairs": 8,
+          "expected_refusals": 3,
+          "generated_patches": 9,
+          "correct_repairs": 8,
+          "correct_refusals": 2,
+          "incorrect_generated_repairs": 0,
+          "false_repairs_on_refusal_specs": 1,
+          "precision": {
+            "count": 8,
+            "total": 9,
+            "rate": 0.8888888888888888,
+            "ci95": {
+              "proportion": 0.8888888888888888,
+              "lower": 0.5649937852319399,
+              "upper": 0.9801096286728695
+            }
+          },
+          "recall": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "f1": 0.9411764705882353,
+          "repair_coverage": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "correct_handling": {
+            "count": 10,
+            "total": 11,
+            "rate": 0.9090909090909091
+          }
+        },
+        "context_aware": {
+          "expected_repairs": 8,
+          "expected_refusals": 3,
+          "generated_patches": 9,
+          "correct_repairs": 8,
+          "correct_refusals": 2,
+          "incorrect_generated_repairs": 0,
+          "false_repairs_on_refusal_specs": 1,
+          "precision": {
+            "count": 8,
+            "total": 9,
+            "rate": 0.8888888888888888,
+            "ci95": {
+              "proportion": 0.8888888888888888,
+              "lower": 0.5649937852319399,
+              "upper": 0.9801096286728695
+            }
+          },
+          "recall": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "f1": 0.9411764705882353,
+          "repair_coverage": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "correct_handling": {
+            "count": 10,
+            "total": 11,
+            "rate": 0.9090909090909091
+          }
+        },
+        "phase3c": {
+          "expected_repairs": 8,
+          "expected_refusals": 3,
+          "generated_patches": 8,
+          "correct_repairs": 8,
+          "correct_refusals": 3,
+          "incorrect_generated_repairs": 0,
+          "false_repairs_on_refusal_specs": 0,
+          "precision": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "recall": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "f1": 1.0,
+          "repair_coverage": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "correct_handling": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          }
+        },
+        "phase4": {
+          "expected_repairs": 8,
+          "expected_refusals": 3,
+          "generated_patches": 8,
+          "correct_repairs": 8,
+          "correct_refusals": 3,
+          "incorrect_generated_repairs": 0,
+          "false_repairs_on_refusal_specs": 0,
+          "precision": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "recall": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "f1": 1.0,
+          "repair_coverage": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "correct_handling": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          }
+        }
+      },
+      "summary": {
+        "original": {
+          "specs": 11,
+          "patch_generation": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182,
+            "ci95": {
+              "proportion": 0.8181818181818182,
+              "lower": 0.5230138624217553,
+              "upper": 0.9486333993289995
+            }
+          },
+          "repair_coverage": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182
+          },
+          "resolved": {
+            "count": 9,
+            "total": 9,
+            "rate": 1.0
+          },
+          "verified_fix": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182,
+            "ci95": {
+              "proportion": 0.8181818181818182,
+              "lower": 0.5230138624217553,
+              "upper": 0.9486333993289995
+            }
+          },
+          "unrelated_preservation": {
+            "count": 9,
+            "total": 9,
+            "rate": 1.0
+          },
+          "regression": {
+            "count": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "repeatability": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          },
+          "refused": 2,
+          "invalid": 0,
+          "errors": 0,
+          "unique_patches": 9,
+          "semantic_acceptability": {
+            "acceptable": 6,
+            "acceptable_with_caveat": 2,
+            "partially_acceptable": 1
+          }
+        },
+        "context_aware": {
+          "specs": 11,
+          "patch_generation": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182,
+            "ci95": {
+              "proportion": 0.8181818181818182,
+              "lower": 0.5230138624217553,
+              "upper": 0.9486333993289995
+            }
+          },
+          "repair_coverage": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182
+          },
+          "resolved": {
+            "count": 9,
+            "total": 9,
+            "rate": 1.0
+          },
+          "verified_fix": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182,
+            "ci95": {
+              "proportion": 0.8181818181818182,
+              "lower": 0.5230138624217553,
+              "upper": 0.9486333993289995
+            }
+          },
+          "unrelated_preservation": {
+            "count": 9,
+            "total": 9,
+            "rate": 1.0
+          },
+          "regression": {
+            "count": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "repeatability": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          },
+          "refused": 2,
+          "invalid": 0,
+          "errors": 0,
+          "unique_patches": 9,
+          "semantic_acceptability": {
+            "acceptable": 6,
+            "acceptable_with_caveat": 2,
+            "partially_acceptable": 1
+          }
+        },
+        "phase3c": {
+          "specs": 11,
+          "patch_generation": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273,
+            "ci95": {
+              "proportion": 0.7272727272727273,
+              "lower": 0.4343497069897537,
+              "upper": 0.9025411942607853
+            }
+          },
+          "repair_coverage": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273
+          },
+          "resolved": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "verified_fix": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273,
+            "ci95": {
+              "proportion": 0.7272727272727273,
+              "lower": 0.4343497069897537,
+              "upper": 0.9025411942607853
+            }
+          },
+          "unrelated_preservation": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "regression": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "repeatability": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          },
+          "refused": 3,
+          "invalid": 0,
+          "errors": 0,
+          "unique_patches": 8,
+          "semantic_acceptability": {
+            "acceptable": 6,
+            "acceptable_with_caveat": 2
+          }
+        },
+        "phase4": {
+          "specs": 11,
+          "patch_generation": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273,
+            "ci95": {
+              "proportion": 0.7272727272727273,
+              "lower": 0.4343497069897537,
+              "upper": 0.9025411942607853
+            }
+          },
+          "repair_coverage": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273
+          },
+          "resolved": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "verified_fix": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273,
+            "ci95": {
+              "proportion": 0.7272727272727273,
+              "lower": 0.4343497069897537,
+              "upper": 0.9025411942607853
+            }
+          },
+          "unrelated_preservation": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "regression": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "repeatability": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          },
+          "refused": 3,
+          "invalid": 0,
+          "errors": 0,
+          "unique_patches": 8,
+          "semantic_acceptability": {
+            "acceptable": 6,
+            "acceptable_with_caveat": 2
+          }
+        }
+      },
+      "manual_review_guidance": {
+        "refused_or_ambiguous_entries": 10,
+        "with_guidance": 10,
+        "missing_guidance": 0
+      }
+    },
+    "firefox": {
+      "engine": "firefox",
+      "version": "159.0",
+      "status": "ran",
+      "browser_errors": [],
+      "verified_screenshot_patches": 34,
+      "page_error_patches": 0,
+      "ground_truth": {
+        "original": {
+          "expected_repairs": 8,
+          "expected_refusals": 3,
+          "generated_patches": 9,
+          "correct_repairs": 8,
+          "correct_refusals": 2,
+          "incorrect_generated_repairs": 0,
+          "false_repairs_on_refusal_specs": 1,
+          "precision": {
+            "count": 8,
+            "total": 9,
+            "rate": 0.8888888888888888,
+            "ci95": {
+              "proportion": 0.8888888888888888,
+              "lower": 0.5649937852319399,
+              "upper": 0.9801096286728695
+            }
+          },
+          "recall": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "f1": 0.9411764705882353,
+          "repair_coverage": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "correct_handling": {
+            "count": 10,
+            "total": 11,
+            "rate": 0.9090909090909091
+          }
+        },
+        "context_aware": {
+          "expected_repairs": 8,
+          "expected_refusals": 3,
+          "generated_patches": 9,
+          "correct_repairs": 8,
+          "correct_refusals": 2,
+          "incorrect_generated_repairs": 0,
+          "false_repairs_on_refusal_specs": 1,
+          "precision": {
+            "count": 8,
+            "total": 9,
+            "rate": 0.8888888888888888,
+            "ci95": {
+              "proportion": 0.8888888888888888,
+              "lower": 0.5649937852319399,
+              "upper": 0.9801096286728695
+            }
+          },
+          "recall": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "f1": 0.9411764705882353,
+          "repair_coverage": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "correct_handling": {
+            "count": 10,
+            "total": 11,
+            "rate": 0.9090909090909091
+          }
+        },
+        "phase3c": {
+          "expected_repairs": 8,
+          "expected_refusals": 3,
+          "generated_patches": 8,
+          "correct_repairs": 8,
+          "correct_refusals": 3,
+          "incorrect_generated_repairs": 0,
+          "false_repairs_on_refusal_specs": 0,
+          "precision": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "recall": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "f1": 1.0,
+          "repair_coverage": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "correct_handling": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          }
+        },
+        "phase4": {
+          "expected_repairs": 8,
+          "expected_refusals": 3,
+          "generated_patches": 8,
+          "correct_repairs": 8,
+          "correct_refusals": 3,
+          "incorrect_generated_repairs": 0,
+          "false_repairs_on_refusal_specs": 0,
+          "precision": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "recall": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0,
+            "ci95": {
+              "proportion": 1.0,
+              "lower": 0.6755843804891231,
+              "upper": 1.0
+            }
+          },
+          "f1": 1.0,
+          "repair_coverage": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "correct_handling": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          }
+        }
+      },
+      "summary": {
+        "original": {
+          "specs": 11,
+          "patch_generation": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182,
+            "ci95": {
+              "proportion": 0.8181818181818182,
+              "lower": 0.5230138624217553,
+              "upper": 0.9486333993289995
+            }
+          },
+          "repair_coverage": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182
+          },
+          "resolved": {
+            "count": 9,
+            "total": 9,
+            "rate": 1.0
+          },
+          "verified_fix": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182,
+            "ci95": {
+              "proportion": 0.8181818181818182,
+              "lower": 0.5230138624217553,
+              "upper": 0.9486333993289995
+            }
+          },
+          "unrelated_preservation": {
+            "count": 9,
+            "total": 9,
+            "rate": 1.0
+          },
+          "regression": {
+            "count": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "repeatability": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          },
+          "refused": 2,
+          "invalid": 0,
+          "errors": 0,
+          "unique_patches": 9,
+          "semantic_acceptability": {
+            "acceptable": 6,
+            "acceptable_with_caveat": 2,
+            "partially_acceptable": 1
+          }
+        },
+        "context_aware": {
+          "specs": 11,
+          "patch_generation": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182,
+            "ci95": {
+              "proportion": 0.8181818181818182,
+              "lower": 0.5230138624217553,
+              "upper": 0.9486333993289995
+            }
+          },
+          "repair_coverage": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182
+          },
+          "resolved": {
+            "count": 9,
+            "total": 9,
+            "rate": 1.0
+          },
+          "verified_fix": {
+            "count": 9,
+            "total": 11,
+            "rate": 0.8181818181818182,
+            "ci95": {
+              "proportion": 0.8181818181818182,
+              "lower": 0.5230138624217553,
+              "upper": 0.9486333993289995
+            }
+          },
+          "unrelated_preservation": {
+            "count": 9,
+            "total": 9,
+            "rate": 1.0
+          },
+          "regression": {
+            "count": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "repeatability": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          },
+          "refused": 2,
+          "invalid": 0,
+          "errors": 0,
+          "unique_patches": 9,
+          "semantic_acceptability": {
+            "acceptable": 6,
+            "acceptable_with_caveat": 2,
+            "partially_acceptable": 1
+          }
+        },
+        "phase3c": {
+          "specs": 11,
+          "patch_generation": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273,
+            "ci95": {
+              "proportion": 0.7272727272727273,
+              "lower": 0.4343497069897537,
+              "upper": 0.9025411942607853
+            }
+          },
+          "repair_coverage": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273
+          },
+          "resolved": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "verified_fix": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273,
+            "ci95": {
+              "proportion": 0.7272727272727273,
+              "lower": 0.4343497069897537,
+              "upper": 0.9025411942607853
+            }
+          },
+          "unrelated_preservation": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "regression": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "repeatability": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          },
+          "refused": 3,
+          "invalid": 0,
+          "errors": 0,
+          "unique_patches": 8,
+          "semantic_acceptability": {
+            "acceptable": 6,
+            "acceptable_with_caveat": 2
+          }
+        },
+        "phase4": {
+          "specs": 11,
+          "patch_generation": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273,
+            "ci95": {
+              "proportion": 0.7272727272727273,
+              "lower": 0.4343497069897537,
+              "upper": 0.9025411942607853
+            }
+          },
+          "repair_coverage": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273
+          },
+          "resolved": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "verified_fix": {
+            "count": 8,
+            "total": 11,
+            "rate": 0.7272727272727273,
+            "ci95": {
+              "proportion": 0.7272727272727273,
+              "lower": 0.4343497069897537,
+              "upper": 0.9025411942607853
+            }
+          },
+          "unrelated_preservation": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "regression": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "repeatability": {
+            "count": 11,
+            "total": 11,
+            "rate": 1.0
+          },
+          "refused": 3,
+          "invalid": 0,
+          "errors": 0,
+          "unique_patches": 8,
+          "semantic_acceptability": {
+            "acceptable": 6,
+            "acceptable_with_caveat": 2
+          }
+        }
+      },
+      "manual_review_guidance": {
+        "refused_or_ambiguous_entries": 10,
+        "with_guidance": 10,
+        "missing_guidance": 0
+      }
+    }
+  },
+  "patch_and_verification_differences": [],
+  "per_spec": [
+    {
+      "case_id": "p4-contact-fields",
+      "rule_id": "label",
+      "node": "p4-email-input",
+      "original": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      }
+    },
+    {
+      "case_id": "p4-contact-fields",
+      "rule_id": "select-name",
+      "node": "p4-country-select",
+      "original": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      }
+    },
+    {
+      "case_id": "p4-delete-label",
+      "rule_id": "label-content-name-mismatch",
+      "node": "p4-delete-item",
+      "original": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      }
+    },
+    {
+      "case_id": "p4-icon-action",
+      "rule_id": "button-name",
+      "node": "p4-search-icon",
+      "original": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      }
+    },
+    {
+      "case_id": "p4-install-link",
+      "rule_id": "link-name",
+      "node": "p4-install-link",
+      "original": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      }
+    },
+    {
+      "case_id": "p4-low-contrast-notice",
+      "rule_id": "color-contrast",
+      "node": "p4-low-contrast",
+      "original": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      }
+    },
+    {
+      "case_id": "p4-missing-page-language",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "original": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      }
+    },
+    {
+      "case_id": "p4-nested-control",
+      "rule_id": "nested-interactive",
+      "node": "p4-nested-widget",
+      "original": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      }
+    },
+    {
+      "case_id": "p4-revenue-image",
+      "rule_id": "image-alt",
+      "node": "p4-revenue-chart",
+      "original": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      }
+    },
+    {
+      "case_id": "p4-step-order",
+      "rule_id": "tabindex",
+      "node": "p4-second-step",
+      "original": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": true,
+        "preserved": true,
+        "new_violations": 0
+      }
+    },
+    {
+      "case_id": "p4_dialogs",
+      "rule_id": "aria-dialog-name",
+      "node": "p4-unnamed-dialog",
+      "original": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      },
+      "context_aware": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      },
+      "phase3c": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      },
+      "phase4": {
+        "generated": true,
+        "resolved": null,
+        "preserved": null,
+        "new_violations": null
+      }
+    }
+  ],
+  "detection_comparison": {
+    "chromium": {
+      "scored_checks": 62,
+      "tp": 19,
+      "fp": 0,
+      "fn": 2,
+      "tn": 41,
+      "precision": 1.0,
+      "recall": 0.9047619047619048,
+      "f1": 0.9500000000000001,
+      "precision_ci95": {
+        "proportion": 1.0,
+        "lower": 0.8318156346315496,
+        "upper": 1.0
+      },
+      "recall_ci95": {
+        "proportion": 0.9047619047619048,
+        "lower": 0.7108541613925933,
+        "upper": 0.9734817912030528
+      },
+      "incomplete_excluded": 1,
+      "errors": 0,
+      "ambiguous_or_incomplete_checks": {
+        "total": 2,
+        "reported_incomplete": 1,
+        "reported_violation": 0,
+        "not_reported": 1
+      },
+      "false_negatives": [
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "aria-hidden-focus",
+          "node": "p4-hidden-region",
+          "expected": "violation",
+          "actual": "incomplete",
+          "evidence": "The aria-hidden region contains a focusable button, so keyboard users can reach hidden content (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "label",
+          "node": "p4-placeholder-input",
+          "expected": "violation",
+          "actual": "not_reported",
+          "evidence": "placeholder='Email' is not a programmatic label and disappears on input (WCAG 3.3.2, 4.1.2)."
+        }
+      ],
+      "false_positives": [],
+      "by_category": {
+        "accessible-name": {
+          "checks": 9,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 6
+        },
+        "aria": {
+          "checks": 9,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4
+        },
+        "contrast": {
+          "checks": 3,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2
+        },
+        "dialogs": {
+          "checks": 5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "tn": 3
+        },
+        "forms": {
+          "checks": 11,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 7
+        },
+        "headings": {
+          "checks": 4,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2
+        },
+        "images": {
+          "checks": 4,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3
+        },
+        "keyboard-navigation": {
+          "checks": 7,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5
+        },
+        "landmarks": {
+          "checks": 4,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3
+        },
+        "multilingual": {
+          "checks": 8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 6
+        }
+      }
+    },
+    "firefox": {
+      "scored_checks": 62,
+      "tp": 19,
+      "fp": 0,
+      "fn": 2,
+      "tn": 41,
+      "precision": 1.0,
+      "recall": 0.9047619047619048,
+      "f1": 0.9500000000000001,
+      "precision_ci95": {
+        "proportion": 1.0,
+        "lower": 0.8318156346315496,
+        "upper": 1.0
+      },
+      "recall_ci95": {
+        "proportion": 0.9047619047619048,
+        "lower": 0.7108541613925933,
+        "upper": 0.9734817912030528
+      },
+      "incomplete_excluded": 1,
+      "errors": 0,
+      "ambiguous_or_incomplete_checks": {
+        "total": 2,
+        "reported_incomplete": 1,
+        "reported_violation": 0,
+        "not_reported": 1
+      },
+      "false_negatives": [
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "aria-hidden-focus",
+          "node": "p4-hidden-region",
+          "expected": "violation",
+          "actual": "incomplete",
+          "evidence": "The aria-hidden region contains a focusable button, so keyboard users can reach hidden content (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "label",
+          "node": "p4-placeholder-input",
+          "expected": "violation",
+          "actual": "not_reported",
+          "evidence": "placeholder='Email' is not a programmatic label and disappears on input (WCAG 3.3.2, 4.1.2)."
+        }
+      ],
+      "false_positives": [],
+      "by_category": {
+        "accessible-name": {
+          "checks": 9,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 6
+        },
+        "aria": {
+          "checks": 9,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4
+        },
+        "contrast": {
+          "checks": 3,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2
+        },
+        "dialogs": {
+          "checks": 5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "tn": 3
+        },
+        "forms": {
+          "checks": 11,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 7
+        },
+        "headings": {
+          "checks": 4,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2
+        },
+        "images": {
+          "checks": 4,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3
+        },
+        "keyboard-navigation": {
+          "checks": 7,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5
+        },
+        "landmarks": {
+          "checks": 4,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3
+        },
+        "multilingual": {
+          "checks": 8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 6
+        }
+      }
+    },
+    "differences": []
+  },
+  "limitations": [
+    "Patches are generated by the same offline deterministic pipeline in both engines; patch text differences would indicate a generation bug, while rendering differences in screenshots are expected.",
+    "Screenshots are compared by presence, byte size and SHA-256; pixels are not diffed.",
+    "Firefox and Chromium run the same pinned axe version; axe itself may implement rules differently in each engine.",
+    "This comparison covers the independent unseen repair specs, not every fixture in the dataset."
+  ]
+}

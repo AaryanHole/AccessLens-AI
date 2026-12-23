@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "fixtures": [
+    {
+      "slug": "01-low-contrast",
+      "title": "Low-contrast body copy",
+      "summary": "Three paragraphs of release notes set in #cccccc on white, with a readable heading so the failure is the contrast alone.",
+      "lesson": "Colour is measurable. axe reports the exact ratio and the expected 4.5:1 threshold, which is the part a design review usually guesses.",
+      "rule": "color-contrast",
+      "difficulty": "starter",
+      "order": 1,
+      "file": "01-low-contrast.html",
+      "accessible_file": "01-low-contrast-accessible.html",
+      "expected_rules": ["color-contrast"],
+      "accessible_expected_rules": [],
+      "scan_options": { "include_best_practices": false },
+      "keyboard": {
+        "expects_trap": false,
+        "hint": "Tab reaches the change-log link and then leaves the page. Nothing to escape."
+      }
+    },
+    {
+      "slug": "02-unlabeled-form",
+      "title": "Unlabeled sign-up form",
+      "summary": "A newsletter form where the email and team fields have no label and no accessible name at all.",
+      "lesson": "A field with no label has no name: a screen reader announces only the input type, so the person cannot tell what to type. A placeholder is not a label either, because it disappears once typing starts.",
+      "rule": "label",
+      "difficulty": "starter",
+      "order": 2,
+      "file": "02-unlabeled-form.html",
+      "accessible_file": "02-unlabeled-form-accessible.html",
+      "expected_rules": ["label"],
+      "accessible_expected_rules": [],
+      "scan_options": { "include_best_practices": false },
+      "keyboard": {
+        "expects_trap": false,
+        "hint": "Tab reaches every field, the select and the submit button in visual order."
+      }
+    },
+    {
+      "slug": "03-keyboard-trap",
+      "title": "Keyboard trap in a carousel",
+      "summary": "A carousel whose Tab key is intercepted: focus cycles between three controls until Escape releases it.",
+      "lesson": "axe-core reports nothing here and the page still fails keyboard users. This is the limit of automated testing, demonstrated rather than described.",
+      "rule": "keyboard",
+      "difficulty": "advanced",
+      "order": 3,
+      "file": "03-keyboard-trap.html",
+      "accessible_file": "03-keyboard-trap-accessible.html",
+      "expected_rules": [],
+      "accessible_expected_rules": [],
+      "scan_options": { "include_best_practices": false },
+      "keyboard": {
+        "expects_trap": true,
+        "hint": "Click into the demo, then press Tab repeatedly: focus stays inside the carousel. Escape releases it to the transcript link."
+      }
+    },
+    {
+      "slug": "04-heading-structure",
+      "title": "Heading structure chaos",
+      "summary": "An outline that jumps from h1 to h3, includes an empty h2, then skips to h4.",
+      "lesson": "Headings are the table of contents a screen reader navigates by. Skipped levels and empty headings break that map even when the page looks fine.",
+      "rule": "heading-order",
+      "difficulty": "intermediate",
+      "order": 4,
+      "file": "04-heading-structure.html",
+      "accessible_file": "04-heading-structure-accessible.html",
+      "expected_rules": ["heading-order", "empty-heading"],
+      "accessible_expected_rules": [],
+      "scan_options": { "include_best_practices": true },
+      "keyboard": {
+        "expects_trap": false,
+        "hint": "Tab reaches the checklist link. Structure is the lesson here, not focus."
+      }
+    },
+    {
+      "slug": "smoke",
+      "title": "Phase 2 smoke fixture",
+      "summary": "A deliberately broken page used to prove the scan pipeline end to end.",
+      "lesson": "Not a teaching demo; it exercises the DETECT pipeline.",
+      "rule": "mixed",
+      "difficulty": "internal",
+      "order": 99,
+      "file": "smoke.html",
+      "expected_rules": [
+        "image-alt",
+        "label",
+        "link-name",
+        "color-contrast",
+        "html-has-lang"
+      ],
+      "accessible_expected_rules": [],
+      "scan_options": { "include_best_practices": false },
+      "keyboard": { "expects_trap": false, "hint": "" },
+      "catalogue": false
+    }
+  ]
+}

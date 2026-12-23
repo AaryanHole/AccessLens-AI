@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Interaction fixture</title></head><body>
+<button id="open" aria-haspopup="dialog" aria-controls="nat-open">Open</button>
+<dialog id="nat-open" aria-label="Non-modal dialog">
+  <p>Panel content</p>
+  <button id="nat-btn">Action</button>
+</dialog>
+<script>
+document.getElementById('open').addEventListener('click', function () {
+  document.getElementById('nat-open').setAttribute('open', '');
+});
+</script>
+</body></html>

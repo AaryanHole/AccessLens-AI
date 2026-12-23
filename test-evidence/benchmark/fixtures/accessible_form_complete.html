@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Accessible positive: complete form</title>
+</head>
+<body>
+<h1>Accessible positive: complete form</h1>
+<form>
+  <label for="inp-name">Full name</label>
+  <input id="inp-name" type="text">
+
+  <label for="inp-email-validated">Email address</label>
+  <input id="inp-email-validated" type="email">
+
+  <label for="inp-message">Message</label>
+  <textarea id="inp-message"></textarea>
+
+  <label for="sel-country">Country</label>
+  <select id="sel-country">
+    <option>Choose</option>
+    <option>UK</option>
+  </select>
+
+  <fieldset id="fieldset-legend-form">
+    <legend>Newsletter preference</legend>
+    <label><input type="radio" name="news" value="yes"> Yes</label>
+    <label><input type="radio" name="news" value="no"> No</label>
+  </fieldset>
+</form>
+</body>
+</html>

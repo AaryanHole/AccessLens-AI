@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Deterministic checks harness</title>
+  <style>
+    .hidden-display { display: none; }
+    .hidden-visibility { visibility: hidden; }
+  </style>
+</head>
+<body>
+  <h1>Deterministic checks harness</h1>
+
+  <section aria-label="Positive cases for focusable-inside-hidden">
+    <h2>focusable-inside-hidden — positive cases</h2>
+
+    <p class="case">
+      <strong>aria-hidden wrapper:</strong>
+      <div aria-hidden="true">
+        <a href="#inside" id="focusable-inside-aria-hidden">link inside aria-hidden</a>
+      </div>
+    </p>
+
+    <p class="case">
+      <strong>display:none wrapper:</strong>
+      <div class="hidden-display" style="display:none">
+        <input type="text" id="focusable-inside-display-none" />
+      </div>
+    </p>
+
+    <p class="case">
+      <strong>visibility:hidden wrapper:</strong>
+      <div class="hidden-visibility" style="visibility:hidden">
+        <button id="focusable-inside-visibility-hidden" type="button">button inside visibility hidden</button>
+      </div>
+    </p>
+
+    <p class="case">
+      <strong>HTML hidden attribute wrapper:</strong>
+      <div hidden>
+        <textarea id="focusable-inside-hidden-attr">textarea inside hidden</textarea>
+      </div>
+    </p>
+
+    <p class="case">
+      <strong>nested hidden:</strong>
+      <div aria-hidden="true">
+        <div class="hidden-display" style="display:none">
+          <select id="focusable-inside-nested-hidden"><option>nested</option></select>
+        </div>
+      </div>
+    </p>
+  </section>
+
+  <section aria-label="Negative cases for focusable-inside-hidden">
+    <h2>focusable-inside-hidden — negative cases</h2>
+
+    <p class="case">
+      <strong>visible focusable:</strong>
+      <a href="#visible" id="focusable-visible">visible link</a>
+    </p>
+
+    <p class="case">
+      <strong>aria-hidden=false wrapper:</strong>
+      <div aria-hidden="false">
+        <a href="#false" id="focusable-inside-aria-hidden-false">link inside aria-hidden=false</a>
+      </div>
+    </p>
+
+    <p class="case">
+      <strong>empty aria-hidden wrapper:</strong>
+      <div aria-hidden="">
+        <a href="#empty" id="focusable-inside-aria-hidden-empty">link inside aria-hidden empty</a>
+      </div>
+    </p>
+
+    <p class="case">
+      <strong>hidden ancestor, visible descendant outside hidden:</strong>
+      <div hidden>
+        <span>not focusable</span>
+      </div>
+      <a href="#outside" id="focusable-outside-hidden">visible link outside hidden ancestor</a>
+    </p>
+  </section>
+
+  <section aria-label="Positive cases for aria-reference-target-exists">
+    <h2>aria-reference-target-exists — positive cases</h2>
+
+    <p class="case">
+      <strong>broken aria-labelledby:</strong>
+      <div id="ref-host" aria-labelledby="missing-labelledby">
+        referenced by missing ID
+      </div>
+    </p>
+
+    <p class="case">
+      <strong>missing aria-describedby:</strong>
+      <input type="text" aria-describedby="missing-describedby" id="ref-input-missing" />
+    </p>
+
+    <p class="case">
+      <strong>missing aria-controls:</strong>
+      <button type="button" aria-controls="missing-controls" id="ref-button-missing">button with missing controls</button>
+    </p>
+
+    <p class="case">
+      <strong>multiple missing targets:</strong>
+      <div aria-labelledby="missing-one missing-two" id="ref-host-multi">referenced by multiple missing IDs</div>
+    </p>
+
+    <p class="case">
+      <strong>missing target, present but hidden:</strong>
+      <div aria-labelledby="present-but-hidden" id="ref-host-hidden-present">
+        referenced by present but hidden
+      </div>
+      <span id="present-but-hidden" hidden>present but hidden</span>
+    </p>
+  </section>
+
+  <section aria-label="Negative cases for aria-reference-target-exists">
+    <h2>aria-reference-target-exists — negative cases</h2>
+
+    <p class="case">
+      <strong>valid aria-labelledby:</strong>
+      <div id="label-host" aria-labelledby="label-text">referenced by present ID</div>
+      <span id="label-text" style="position:absolute;left:-9999px">visible label text</span>
+    </p>
+
+    <p class="case">
+      <strong>empty aria-labelledby:</strong>
+      <div aria-labelledby="" id="ref-empty">referenced by empty ID</div>
+    </p>
+
+    <p class="case">
+      <strong>no reference attributes:</strong>
+      <div id="no-ref">no aria reference</div>
+    </p>
+  </section>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Accessible name: aria-labelledby chains</title>
+</head>
+<body>
+<h1>Accessible name: aria-labelledby chains and multiple anchors</h1>
+<button id="btn-multi-labelledby" aria-labelledby="lbl-a lbl-b">Combined name</button>
+<span id="lbl-a">Save</span>
+<span id="lbl-b">draft</span>
+
+<a id="link-labelledby-hidden" href="#x" aria-labelledby="hidden-dashboard">Anchor</a>
+<span id="hidden-dashboard" hidden>Dashboard</span>
+
+<button id="btn-labelledby-heading" aria-labelledby="heading-recent">Use heading</button>
+<h3 id="heading-recent">Recent orders</h3>
+</body>
+</html>

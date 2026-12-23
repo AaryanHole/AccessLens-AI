@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Forms: fieldset, legend and radio groups</title>
+</head>
+<body>
+<h1>Forms: fieldset, legend and radio group naming</h1>
+<fieldset id="fieldset-legend">
+  <legend>Delivery options</legend>
+  <label><input type="radio" name="delivery" value="standard"> Standard</label>
+  <label><input type="radio" name="delivery" value="express"> Express</label>
+</fieldset>
+
+<fieldset id="radio-group-legend">
+  <legend>Preferred contact method</legend>
+  <label><input type="radio" name="contact" value="email"> Email</label>
+  <label><input type="radio" name="contact" value="phone"> Phone</label>
+</fieldset>
+
+<fieldset id="fieldset-no-legend">
+  <label><input type="radio" name="size" value="s"> S</label>
+  <label><input type="radio" name="size" value="m"> M</label>
+</fieldset>
+
+<select id="sel-optgroup">
+  <optgroup label=" continent">
+    <option>Africa</option>
+    <option>Asia</option>
+  </optgroup>
+</select>
+
+<select id="sel-optgroup-label">
+  <option value="">Choose a region</option>
+  <optgroup label="Region">
+    <option>North</option>
+    <option>South</option>
+  </optgroup>
+</select>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Interaction fixture</title></head><body>
+<button id="trap-a">Trap A</button>
+<button id="trap-b">Trap B</button>
+<button id="outside">Outside</button>
+<script>
+document.addEventListener('keydown', function (event) {
+  if (event.key !== 'Tab') return;
+  var active = document.activeElement;
+  if (!active || (active.id !== 'trap-a' && active.id !== 'trap-b')) return;
+  event.preventDefault();
+  document.getElementById(active.id === 'trap-a' ? 'trap-b' : 'trap-a').focus();
+});
+</script>
+</body></html>

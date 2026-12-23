@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" id="html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark: dialogs and dynamic content</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;color:#111;background:#fff}main>*{margin:1rem 0}</style>
+</head>
+<body>
+<main>
+<h1>Dialogs and dynamic content</h1>
+<div role="dialog" aria-modal="true" id="dialog-no-name"><p>Are you sure you want to continue?</p><button type="button" id="dialog-btn-ok">OK</button></div>
+<div role="dialog" aria-modal="true" aria-labelledby="dlg-title" id="dialog-named"><h2 id="dlg-title">Delete item</h2><p>This cannot be undone.</p></div>
+<div role="dialog" aria-modal="true" aria-label="Confirmation" id="dialog-aria-label"><p>Confirm your choice.</p><button type="button" id="dialog-ok">Confirm</button></div>
+<div aria-live="polite" id="live-region">Saved</div>
+<div aria-hidden="true" id="hidden-overlay"><button type="button" id="btn-in-hidden">Close</button></div>
+<div hidden id="hidden-panel"><button type="button" id="btn-in-hidden-attr">Hidden action</button></div>
+</main>
+</body>
+</html>

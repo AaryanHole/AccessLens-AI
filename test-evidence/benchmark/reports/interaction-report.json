@@ -1,0 +1,2475 @@
+{
+  "generated_at": "2026-12-17T06:54:45.160522+00:00",
+  "dataset": {
+    "cases": 30,
+    "checks": 31,
+    "rules": [
+      "interaction-dialog-focus",
+      "interaction-dynamic-update",
+      "interaction-escape-close",
+      "interaction-focus-indicator",
+      "interaction-focus-obscured",
+      "interaction-focus-offscreen",
+      "interaction-focus-order",
+      "interaction-focus-restoration",
+      "interaction-form-validation",
+      "interaction-keyboard-trap"
+    ]
+  },
+  "browsers": {
+    "chromium": {
+      "metrics": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "tn": 22
+      },
+      "overall": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "tn": 22,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "per_rule": {
+        "interaction-keyboard-trap": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-focus-order": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-dialog-focus": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-escape-close": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 4,
+          "checks": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-focus-restoration": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-form-validation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 4,
+          "checks": 4,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "interaction-dynamic-update": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 4,
+          "checks": 4,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "interaction-focus-indicator": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "interaction-focus-obscured": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "checks": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-focus-offscreen": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "checks": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "manual_routing": {
+        "expected_manual": 7,
+        "routed_manual": 7,
+        "missed_manual": 0,
+        "unexpected_manual": 0
+      },
+      "checks_status": {
+        "interaction-dialog-focus": {
+          "ran": 30
+        },
+        "interaction-dynamic-update": {
+          "ran": 30
+        },
+        "interaction-escape-close": {
+          "ran": 30
+        },
+        "interaction-focus-order": {
+          "ran": 30
+        },
+        "interaction-focus-restoration": {
+          "ran": 30
+        },
+        "interaction-form-validation": {
+          "ran": 30
+        },
+        "interaction-keyboard-trap": {
+          "ran": 30
+        }
+      },
+      "repeatability": {
+        "compared_cases": 30,
+        "repeatable_cases": 30,
+        "rate": 1.0,
+        "unstable": []
+      },
+      "cases": [
+        {
+          "case_id": "it-trap-cycle-buttons",
+          "title": "Two buttons form a complete Tab cycle",
+          "category": "keyboard-trap",
+          "expected_behavior": "Tab must leave the two-button group and reach #outside.",
+          "expected_status": "confirmed",
+          "dom_evidence": "Keydown handler on #trap-a and #trap-b prevents default Tab and focuses the other button; #outside is never reached.",
+          "wcag_criterion": "2.1.2 No Keyboard Trap",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-keyboard-trap",
+              "node": "trap-a",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Tab must leave the two-button group and reach #outside.",
+              "actual_observed_behavior": "Tab focus repeated inside this cycle: #trap-a, #trap-b. Tab never reached other tabbable element(s): #outside.",
+              "dom_evidence": "Keydown handler on #trap-a and #trap-b prevents default Tab and focuses the other button; #outside is never reached.",
+              "wcag_criterion": "2.1.2 No Keyboard Trap",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-keyboard-trap",
+                  "selector": "#trap-a",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.1.2 No Keyboard Trap",
+                  "supporting_observations": [
+                    "Tab focus repeated inside this cycle: #trap-a, #trap-b.",
+                    "Tab never reached other tabbable element(s): #outside."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-keyboard-trap::#trap-a::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-trap-normal-tab-order",
+          "title": "Plain buttons follow the natural Tab order",
+          "category": "keyboard-trap",
+          "expected_behavior": "Tab must visit #a, #b and #c without a restricted cycle.",
+          "expected_status": "pass",
+          "dom_evidence": "Three native buttons with no keydown handlers.",
+          "wcag_criterion": "2.1.2 No Keyboard Trap",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-keyboard-trap",
+              "node": "a",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "Tab must visit #a, #b and #c without a restricted cycle.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Three native buttons with no keydown handlers.",
+              "wcag_criterion": "2.1.2 No Keyboard Trap",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-trap-dialog-containment",
+          "title": "Modal dialog keeps focus inside while open",
+          "category": "keyboard-trap",
+          "expected_behavior": "The checker must not report modal focus containment inside an open dialog as a keyboard trap.",
+          "expected_status": "pass",
+          "dom_evidence": "Focus cycles between #cdlg-a and #cdlg-b, both inside role=dialog; #outside is outside the dialog.",
+          "wcag_criterion": "2.1.2 No Keyboard Trap",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-keyboard-trap",
+              "node": "cdlg-a",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "The checker must not report modal focus containment inside an open dialog as a keyboard trap.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Focus cycles between #cdlg-a and #cdlg-b, both inside role=dialog; #outside is outside the dialog.",
+              "wcag_criterion": "2.1.2 No Keyboard Trap",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-dialog-focus::#cdlg::manual"
+          ]
+        },
+        {
+          "case_id": "it-focus-order-positive-inversion",
+          "title": "Positive tabindex moves a later button first",
+          "category": "focus-order",
+          "expected_behavior": "Focus order must follow document order; no positive tabindex should reorder it.",
+          "expected_status": "confirmed",
+          "dom_evidence": "tabindex=1 on #fo-positive; #fo-first is a normal-order button earlier in the DOM.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-order",
+              "node": "fo-positive",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Focus order must follow document order; no positive tabindex should reorder it.",
+              "actual_observed_behavior": "Element has tabindex=1, which moves it ahead of earlier focusable element(s) in document order. Observed Tab order reached #fo-positive before #fo-first. Earlier normal-order element(s): #fo-first.",
+              "dom_evidence": "tabindex=1 on #fo-positive; #fo-first is a normal-order button earlier in the DOM.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-order",
+                  "selector": "#fo-positive",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "Element has tabindex=1, which moves it ahead of earlier focusable element(s) in document order.",
+                    "Observed Tab order reached #fo-positive before #fo-first.",
+                    "Earlier normal-order element(s): #fo-first."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-focus-order::#fo-positive::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-focus-order-natural-negative",
+          "title": "Natural DOM order without positive tabindex",
+          "category": "focus-order",
+          "expected_behavior": "Tab order must match DOM order with no finding.",
+          "expected_status": "pass",
+          "dom_evidence": "Three buttons, no tabindex attributes.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-order",
+              "node": "fo-a",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "Tab order must match DOM order with no finding.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Three buttons, no tabindex attributes.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-focus-order-visual-flex-mismatch",
+          "title": "CSS row-reverse changes visual order only",
+          "category": "focus-order",
+          "expected_behavior": "Visual/DOM order mismatch must not be reported as a confirmed WCAG failure without visual review.",
+          "expected_status": "manual_review",
+          "dom_evidence": "Flex row-reverse container; DOM order #fo-a, #fo-b, #fo-c renders visually reversed.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-order",
+              "node": "fo-b",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Visual/DOM order mismatch must not be reported as a confirmed WCAG failure without visual review.",
+              "actual_observed_behavior": "Tab moved from #fo-a to #fo-b, while #fo-b is visually before #fo-a. Layout-driven visual reordering is not automatically a WCAG failure; manual review decides whether the reading order is confusing.",
+              "dom_evidence": "Flex row-reverse container; DOM order #fo-a, #fo-b, #fo-c renders visually reversed.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-order",
+                  "selector": "#fo-b",
+                  "confidence": "low",
+                  "manual_review_required": true,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "Tab moved from #fo-a to #fo-b, while #fo-b is visually before #fo-a.",
+                    "Layout-driven visual reordering is not automatically a WCAG failure; manual review decides whether the reading order is confusing."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-focus-order::#fo-b::manual",
+            "interaction-focus-order::#fo-c::manual"
+          ]
+        },
+        {
+          "case_id": "it-dialog-custom-no-focus",
+          "title": "Custom ARIA dialog opens without moving focus",
+          "category": "dialog-focus",
+          "expected_behavior": "Opening a dialog from a trigger must move focus inside the dialog.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#dlg role=dialog becomes visible while document.activeElement remains #open.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dialog-focus",
+              "node": "dlg",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Opening a dialog from a trigger must move focus inside the dialog.",
+              "actual_observed_behavior": "Activating trigger #open made the dialog visible, but focus did not move inside the dialog. Focus stayed on: button #open.",
+              "dom_evidence": "#dlg role=dialog becomes visible while document.activeElement remains #open.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-dialog-focus",
+                  "selector": "#dlg",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "Activating trigger #open made the dialog visible, but focus did not move inside the dialog.",
+                    "Focus stayed on: button #open."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-dialog-focus::#dlg::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-dialog-native-nonmodal-no-focus",
+          "title": "Native dialog opened with open attribute without focus",
+          "category": "dialog-focus",
+          "expected_behavior": "Opening a dialog from a trigger must move focus inside the dialog.",
+          "expected_status": "confirmed",
+          "dom_evidence": "Native <dialog id=nat-open> becomes rendered via setAttribute('open'); focus stays on #open.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dialog-focus",
+              "node": "nat-open",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Opening a dialog from a trigger must move focus inside the dialog.",
+              "actual_observed_behavior": "Activating trigger #open made the dialog visible, but focus did not move inside the dialog. Focus stayed on: button #open.",
+              "dom_evidence": "Native <dialog id=nat-open> becomes rendered via setAttribute('open'); focus stays on #open.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-dialog-focus",
+                  "selector": "#nat-open",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "Activating trigger #open made the dialog visible, but focus did not move inside the dialog.",
+                    "Focus stayed on: button #open."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-dialog-focus::#nat-open::confirmed",
+            "interaction-escape-close::#nat-open::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-dialog-native-showmodal-negative",
+          "title": "Native showModal dialog receives focus",
+          "category": "dialog-focus",
+          "expected_behavior": "No dialog-focus finding when focus moves inside the opened dialog.",
+          "expected_status": "pass",
+          "dom_evidence": "Native <dialog id=natdlg> opened with showModal(); first focusable control is inside.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dialog-focus",
+              "node": "natdlg",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dialog-focus finding when focus moves inside the opened dialog.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Native <dialog id=natdlg> opened with showModal(); first focusable control is inside.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-dialog-custom-focus-negative",
+          "title": "Custom dialog moves focus in and restores it",
+          "category": "dialog-focus",
+          "expected_behavior": "No dialog-focus finding when focus enters the opened dialog.",
+          "expected_status": "pass",
+          "dom_evidence": "#dlg visible after click; focus moves to #confirm inside #dlg.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dialog-focus",
+              "node": "dlg",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dialog-focus finding when focus enters the opened dialog.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "#dlg visible after click; focus moves to #confirm inside #dlg.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-escape-custom-ignores-escape",
+          "title": "Custom dialog ignores Escape but has a close button",
+          "category": "escape-close",
+          "expected_behavior": "Escape not closing a custom dialog must be manual review, not a confirmed failure unless keyboard close is absent.",
+          "expected_status": "manual_review",
+          "dom_evidence": "#dlg has no keydown Escape handler; #close is a keyboard-operable button inside it.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "dlg",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Escape not closing a custom dialog must be manual review, not a confirmed failure unless keyboard close is absent.",
+              "actual_observed_behavior": "The dialog opened from a trigger, but pressing Escape left it open. A keyboard-focusable close control is present inside the dialog.",
+              "dom_evidence": "#dlg has no keydown Escape handler; #close is a keyboard-operable button inside it.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-escape-close",
+                  "selector": "#dlg",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "2.1.1 Keyboard",
+                  "supporting_observations": [
+                    "The dialog opened from a trigger, but pressing Escape left it open.",
+                    "A keyboard-focusable close control is present inside the dialog."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-escape-close::#dlg::manual"
+          ]
+        },
+        {
+          "case_id": "it-escape-native-dialog-negative",
+          "title": "Native dialog closes on Escape",
+          "category": "escape-close",
+          "expected_behavior": "No escape-close finding when Escape closes the dialog.",
+          "expected_status": "pass",
+          "dom_evidence": "Native modal <dialog>, no custom keydown handler.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "natdlg",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No escape-close finding when Escape closes the dialog.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Native modal <dialog>, no custom keydown handler.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-escape-custom-handled-negative",
+          "title": "Custom dialog closes on Escape",
+          "category": "escape-close",
+          "expected_behavior": "No escape-close finding when Escape closes the dialog.",
+          "expected_status": "pass",
+          "dom_evidence": "Document keydown Escape handler hides #dlg.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "dlg",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No escape-close finding when Escape closes the dialog.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Document keydown Escape handler hides #dlg.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-escape-no-keyboard-close",
+          "title": "Dialog ignores Escape and has no keyboard close control",
+          "category": "escape-close",
+          "expected_behavior": "A dialog that ignores Escape and has no keyboard-operable close control is a confirmed keyboard failure.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#fake-close is a div role=button without tabindex; Escape has no handler.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "dlg",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "A dialog that ignores Escape and has no keyboard-operable close control is a confirmed keyboard failure.",
+              "actual_observed_behavior": "The dialog opened from a trigger, but pressing Escape left it open. No keyboard-focusable close control was found inside the dialog.",
+              "dom_evidence": "#fake-close is a div role=button without tabindex; Escape has no handler.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-escape-close",
+                  "selector": "#dlg",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.1.1 Keyboard",
+                  "supporting_observations": [
+                    "The dialog opened from a trigger, but pressing Escape left it open.",
+                    "No keyboard-focusable close control was found inside the dialog."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-dialog-focus::#dlg::confirmed",
+            "interaction-escape-close::#dlg::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-restoration-escape-no-return",
+          "title": "Escape closes dialog but focus is lost",
+          "category": "focus-restoration",
+          "expected_behavior": "Closing a dialog with Escape must return focus to the trigger.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#dlg closes on Escape; handler calls #confirm.blur() and never focuses #open.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-restoration",
+              "node": "open",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Closing a dialog with Escape must return focus to the trigger.",
+              "actual_observed_behavior": "The dialog closed by escape, but focus did not return to the trigger #open. Focus after close: body.",
+              "dom_evidence": "#dlg closes on Escape; handler calls #confirm.blur() and never focuses #open.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-restoration",
+                  "selector": "#open",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "The dialog closed by escape, but focus did not return to the trigger #open.",
+                    "Focus after close: body."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-focus-restoration::#open::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-restoration-close-control-no-return",
+          "title": "Close button hides dialog without restoring focus",
+          "category": "focus-restoration",
+          "expected_behavior": "Escape ignored by a custom dialog with a close button is manual review.",
+          "expected_status": "manual_review",
+          "dom_evidence": "No Escape handler; #close hides #dlg.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "dlg",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Escape ignored by a custom dialog with a close button is manual review.",
+              "actual_observed_behavior": "The dialog opened from a trigger, but pressing Escape left it open. A keyboard-focusable close control is present inside the dialog.",
+              "dom_evidence": "No Escape handler; #close hides #dlg.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-escape-close",
+                  "selector": "#dlg",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "2.1.1 Keyboard",
+                  "supporting_observations": [
+                    "The dialog opened from a trigger, but pressing Escape left it open.",
+                    "A keyboard-focusable close control is present inside the dialog."
+                  ]
+                }
+              ]
+            },
+            {
+              "rule_id": "interaction-focus-restoration",
+              "node": "open",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Closing a dialog with a close control must return focus to the trigger.",
+              "actual_observed_behavior": "The dialog closed by close-control, but focus did not return to the trigger #open. Focus after close: body.",
+              "dom_evidence": "#close hides #dlg and calls blur(); #open is not focused.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-restoration",
+                  "selector": "#open",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "The dialog closed by close-control, but focus did not return to the trigger #open.",
+                    "Focus after close: body."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-escape-close::#dlg::manual",
+            "interaction-focus-restoration::#open::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-restoration-negative-return",
+          "title": "Escape closes dialog and returns focus",
+          "category": "focus-restoration",
+          "expected_behavior": "No restoration finding when focus returns to the trigger.",
+          "expected_status": "pass",
+          "dom_evidence": "Escape handler hides #dlg and calls #open.focus().",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-restoration",
+              "node": "open",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No restoration finding when focus returns to the trigger.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Escape handler hides #dlg and calls #open.focus().",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-restoration-native-dialog",
+          "title": "Native dialog closes on Escape and returns focus",
+          "category": "focus-restoration",
+          "expected_behavior": "No restoration finding when the browser returns focus to the trigger after native dialog close.",
+          "expected_status": "pass",
+          "dom_evidence": "Native modal <dialog>; trigger #open was focused before showModal().",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-restoration",
+              "node": "open",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No restoration finding when the browser returns focus to the trigger after native dialog close.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Native modal <dialog>; trigger #open was focused before showModal().",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-form-visible-feedback-unassociated",
+          "title": "Visible form error is not associated with the field",
+          "category": "form-validation",
+          "expected_behavior": "Visible unassociated validation feedback must be manual review, not a confirmed failure on DOM evidence alone.",
+          "expected_status": "manual_review",
+          "dom_evidence": "#feedback text changes after prevented submit; #email has no related ARIA state or description.",
+          "wcag_criterion": "3.3.1 Error Identification",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-form-validation",
+              "node": "signup",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Visible unassociated validation feedback must be manual review, not a confirmed failure on DOM evidence alone.",
+              "actual_observed_behavior": "Submitting the form with validation suppressed changed visible feedback inside the page. No field exposed aria-invalid=true or aria-describedby/aria-errormessage that changed to the new feedback.",
+              "dom_evidence": "#feedback text changes after prevented submit; #email has no related ARIA state or description.",
+              "wcag_criterion": "3.3.1 Error Identification",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-form-validation",
+                  "selector": "#signup",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "3.3.1 Error Identification",
+                  "supporting_observations": [
+                    "Submitting the form with validation suppressed changed visible feedback inside the page.",
+                    "No field exposed aria-invalid=true or aria-describedby/aria-errormessage that changed to the new feedback."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-form-validation::#signup::manual"
+          ]
+        },
+        {
+          "case_id": "it-form-associated-aria-negative",
+          "title": "Error feedback is associated with aria-describedby and aria-invalid",
+          "category": "form-validation",
+          "expected_behavior": "No form-validation finding when the field exposes aria-invalid and associated error text.",
+          "expected_status": "pass",
+          "dom_evidence": "#email has aria-describedby=feedback and receives aria-invalid=true on submit.",
+          "wcag_criterion": "3.3.1 Error Identification",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-form-validation",
+              "node": "signup",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No form-validation finding when the field exposes aria-invalid and associated error text.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "#email has aria-describedby=feedback and receives aria-invalid=true on submit.",
+              "wcag_criterion": "3.3.1 Error Identification",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-form-native-required-negative",
+          "title": "Native required validation blocks an empty submit",
+          "category": "form-validation",
+          "expected_behavior": "Native constraint validation must not be reported as unassociated custom feedback.",
+          "expected_status": "pass",
+          "dom_evidence": "Input is type=email required; no submit handler changes the DOM.",
+          "wcag_criterion": "3.3.1 Error Identification",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-form-validation",
+              "node": "nativeform",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "Native constraint validation must not be reported as unassociated custom feedback.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Input is type=email required; no submit handler changes the DOM.",
+              "wcag_criterion": "3.3.1 Error Identification",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-form-error-summary-focus-manual",
+          "title": "Error summary appears and receives focus",
+          "category": "form-validation",
+          "expected_behavior": "An error summary without field association must be manual review.",
+          "expected_status": "manual_review",
+          "dom_evidence": "#err-summary role=alert becomes visible and focused; #email has no aria-invalid or describedby change.",
+          "wcag_criterion": "3.3.1 Error Identification",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-form-validation",
+              "node": "signup",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "An error summary without field association must be manual review.",
+              "actual_observed_behavior": "Submitting the form with validation suppressed changed visible feedback inside the page. No field exposed aria-invalid=true or aria-describedby/aria-errormessage that changed to the new feedback.",
+              "dom_evidence": "#err-summary role=alert becomes visible and focused; #email has no aria-invalid or describedby change.",
+              "wcag_criterion": "3.3.1 Error Identification",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-form-validation",
+                  "selector": "#signup",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "3.3.1 Error Identification",
+                  "supporting_observations": [
+                    "Submitting the form with validation suppressed changed visible feedback inside the page.",
+                    "No field exposed aria-invalid=true or aria-describedby/aria-errormessage that changed to the new feedback."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-form-validation::#signup::manual"
+          ]
+        },
+        {
+          "case_id": "it-dynamic-outside-live-manual",
+          "title": "Safe control updates content outside a live region",
+          "category": "dynamic-update",
+          "expected_behavior": "Unannounced content update outside a live region must be manual review unless focus moves to it.",
+          "expected_status": "manual_review",
+          "dom_evidence": "#content has no aria-live or status role; focus remains on #refresh after click.",
+          "wcag_criterion": "4.1.3 Status Messages",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dynamic-update",
+              "node": "refresh",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Unannounced content update outside a live region must be manual review unless focus moves to it.",
+              "actual_observed_behavior": "A safe interaction changed visible content outside a live region. Focus did not move to the changed content and no live region contained it.",
+              "dom_evidence": "#content has no aria-live or status role; focus remains on #refresh after click.",
+              "wcag_criterion": "4.1.3 Status Messages",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-dynamic-update",
+                  "selector": "#refresh",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "4.1.3 Status Messages",
+                  "supporting_observations": [
+                    "A safe interaction changed visible content outside a live region.",
+                    "Focus did not move to the changed content and no live region contained it."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-dynamic-update::#refresh::manual"
+          ]
+        },
+        {
+          "case_id": "it-dynamic-live-region-negative",
+          "title": "Safe control updates content inside a live region",
+          "category": "dynamic-update",
+          "expected_behavior": "No dynamic-update finding when the changed content is inside a live region.",
+          "expected_status": "pass",
+          "dom_evidence": "#content has aria-live=polite.",
+          "wcag_criterion": "4.1.3 Status Messages",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dynamic-update",
+              "node": "refresh2",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dynamic-update finding when the changed content is inside a live region.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "#content has aria-live=polite.",
+              "wcag_criterion": "4.1.3 Status Messages",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-dynamic-focus-move-negative",
+          "title": "Safe control moves focus to the changed content",
+          "category": "dynamic-update",
+          "expected_behavior": "No dynamic-update finding when focus moves to the changed content.",
+          "expected_status": "pass",
+          "dom_evidence": "#refresh3 click updates #content and calls #content.focus().",
+          "wcag_criterion": "4.1.3 Status Messages",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dynamic-update",
+              "node": "refresh3",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dynamic-update finding when focus moves to the changed content.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "#refresh3 click updates #content and calls #content.focus().",
+              "wcag_criterion": "4.1.3 Status Messages",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-dynamic-no-change-negative",
+          "title": "Safe control makes no content change",
+          "category": "dynamic-update",
+          "expected_behavior": "No dynamic-update finding when no content changes.",
+          "expected_status": "pass",
+          "dom_evidence": "Empty click handler on #refresh4.",
+          "wcag_criterion": "4.1.3 Status Messages",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dynamic-update",
+              "node": "refresh4",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dynamic-update finding when no content changes.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Empty click handler on #refresh4.",
+              "wcag_criterion": "4.1.3 Status Messages",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-visual-focus-obscured",
+          "title": "Fixed header covers the focused control",
+          "category": "visual-focus",
+          "expected_behavior": "Focused element must not be obscured by fixed or sticky content.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#under rect is inside the fixed .cover overlay rect (coverage 1.0).",
+          "wcag_criterion": "2.4.11 Focus Not Obscured (Minimum)",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-obscured",
+              "node": "under",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Focused element must not be obscured by fixed or sticky content.",
+              "actual_observed_behavior": "Keyboard focus reached #under, but a fixed or sticky overlay covers at least half of its visible box.",
+              "dom_evidence": "#under rect is inside the fixed .cover overlay rect (coverage 1.0).",
+              "wcag_criterion": "2.4.11 Focus Not Obscured (Minimum)",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-obscured",
+                  "selector": "#under",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.11 Focus Not Obscured (Minimum)",
+                  "supporting_observations": [
+                    "Keyboard focus reached #under, but a fixed or sticky overlay covers at least half of its visible box."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-focus-obscured::#under::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-visual-focus-offscreen",
+          "title": "Focusable control sits outside the viewport",
+          "category": "visual-focus",
+          "expected_behavior": "Keyboard focus must not move to an element outside the viewport.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#off rect right edge is at -460px with viewport width 1280px.",
+          "wcag_criterion": "2.4.7 Focus Visible",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-offscreen",
+              "node": "off",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Keyboard focus must not move to an element outside the viewport.",
+              "actual_observed_behavior": "Keyboard focus reached #off, but its bounding box lies completely outside the viewport.",
+              "dom_evidence": "#off rect right edge is at -460px with viewport width 1280px.",
+              "wcag_criterion": "2.4.7 Focus Visible",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-offscreen",
+                  "selector": "#off",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.7 Focus Visible",
+                  "supporting_observations": [
+                    "Keyboard focus reached #off, but its bounding box lies completely outside the viewport."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-focus-offscreen::#off::confirmed",
+            "interaction-focus-order::#off::manual"
+          ]
+        },
+        {
+          "case_id": "it-visual-focus-indicator-removed",
+          "title": "Focus outline is removed with CSS",
+          "category": "visual-focus",
+          "expected_behavior": "Missing computed focus indicator is manual review because pseudo-element indicators are not measured.",
+          "expected_status": "manual_review",
+          "dom_evidence": "CSS removes outline and box-shadow for :focus and :focus-visible.",
+          "wcag_criterion": "2.4.7 Focus Visible",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-indicator",
+              "node": "nofocus",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Missing computed focus indicator is manual review because pseudo-element indicators are not measured.",
+              "actual_observed_behavior": "Computed outline, border, shadow, background and text decoration did not change when the element received focus. A pseudo-element or image indicator cannot be ruled out, so manual review is required.",
+              "dom_evidence": "CSS removes outline and box-shadow for :focus and :focus-visible.",
+              "wcag_criterion": "2.4.7 Focus Visible",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-indicator",
+                  "selector": "#nofocus",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "2.4.7 Focus Visible",
+                  "supporting_observations": [
+                    "Computed outline, border, shadow, background and text decoration did not change when the element received focus.",
+                    "A pseudo-element or image indicator cannot be ruled out, so manual review is required."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-focus-indicator::#nofocus::manual"
+          ]
+        },
+        {
+          "case_id": "it-visual-focus-indicator-clear",
+          "title": "High-contrast outline marks focus",
+          "category": "visual-focus",
+          "expected_behavior": "No indicator finding when a clear high-contrast outline appears on focus.",
+          "expected_status": "pass",
+          "dom_evidence": "3px solid #111111 outline on #ffffff gives about 18.9:1 contrast.",
+          "wcag_criterion": "2.4.7 Focus Visible",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-indicator",
+              "node": "clearfocus",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No indicator finding when a clear high-contrast outline appears on focus.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "3px solid #111111 outline on #ffffff gives about 18.9:1 contrast.",
+              "wcag_criterion": "2.4.7 Focus Visible",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        }
+      ],
+      "errors": [],
+      "uncertainties": [
+        "interaction-form-validation observed no DOM feedback after a prevented submit; native, server-side or click-driven validation may not be observable."
+      ],
+      "status": "ran",
+      "version": "159.0.8154.6",
+      "error": null
+    },
+    "firefox": {
+      "metrics": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "tn": 22
+      },
+      "overall": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "tn": 22,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "per_rule": {
+        "interaction-keyboard-trap": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-focus-order": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-dialog-focus": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-escape-close": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 4,
+          "checks": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-focus-restoration": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-form-validation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 4,
+          "checks": 4,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "interaction-dynamic-update": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 4,
+          "checks": 4,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "interaction-focus-indicator": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "checks": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "interaction-focus-obscured": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "checks": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "interaction-focus-offscreen": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "checks": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "manual_routing": {
+        "expected_manual": 7,
+        "routed_manual": 7,
+        "missed_manual": 0,
+        "unexpected_manual": 0
+      },
+      "checks_status": {
+        "interaction-dialog-focus": {
+          "ran": 30
+        },
+        "interaction-dynamic-update": {
+          "ran": 30
+        },
+        "interaction-escape-close": {
+          "ran": 30
+        },
+        "interaction-focus-order": {
+          "ran": 30
+        },
+        "interaction-focus-restoration": {
+          "ran": 30
+        },
+        "interaction-form-validation": {
+          "ran": 30
+        },
+        "interaction-keyboard-trap": {
+          "ran": 30
+        }
+      },
+      "repeatability": {
+        "compared_cases": 30,
+        "repeatable_cases": 30,
+        "rate": 1.0,
+        "unstable": []
+      },
+      "cases": [
+        {
+          "case_id": "it-trap-cycle-buttons",
+          "title": "Two buttons form a complete Tab cycle",
+          "category": "keyboard-trap",
+          "expected_behavior": "Tab must leave the two-button group and reach #outside.",
+          "expected_status": "confirmed",
+          "dom_evidence": "Keydown handler on #trap-a and #trap-b prevents default Tab and focuses the other button; #outside is never reached.",
+          "wcag_criterion": "2.1.2 No Keyboard Trap",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-keyboard-trap",
+              "node": "trap-a",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Tab must leave the two-button group and reach #outside.",
+              "actual_observed_behavior": "Tab focus repeated inside this cycle: #trap-a, #trap-b. Tab never reached other tabbable element(s): #outside.",
+              "dom_evidence": "Keydown handler on #trap-a and #trap-b prevents default Tab and focuses the other button; #outside is never reached.",
+              "wcag_criterion": "2.1.2 No Keyboard Trap",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-keyboard-trap",
+                  "selector": "#trap-a",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.1.2 No Keyboard Trap",
+                  "supporting_observations": [
+                    "Tab focus repeated inside this cycle: #trap-a, #trap-b.",
+                    "Tab never reached other tabbable element(s): #outside."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-keyboard-trap::#trap-a::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-trap-normal-tab-order",
+          "title": "Plain buttons follow the natural Tab order",
+          "category": "keyboard-trap",
+          "expected_behavior": "Tab must visit #a, #b and #c without a restricted cycle.",
+          "expected_status": "pass",
+          "dom_evidence": "Three native buttons with no keydown handlers.",
+          "wcag_criterion": "2.1.2 No Keyboard Trap",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-keyboard-trap",
+              "node": "a",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "Tab must visit #a, #b and #c without a restricted cycle.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Three native buttons with no keydown handlers.",
+              "wcag_criterion": "2.1.2 No Keyboard Trap",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-trap-dialog-containment",
+          "title": "Modal dialog keeps focus inside while open",
+          "category": "keyboard-trap",
+          "expected_behavior": "The checker must not report modal focus containment inside an open dialog as a keyboard trap.",
+          "expected_status": "pass",
+          "dom_evidence": "Focus cycles between #cdlg-a and #cdlg-b, both inside role=dialog; #outside is outside the dialog.",
+          "wcag_criterion": "2.1.2 No Keyboard Trap",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-keyboard-trap",
+              "node": "cdlg-a",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "The checker must not report modal focus containment inside an open dialog as a keyboard trap.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Focus cycles between #cdlg-a and #cdlg-b, both inside role=dialog; #outside is outside the dialog.",
+              "wcag_criterion": "2.1.2 No Keyboard Trap",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-dialog-focus::#cdlg::manual"
+          ]
+        },
+        {
+          "case_id": "it-focus-order-positive-inversion",
+          "title": "Positive tabindex moves a later button first",
+          "category": "focus-order",
+          "expected_behavior": "Focus order must follow document order; no positive tabindex should reorder it.",
+          "expected_status": "confirmed",
+          "dom_evidence": "tabindex=1 on #fo-positive; #fo-first is a normal-order button earlier in the DOM.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-order",
+              "node": "fo-positive",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Focus order must follow document order; no positive tabindex should reorder it.",
+              "actual_observed_behavior": "Element has tabindex=1, which moves it ahead of earlier focusable element(s) in document order. Observed Tab order reached #fo-positive before #fo-first. Earlier normal-order element(s): #fo-first.",
+              "dom_evidence": "tabindex=1 on #fo-positive; #fo-first is a normal-order button earlier in the DOM.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-order",
+                  "selector": "#fo-positive",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "Element has tabindex=1, which moves it ahead of earlier focusable element(s) in document order.",
+                    "Observed Tab order reached #fo-positive before #fo-first.",
+                    "Earlier normal-order element(s): #fo-first."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-focus-order::#fo-positive::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-focus-order-natural-negative",
+          "title": "Natural DOM order without positive tabindex",
+          "category": "focus-order",
+          "expected_behavior": "Tab order must match DOM order with no finding.",
+          "expected_status": "pass",
+          "dom_evidence": "Three buttons, no tabindex attributes.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-order",
+              "node": "fo-a",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "Tab order must match DOM order with no finding.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Three buttons, no tabindex attributes.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-focus-order-visual-flex-mismatch",
+          "title": "CSS row-reverse changes visual order only",
+          "category": "focus-order",
+          "expected_behavior": "Visual/DOM order mismatch must not be reported as a confirmed WCAG failure without visual review.",
+          "expected_status": "manual_review",
+          "dom_evidence": "Flex row-reverse container; DOM order #fo-a, #fo-b, #fo-c renders visually reversed.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-order",
+              "node": "fo-b",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Visual/DOM order mismatch must not be reported as a confirmed WCAG failure without visual review.",
+              "actual_observed_behavior": "Tab moved from #fo-a to #fo-b, while #fo-b is visually before #fo-a. Layout-driven visual reordering is not automatically a WCAG failure; manual review decides whether the reading order is confusing.",
+              "dom_evidence": "Flex row-reverse container; DOM order #fo-a, #fo-b, #fo-c renders visually reversed.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-order",
+                  "selector": "#fo-b",
+                  "confidence": "low",
+                  "manual_review_required": true,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "Tab moved from #fo-a to #fo-b, while #fo-b is visually before #fo-a.",
+                    "Layout-driven visual reordering is not automatically a WCAG failure; manual review decides whether the reading order is confusing."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-focus-order::#fo-b::manual",
+            "interaction-focus-order::#fo-c::manual"
+          ]
+        },
+        {
+          "case_id": "it-dialog-custom-no-focus",
+          "title": "Custom ARIA dialog opens without moving focus",
+          "category": "dialog-focus",
+          "expected_behavior": "Opening a dialog from a trigger must move focus inside the dialog.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#dlg role=dialog becomes visible while document.activeElement remains #open.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dialog-focus",
+              "node": "dlg",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Opening a dialog from a trigger must move focus inside the dialog.",
+              "actual_observed_behavior": "Activating trigger #open made the dialog visible, but focus did not move inside the dialog. Focus stayed on: button #open.",
+              "dom_evidence": "#dlg role=dialog becomes visible while document.activeElement remains #open.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-dialog-focus",
+                  "selector": "#dlg",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "Activating trigger #open made the dialog visible, but focus did not move inside the dialog.",
+                    "Focus stayed on: button #open."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-dialog-focus::#dlg::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-dialog-native-nonmodal-no-focus",
+          "title": "Native dialog opened with open attribute without focus",
+          "category": "dialog-focus",
+          "expected_behavior": "Opening a dialog from a trigger must move focus inside the dialog.",
+          "expected_status": "confirmed",
+          "dom_evidence": "Native <dialog id=nat-open> becomes rendered via setAttribute('open'); focus stays on #open.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dialog-focus",
+              "node": "nat-open",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Opening a dialog from a trigger must move focus inside the dialog.",
+              "actual_observed_behavior": "Activating trigger #open made the dialog visible, but focus did not move inside the dialog. Focus stayed on: button #open.",
+              "dom_evidence": "Native <dialog id=nat-open> becomes rendered via setAttribute('open'); focus stays on #open.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-dialog-focus",
+                  "selector": "#nat-open",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "Activating trigger #open made the dialog visible, but focus did not move inside the dialog.",
+                    "Focus stayed on: button #open."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-dialog-focus::#nat-open::confirmed",
+            "interaction-escape-close::#nat-open::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-dialog-native-showmodal-negative",
+          "title": "Native showModal dialog receives focus",
+          "category": "dialog-focus",
+          "expected_behavior": "No dialog-focus finding when focus moves inside the opened dialog.",
+          "expected_status": "pass",
+          "dom_evidence": "Native <dialog id=natdlg> opened with showModal(); first focusable control is inside.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dialog-focus",
+              "node": "natdlg",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dialog-focus finding when focus moves inside the opened dialog.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Native <dialog id=natdlg> opened with showModal(); first focusable control is inside.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-dialog-custom-focus-negative",
+          "title": "Custom dialog moves focus in and restores it",
+          "category": "dialog-focus",
+          "expected_behavior": "No dialog-focus finding when focus enters the opened dialog.",
+          "expected_status": "pass",
+          "dom_evidence": "#dlg visible after click; focus moves to #confirm inside #dlg.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dialog-focus",
+              "node": "dlg",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dialog-focus finding when focus enters the opened dialog.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "#dlg visible after click; focus moves to #confirm inside #dlg.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-escape-custom-ignores-escape",
+          "title": "Custom dialog ignores Escape but has a close button",
+          "category": "escape-close",
+          "expected_behavior": "Escape not closing a custom dialog must be manual review, not a confirmed failure unless keyboard close is absent.",
+          "expected_status": "manual_review",
+          "dom_evidence": "#dlg has no keydown Escape handler; #close is a keyboard-operable button inside it.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "dlg",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Escape not closing a custom dialog must be manual review, not a confirmed failure unless keyboard close is absent.",
+              "actual_observed_behavior": "The dialog opened from a trigger, but pressing Escape left it open. A keyboard-focusable close control is present inside the dialog.",
+              "dom_evidence": "#dlg has no keydown Escape handler; #close is a keyboard-operable button inside it.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-escape-close",
+                  "selector": "#dlg",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "2.1.1 Keyboard",
+                  "supporting_observations": [
+                    "The dialog opened from a trigger, but pressing Escape left it open.",
+                    "A keyboard-focusable close control is present inside the dialog."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-escape-close::#dlg::manual"
+          ]
+        },
+        {
+          "case_id": "it-escape-native-dialog-negative",
+          "title": "Native dialog closes on Escape",
+          "category": "escape-close",
+          "expected_behavior": "No escape-close finding when Escape closes the dialog.",
+          "expected_status": "pass",
+          "dom_evidence": "Native modal <dialog>, no custom keydown handler.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "natdlg",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No escape-close finding when Escape closes the dialog.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Native modal <dialog>, no custom keydown handler.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-escape-custom-handled-negative",
+          "title": "Custom dialog closes on Escape",
+          "category": "escape-close",
+          "expected_behavior": "No escape-close finding when Escape closes the dialog.",
+          "expected_status": "pass",
+          "dom_evidence": "Document keydown Escape handler hides #dlg.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "dlg",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No escape-close finding when Escape closes the dialog.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Document keydown Escape handler hides #dlg.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-escape-no-keyboard-close",
+          "title": "Dialog ignores Escape and has no keyboard close control",
+          "category": "escape-close",
+          "expected_behavior": "A dialog that ignores Escape and has no keyboard-operable close control is a confirmed keyboard failure.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#fake-close is a div role=button without tabindex; Escape has no handler.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "dlg",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "A dialog that ignores Escape and has no keyboard-operable close control is a confirmed keyboard failure.",
+              "actual_observed_behavior": "The dialog opened from a trigger, but pressing Escape left it open. No keyboard-focusable close control was found inside the dialog.",
+              "dom_evidence": "#fake-close is a div role=button without tabindex; Escape has no handler.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-escape-close",
+                  "selector": "#dlg",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.1.1 Keyboard",
+                  "supporting_observations": [
+                    "The dialog opened from a trigger, but pressing Escape left it open.",
+                    "No keyboard-focusable close control was found inside the dialog."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-dialog-focus::#dlg::confirmed",
+            "interaction-escape-close::#dlg::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-restoration-escape-no-return",
+          "title": "Escape closes dialog but focus is lost",
+          "category": "focus-restoration",
+          "expected_behavior": "Closing a dialog with Escape must return focus to the trigger.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#dlg closes on Escape; handler calls #confirm.blur() and never focuses #open.",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-restoration",
+              "node": "open",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Closing a dialog with Escape must return focus to the trigger.",
+              "actual_observed_behavior": "The dialog closed by escape, but focus did not return to the trigger #open. Focus after close: body.",
+              "dom_evidence": "#dlg closes on Escape; handler calls #confirm.blur() and never focuses #open.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-restoration",
+                  "selector": "#open",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "The dialog closed by escape, but focus did not return to the trigger #open.",
+                    "Focus after close: body."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-focus-restoration::#open::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-restoration-close-control-no-return",
+          "title": "Close button hides dialog without restoring focus",
+          "category": "focus-restoration",
+          "expected_behavior": "Escape ignored by a custom dialog with a close button is manual review.",
+          "expected_status": "manual_review",
+          "dom_evidence": "No Escape handler; #close hides #dlg.",
+          "wcag_criterion": "2.1.1 Keyboard",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-escape-close",
+              "node": "dlg",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Escape ignored by a custom dialog with a close button is manual review.",
+              "actual_observed_behavior": "The dialog opened from a trigger, but pressing Escape left it open. A keyboard-focusable close control is present inside the dialog.",
+              "dom_evidence": "No Escape handler; #close hides #dlg.",
+              "wcag_criterion": "2.1.1 Keyboard",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-escape-close",
+                  "selector": "#dlg",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "2.1.1 Keyboard",
+                  "supporting_observations": [
+                    "The dialog opened from a trigger, but pressing Escape left it open.",
+                    "A keyboard-focusable close control is present inside the dialog."
+                  ]
+                }
+              ]
+            },
+            {
+              "rule_id": "interaction-focus-restoration",
+              "node": "open",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Closing a dialog with a close control must return focus to the trigger.",
+              "actual_observed_behavior": "The dialog closed by close-control, but focus did not return to the trigger #open. Focus after close: body.",
+              "dom_evidence": "#close hides #dlg and calls blur(); #open is not focused.",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-restoration",
+                  "selector": "#open",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.3 Focus Order",
+                  "supporting_observations": [
+                    "The dialog closed by close-control, but focus did not return to the trigger #open.",
+                    "Focus after close: body."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-escape-close::#dlg::manual",
+            "interaction-focus-restoration::#open::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-restoration-negative-return",
+          "title": "Escape closes dialog and returns focus",
+          "category": "focus-restoration",
+          "expected_behavior": "No restoration finding when focus returns to the trigger.",
+          "expected_status": "pass",
+          "dom_evidence": "Escape handler hides #dlg and calls #open.focus().",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-restoration",
+              "node": "open",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No restoration finding when focus returns to the trigger.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Escape handler hides #dlg and calls #open.focus().",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-restoration-native-dialog",
+          "title": "Native dialog closes on Escape and returns focus",
+          "category": "focus-restoration",
+          "expected_behavior": "No restoration finding when the browser returns focus to the trigger after native dialog close.",
+          "expected_status": "pass",
+          "dom_evidence": "Native modal <dialog>; trigger #open was focused before showModal().",
+          "wcag_criterion": "2.4.3 Focus Order",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-restoration",
+              "node": "open",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No restoration finding when the browser returns focus to the trigger after native dialog close.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Native modal <dialog>; trigger #open was focused before showModal().",
+              "wcag_criterion": "2.4.3 Focus Order",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-form-visible-feedback-unassociated",
+          "title": "Visible form error is not associated with the field",
+          "category": "form-validation",
+          "expected_behavior": "Visible unassociated validation feedback must be manual review, not a confirmed failure on DOM evidence alone.",
+          "expected_status": "manual_review",
+          "dom_evidence": "#feedback text changes after prevented submit; #email has no related ARIA state or description.",
+          "wcag_criterion": "3.3.1 Error Identification",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-form-validation",
+              "node": "signup",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Visible unassociated validation feedback must be manual review, not a confirmed failure on DOM evidence alone.",
+              "actual_observed_behavior": "Submitting the form with validation suppressed changed visible feedback inside the page. No field exposed aria-invalid=true or aria-describedby/aria-errormessage that changed to the new feedback.",
+              "dom_evidence": "#feedback text changes after prevented submit; #email has no related ARIA state or description.",
+              "wcag_criterion": "3.3.1 Error Identification",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-form-validation",
+                  "selector": "#signup",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "3.3.1 Error Identification",
+                  "supporting_observations": [
+                    "Submitting the form with validation suppressed changed visible feedback inside the page.",
+                    "No field exposed aria-invalid=true or aria-describedby/aria-errormessage that changed to the new feedback."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-form-validation::#signup::manual"
+          ]
+        },
+        {
+          "case_id": "it-form-associated-aria-negative",
+          "title": "Error feedback is associated with aria-describedby and aria-invalid",
+          "category": "form-validation",
+          "expected_behavior": "No form-validation finding when the field exposes aria-invalid and associated error text.",
+          "expected_status": "pass",
+          "dom_evidence": "#email has aria-describedby=feedback and receives aria-invalid=true on submit.",
+          "wcag_criterion": "3.3.1 Error Identification",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-form-validation",
+              "node": "signup",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No form-validation finding when the field exposes aria-invalid and associated error text.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "#email has aria-describedby=feedback and receives aria-invalid=true on submit.",
+              "wcag_criterion": "3.3.1 Error Identification",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-form-native-required-negative",
+          "title": "Native required validation blocks an empty submit",
+          "category": "form-validation",
+          "expected_behavior": "Native constraint validation must not be reported as unassociated custom feedback.",
+          "expected_status": "pass",
+          "dom_evidence": "Input is type=email required; no submit handler changes the DOM.",
+          "wcag_criterion": "3.3.1 Error Identification",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-form-validation",
+              "node": "nativeform",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "Native constraint validation must not be reported as unassociated custom feedback.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Input is type=email required; no submit handler changes the DOM.",
+              "wcag_criterion": "3.3.1 Error Identification",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-form-error-summary-focus-manual",
+          "title": "Error summary appears and receives focus",
+          "category": "form-validation",
+          "expected_behavior": "An error summary without field association must be manual review.",
+          "expected_status": "manual_review",
+          "dom_evidence": "#err-summary role=alert becomes visible and focused; #email has no aria-invalid or describedby change.",
+          "wcag_criterion": "3.3.1 Error Identification",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-form-validation",
+              "node": "signup",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "An error summary without field association must be manual review.",
+              "actual_observed_behavior": "Submitting the form with validation suppressed changed visible feedback inside the page. No field exposed aria-invalid=true or aria-describedby/aria-errormessage that changed to the new feedback.",
+              "dom_evidence": "#err-summary role=alert becomes visible and focused; #email has no aria-invalid or describedby change.",
+              "wcag_criterion": "3.3.1 Error Identification",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-form-validation",
+                  "selector": "#signup",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "3.3.1 Error Identification",
+                  "supporting_observations": [
+                    "Submitting the form with validation suppressed changed visible feedback inside the page.",
+                    "No field exposed aria-invalid=true or aria-describedby/aria-errormessage that changed to the new feedback."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-form-validation::#signup::manual"
+          ]
+        },
+        {
+          "case_id": "it-dynamic-outside-live-manual",
+          "title": "Safe control updates content outside a live region",
+          "category": "dynamic-update",
+          "expected_behavior": "Unannounced content update outside a live region must be manual review unless focus moves to it.",
+          "expected_status": "manual_review",
+          "dom_evidence": "#content has no aria-live or status role; focus remains on #refresh after click.",
+          "wcag_criterion": "4.1.3 Status Messages",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dynamic-update",
+              "node": "refresh",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Unannounced content update outside a live region must be manual review unless focus moves to it.",
+              "actual_observed_behavior": "A safe interaction changed visible content outside a live region. Focus did not move to the changed content and no live region contained it.",
+              "dom_evidence": "#content has no aria-live or status role; focus remains on #refresh after click.",
+              "wcag_criterion": "4.1.3 Status Messages",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-dynamic-update",
+                  "selector": "#refresh",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "4.1.3 Status Messages",
+                  "supporting_observations": [
+                    "A safe interaction changed visible content outside a live region.",
+                    "Focus did not move to the changed content and no live region contained it."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-dynamic-update::#refresh::manual"
+          ]
+        },
+        {
+          "case_id": "it-dynamic-live-region-negative",
+          "title": "Safe control updates content inside a live region",
+          "category": "dynamic-update",
+          "expected_behavior": "No dynamic-update finding when the changed content is inside a live region.",
+          "expected_status": "pass",
+          "dom_evidence": "#content has aria-live=polite.",
+          "wcag_criterion": "4.1.3 Status Messages",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dynamic-update",
+              "node": "refresh2",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dynamic-update finding when the changed content is inside a live region.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "#content has aria-live=polite.",
+              "wcag_criterion": "4.1.3 Status Messages",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-dynamic-focus-move-negative",
+          "title": "Safe control moves focus to the changed content",
+          "category": "dynamic-update",
+          "expected_behavior": "No dynamic-update finding when focus moves to the changed content.",
+          "expected_status": "pass",
+          "dom_evidence": "#refresh3 click updates #content and calls #content.focus().",
+          "wcag_criterion": "4.1.3 Status Messages",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dynamic-update",
+              "node": "refresh3",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dynamic-update finding when focus moves to the changed content.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "#refresh3 click updates #content and calls #content.focus().",
+              "wcag_criterion": "4.1.3 Status Messages",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-dynamic-no-change-negative",
+          "title": "Safe control makes no content change",
+          "category": "dynamic-update",
+          "expected_behavior": "No dynamic-update finding when no content changes.",
+          "expected_status": "pass",
+          "dom_evidence": "Empty click handler on #refresh4.",
+          "wcag_criterion": "4.1.3 Status Messages",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-dynamic-update",
+              "node": "refresh4",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No dynamic-update finding when no content changes.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "Empty click handler on #refresh4.",
+              "wcag_criterion": "4.1.3 Status Messages",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        },
+        {
+          "case_id": "it-visual-focus-obscured",
+          "title": "Fixed header covers the focused control",
+          "category": "visual-focus",
+          "expected_behavior": "Focused element must not be obscured by fixed or sticky content.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#under rect is inside the fixed .cover overlay rect (coverage 1.0).",
+          "wcag_criterion": "2.4.11 Focus Not Obscured (Minimum)",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-obscured",
+              "node": "under",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Focused element must not be obscured by fixed or sticky content.",
+              "actual_observed_behavior": "Keyboard focus reached #under, but a fixed or sticky overlay covers at least half of its visible box.",
+              "dom_evidence": "#under rect is inside the fixed .cover overlay rect (coverage 1.0).",
+              "wcag_criterion": "2.4.11 Focus Not Obscured (Minimum)",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-obscured",
+                  "selector": "#under",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.11 Focus Not Obscured (Minimum)",
+                  "supporting_observations": [
+                    "Keyboard focus reached #under, but a fixed or sticky overlay covers at least half of its visible box."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-focus-obscured::#under::confirmed"
+          ]
+        },
+        {
+          "case_id": "it-visual-focus-offscreen",
+          "title": "Focusable control sits outside the viewport",
+          "category": "visual-focus",
+          "expected_behavior": "Keyboard focus must not move to an element outside the viewport.",
+          "expected_status": "confirmed",
+          "dom_evidence": "#off rect right edge is at -460px with viewport width 1280px.",
+          "wcag_criterion": "2.4.7 Focus Visible",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-offscreen",
+              "node": "off",
+              "expected": "confirmed",
+              "actual": "confirmed",
+              "result": "tp",
+              "expected_behavior": "Keyboard focus must not move to an element outside the viewport.",
+              "actual_observed_behavior": "Keyboard focus reached #off, but its bounding box lies completely outside the viewport.",
+              "dom_evidence": "#off rect right edge is at -460px with viewport width 1280px.",
+              "wcag_criterion": "2.4.7 Focus Visible",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-offscreen",
+                  "selector": "#off",
+                  "confidence": "high",
+                  "manual_review_required": false,
+                  "wcag_criterion": "2.4.7 Focus Visible",
+                  "supporting_observations": [
+                    "Keyboard focus reached #off, but its bounding box lies completely outside the viewport."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 2,
+          "finding_signature": [
+            "interaction-focus-offscreen::#off::confirmed",
+            "interaction-focus-order::#off::manual"
+          ]
+        },
+        {
+          "case_id": "it-visual-focus-indicator-removed",
+          "title": "Focus outline is removed with CSS",
+          "category": "visual-focus",
+          "expected_behavior": "Missing computed focus indicator is manual review because pseudo-element indicators are not measured.",
+          "expected_status": "manual_review",
+          "dom_evidence": "CSS removes outline and box-shadow for :focus and :focus-visible.",
+          "wcag_criterion": "2.4.7 Focus Visible",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-indicator",
+              "node": "nofocus",
+              "expected": "manual_review",
+              "actual": "manual_review",
+              "result": "tn",
+              "expected_behavior": "Missing computed focus indicator is manual review because pseudo-element indicators are not measured.",
+              "actual_observed_behavior": "Computed outline, border, shadow, background and text decoration did not change when the element received focus. A pseudo-element or image indicator cannot be ruled out, so manual review is required.",
+              "dom_evidence": "CSS removes outline and box-shadow for :focus and :focus-visible.",
+              "wcag_criterion": "2.4.7 Focus Visible",
+              "review_status": "independently-labelled",
+              "matched_findings": [
+                {
+                  "rule_id": "interaction-focus-indicator",
+                  "selector": "#nofocus",
+                  "confidence": "medium",
+                  "manual_review_required": true,
+                  "wcag_criterion": "2.4.7 Focus Visible",
+                  "supporting_observations": [
+                    "Computed outline, border, shadow, background and text decoration did not change when the element received focus.",
+                    "A pseudo-element or image indicator cannot be ruled out, so manual review is required."
+                  ]
+                }
+              ]
+            }
+          ],
+          "findings_count": 1,
+          "finding_signature": [
+            "interaction-focus-indicator::#nofocus::manual"
+          ]
+        },
+        {
+          "case_id": "it-visual-focus-indicator-clear",
+          "title": "High-contrast outline marks focus",
+          "category": "visual-focus",
+          "expected_behavior": "No indicator finding when a clear high-contrast outline appears on focus.",
+          "expected_status": "pass",
+          "dom_evidence": "3px solid #111111 outline on #ffffff gives about 18.9:1 contrast.",
+          "wcag_criterion": "2.4.7 Focus Visible",
+          "review_status": "independently-labelled",
+          "checks": [
+            {
+              "rule_id": "interaction-focus-indicator",
+              "node": "clearfocus",
+              "expected": "pass",
+              "actual": "none",
+              "result": "tn",
+              "expected_behavior": "No indicator finding when a clear high-contrast outline appears on focus.",
+              "actual_observed_behavior": "No finding observed for this rule and element.",
+              "dom_evidence": "3px solid #111111 outline on #ffffff gives about 18.9:1 contrast.",
+              "wcag_criterion": "2.4.7 Focus Visible",
+              "review_status": "independently-labelled",
+              "matched_findings": []
+            }
+          ],
+          "findings_count": 0,
+          "finding_signature": []
+        }
+      ],
+      "errors": [],
+      "uncertainties": [
+        "interaction-form-validation observed no DOM feedback after a prevented submit; native, server-side or click-driven validation may not be observable."
+      ],
+      "status": "ran",
+      "version": "159.0",
+      "error": null
+    }
+  },
+  "browser_run_status": {
+    "chromium": {
+      "status": "ran",
+      "version": "159.0.8154.6",
+      "error": null,
+      "runs": 60
+    },
+    "firefox": {
+      "status": "ran",
+      "version": "159.0",
+      "error": null,
+      "runs": 60
+    }
+  },
+  "browser_differences": [],
+  "note": "Interaction fixtures are independent of the frozen v1/v2 axe dataset. Confirmed-failure detection and manual-review routing are reported separately per browser and rule; interaction results are not merged with axe metrics."
+}

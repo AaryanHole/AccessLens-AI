@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Accessible positive: modal dialog</title>
+</head>
+<body>
+<h1>Accessible positive: modal dialog</h1>
+<button id="open-dialog" aria-haspopup="dialog">Open dialog</button>
+<div role="dialog" id="modal-dialog" aria-labelledby="modal-dialog-title" tabindex="-1">
+  <h2 id="modal-dialog-title">Confirm action</h2>
+  <button id="modal-first">Confirm</button>
+  <button id="modal-cancel">Cancel</button>
+</div>
+<div id="modal-backdrop" role="presentation" tabindex="-1"></div>
+</body>
+</html>

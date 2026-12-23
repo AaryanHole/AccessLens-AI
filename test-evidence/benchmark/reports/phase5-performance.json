@@ -1,0 +1,35 @@
+{
+  "description": "Phase 5 WS-D performance measurements. Each phase is measured over 25 iterations per run, in a consistent environment (installed Google Chrome via Playwright, headless, viewport 1280x800, axe ruleset wcag2a,wcag2aa,wcag21a,wcag21aa). Three independent runs are reported; the medians below are medians across the three run p50/p95 values.",
+  "generated_at": "2026-12-22",
+  "environment": {
+    "engine": "chromium",
+    "channel": "chrome",
+    "browser_version": "159.0.8154.110",
+    "runs_per_pass": 25,
+    "passes": 3
+  },
+  "phases": {
+    "generate_ms": "NullProvider().suggest_repair on an image-alt request (deterministic offline provider, no browser).",
+    "preview_ms": "apply_patch_to_document (sanitize + render + patch + serialize).",
+    "verify_ms": "Two render_and_scan trials (before + after, with screenshots, no network).",
+    "workflow_ms": "Per-iteration wall time of Generate + Preview + Verify."
+  },
+  "run_p50_ms": {
+    "generate": [0.5, 0.5, 0.5],
+    "preview": [689.0, 587.6, 652.2],
+    "verify": [2765.0, 2655.2, 2701.7],
+    "workflow": [3489.9, 3249.3, 3295.4]
+  },
+  "run_p95_ms": {
+    "generate": [2.9, 2.1, 1.0],
+    "preview": [855.3, 958.2, 1235.9],
+    "verify": [3573.2, 3771.9, 4426.9],
+    "workflow": [4666.8, 4547.6, 5652.7]
+  },
+  "median_of_passes_ms": {
+    "generate_ms": {"p50": 0.5, "p95": 2.1},
+    "preview_ms": {"p50": 652.2, "p95": 958.2},
+    "verify_ms": {"p50": 2701.7, "p95": 3771.9},
+    "workflow_ms": {"p50": 3295.4, "p95": 4666.8}
+  }
+}

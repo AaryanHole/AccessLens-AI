@@ -1,0 +1,3786 @@
+{
+  "comparisons": [
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node": "btn-icon-only",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-icon-only\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "code_after": "<button type=\"button\" id=\"btn-icon-only\" aria-label=\"Button\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-icon-only\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "code_after": "<button type=\"button\" id=\"btn-icon-only\" aria-label=\"Button\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-icon-only\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "code_after": "<button type=\"button\" id=\"btn-icon-only\" aria-label=\"Button\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the button exposes a name. The label is taken from the visible text or role when present.",
+              "caveats": [
+                "The generated name comes from the button's visible text or role. Replace it with the action a person would recognise.",
+                "If the button already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node": "btn-icon-only",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-icon-only\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "code_after": "<button type=\"button\" id=\"btn-icon-only\" aria-label=\"Button\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-icon-only\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "code_after": "<button type=\"button\" id=\"btn-icon-only\" aria-label=\"Button\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-icon-only\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "code_after": "<button type=\"button\" id=\"btn-icon-only\" aria-label=\"Button\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6\"></circle></svg></button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the button exposes a name. The label is taken from the visible text or role when present.",
+              "caveats": [
+                "The generated name comes from the button's visible text or role. Replace it with the action a person would recognise.",
+                "If the button already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "input-button-name",
+      "node": "inp-submit-empty",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\">",
+              "code_after": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\" aria-label=\"Button\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\">",
+              "code_after": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\" aria-label=\"Button\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\">",
+              "code_after": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\" aria-label=\"Button\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the button exposes a name. The label is taken from the visible text or role when present.",
+              "caveats": [
+                "The generated name comes from the button's visible text or role. Replace it with the action a person would recognise.",
+                "If the button already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "buttons",
+      "rule_id": "input-button-name",
+      "node": "inp-submit-empty",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\">",
+              "code_after": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\" aria-label=\"Button\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\">",
+              "code_after": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\" aria-label=\"Button\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\">",
+              "code_after": "<input type=\"submit\" id=\"inp-submit-empty\" value=\"\" aria-label=\"Button\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the button exposes a name. The label is taken from the visible text or role when present.",
+              "caveats": [
+                "The generated name comes from the button's visible text or role. Replace it with the action a person would recognise.",
+                "If the button already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node": "link-empty",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "d0d246e0f52c229b7e643203c2c99605",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a href=\"/help\" id=\"link-empty\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a href=\"/help\" id=\"link-empty\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "d0d246e0f52c229b7e643203c2c99605",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a href=\"/help\" id=\"link-empty\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the link exposes a name. The label is taken from the visible text when present.",
+              "caveats": [
+                "The generated name comes from the link's visible text. Replace it with the destination a person would recognise.",
+                "If the link already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node": "link-empty",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "d0d246e0f52c229b7e643203c2c99605",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a href=\"/help\" id=\"link-empty\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a href=\"/help\" id=\"link-empty\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "d0d246e0f52c229b7e643203c2c99605",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a href=\"/help\" id=\"link-empty\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "code_after": "<a href=\"/help\" id=\"link-empty\" aria-label=\"Help\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\"><rect width=\"16\" height=\"16\"></rect></svg></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the link exposes a name. The label is taken from the visible text when present.",
+              "caveats": [
+                "The generated name comes from the link's visible text. Replace it with the destination a person would recognise.",
+                "If the link already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "label-content-name-mismatch",
+      "node": "btn-name-mismatch",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "f494961777babac93231faa36575f725",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Remove\">Delete</button>",
+              "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Remove\">Delete</button>",
+              "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "f494961777babac93231faa36575f725",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Remove\">Delete</button>",
+              "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text from the captured context. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "label-content-name-mismatch",
+      "node": "btn-name-mismatch",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "f494961777babac93231faa36575f725",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Remove\">Delete</button>",
+              "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Remove\">Delete</button>",
+              "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "f494961777babac93231faa36575f725",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Remove\">Delete</button>",
+              "code_after": "<button type=\"button\" id=\"btn-name-mismatch\" aria-label=\"Delete\">Delete</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text from the captured context. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node": "img-no-alt",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\">",
+              "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule.",
+              "caveats": [
+                "Only use empty alt text when the image is genuinely decorative. If it conveys information, replace it with a short description of that information.",
+                "An empty alt hides the image from screen readers; check that no meaning is lost."
+              ],
+              "wcag_refs": [
+                "1.1.1"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\">",
+              "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule.",
+              "caveats": [
+                "Only use empty alt text when the image is genuinely decorative. If it conveys information, replace it with a short description of that information.",
+                "An empty alt hides the image from screen readers; check that no meaning is lost."
+              ],
+              "wcag_refs": [
+                "1.1.1"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\">",
+              "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule.",
+              "caveats": [
+                "Only use empty alt text when the image is genuinely decorative. If it conveys information, replace it with a short description of that information.",
+                "An empty alt hides the image from screen readers; check that no meaning is lost."
+              ],
+              "wcag_refs": [
+                "1.1.1"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node": "img-no-alt",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\">",
+              "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule.",
+              "caveats": [
+                "Only use empty alt text when the image is genuinely decorative. If it conveys information, replace it with a short description of that information.",
+                "An empty alt hides the image from screen readers; check that no meaning is lost."
+              ],
+              "wcag_refs": [
+                "1.1.1"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\">",
+              "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule.",
+              "caveats": [
+                "Only use empty alt text when the image is genuinely decorative. If it conveys information, replace it with a short description of that information.",
+                "An empty alt hides the image from screen readers; check that no meaning is lost."
+              ],
+              "wcag_refs": [
+                "1.1.1"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\">",
+              "code_after": "<img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" width=\"16\" height=\"16\" id=\"img-no-alt\" alt=\"\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an empty alt attribute, which marks the image as decorative so assistive technology skips it instead of announcing a filename. This is the smallest change that resolves the rule.",
+              "caveats": [
+                "Only use empty alt text when the image is genuinely decorative. If it conveys information, replace it with a short description of that information.",
+                "An empty alt hides the image from screen readers; check that no meaning is lost."
+              ],
+              "wcag_refs": [
+                "1.1.1"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node": "inp-unlabeled",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "7efc219c9f28a4579e7de3a3a4dad0d4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\">",
+              "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Backup email\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute.",
+              "caveats": [
+                "The generated name comes from the field's name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\">",
+              "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Backup email\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute.",
+              "caveats": [
+                "The generated name comes from the field's name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "aab92bba7830e80b36cea3ecd4830071",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\">",
+              "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Inp unlabeled\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name or id.",
+              "caveats": [
+                "The generated name comes from the field's associated visible label, name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": false,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node": "inp-unlabeled",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "7efc219c9f28a4579e7de3a3a4dad0d4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\">",
+              "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Backup email\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute.",
+              "caveats": [
+                "The generated name comes from the field's name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\">",
+              "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Backup email\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute.",
+              "caveats": [
+                "The generated name comes from the field's name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "aab92bba7830e80b36cea3ecd4830071",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\">",
+              "code_after": "<input type=\"email\" name=\"backup_email\" id=\"inp-unlabeled\" aria-label=\"Inp unlabeled\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name or id.",
+              "caveats": [
+                "The generated name comes from the field's associated visible label, name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": false,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "select-name",
+      "node": "sel-unlabeled",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "6992c829e3130046ca7b0faa1b62545c",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select name=\"topic\" id=\"sel-unlabeled\"><option>One</option><option>Two</option></select>",
+              "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select name=\"topic\" id=\"sel-unlabeled\"><option>One</option><option>Two</option></select>",
+              "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "6992c829e3130046ca7b0faa1b62545c",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select name=\"topic\" id=\"sel-unlabeled\"><option>One</option><option>Two</option></select>",
+              "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "select-name",
+      "node": "sel-unlabeled",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "6992c829e3130046ca7b0faa1b62545c",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select name=\"topic\" id=\"sel-unlabeled\"><option>One</option><option>Two</option></select>",
+              "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select name=\"topic\" id=\"sel-unlabeled\"><option>One</option><option>Two</option></select>",
+              "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "6992c829e3130046ca7b0faa1b62545c",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select name=\"topic\" id=\"sel-unlabeled\"><option>One</option><option>Two</option></select>",
+              "code_after": "<select name=\"topic\" id=\"sel-unlabeled\" aria-label=\"Topic\"><option>One</option><option>Two</option></select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "keyboard",
+      "rule_id": "tabindex",
+      "node": "btn-tabindex",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" tabindex=\"3\" id=\"btn-tabindex\">Third</button>",
+              "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" tabindex=\"3\" id=\"btn-tabindex\">Third</button>",
+              "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" tabindex=\"3\" id=\"btn-tabindex\">Third</button>",
+              "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "keyboard",
+      "rule_id": "tabindex",
+      "node": "btn-tabindex",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" tabindex=\"3\" id=\"btn-tabindex\">Third</button>",
+              "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" tabindex=\"3\" id=\"btn-tabindex\">Third</button>",
+              "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button type=\"button\" tabindex=\"3\" id=\"btn-tabindex\">Third</button>",
+              "code_after": "<button type=\"button\" id=\"btn-tabindex\">Third</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"3\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "contrast",
+      "rule_id": "color-contrast",
+      "node": "p-low",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "66ecfb7e5a220e0518343135907d6938",
+        "patch_kind": "css",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "",
+              "code_after": "#p-low {\n  color: #000000 !important;\n}",
+              "language": "css",
+              "patch_kind": "css",
+              "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+              "caveats": [
+                "This neutral colour pair is chosen for contrast, not for your brand: check it against the design and every hover/focus state.",
+                "Text over an image, gradient or transparency needs a different fix; the scan cannot measure the rendered backdrop reliably."
+              ],
+              "wcag_refs": [
+                "1.4.3"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "",
+              "code_after": "#p-low {\n  color: #000000 !important;\n}",
+              "language": "css",
+              "patch_kind": "css",
+              "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+              "caveats": [
+                "This neutral colour pair is chosen for contrast, not for your brand: check it against the design and every hover/focus state.",
+                "Text over an image, gradient or transparency needs a different fix; the scan cannot measure the rendered backdrop reliably."
+              ],
+              "wcag_refs": [
+                "1.4.3"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "66ecfb7e5a220e0518343135907d6938",
+        "patch_kind": "css",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "",
+              "code_after": "#p-low {\n  color: #000000 !important;\n}",
+              "language": "css",
+              "patch_kind": "css",
+              "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+              "caveats": [
+                "This neutral colour pair is chosen for contrast, not for your brand: check it against the design and every hover/focus state.",
+                "Text over an image, gradient or transparency needs a different fix; the scan cannot measure the rendered backdrop reliably."
+              ],
+              "wcag_refs": [
+                "1.4.3"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "contrast",
+      "rule_id": "color-contrast",
+      "node": "p-low",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "66ecfb7e5a220e0518343135907d6938",
+        "patch_kind": "css",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "",
+              "code_after": "#p-low {\n  color: #000000 !important;\n}",
+              "language": "css",
+              "patch_kind": "css",
+              "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+              "caveats": [
+                "This neutral colour pair is chosen for contrast, not for your brand: check it against the design and every hover/focus state.",
+                "Text over an image, gradient or transparency needs a different fix; the scan cannot measure the rendered backdrop reliably."
+              ],
+              "wcag_refs": [
+                "1.4.3"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "",
+              "code_after": "#p-low {\n  color: #000000 !important;\n}",
+              "language": "css",
+              "patch_kind": "css",
+              "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+              "caveats": [
+                "This neutral colour pair is chosen for contrast, not for your brand: check it against the design and every hover/focus state.",
+                "Text over an image, gradient or transparency needs a different fix; the scan cannot measure the rendered backdrop reliably."
+              ],
+              "wcag_refs": [
+                "1.4.3"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "66ecfb7e5a220e0518343135907d6938",
+        "patch_kind": "css",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "",
+              "code_after": "#p-low {\n  color: #000000 !important;\n}",
+              "language": "css",
+              "patch_kind": "css",
+              "rationale": "The scan measured 1 low-contrast element(s). This patch overrides their text colour with the neutral that has the highest measured ratio against the background axe reported. #p-low: #000000.",
+              "caveats": [
+                "This neutral colour pair is chosen for contrast, not for your brand: check it against the design and every hover/focus state.",
+                "Text over an image, gradient or transparency needs a different fix; the scan cannot measure the rendered backdrop reliably."
+              ],
+              "wcag_refs": [
+                "1.4.3"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "multilingual_missing_lang",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643",
+        "patch_kind": "attribute",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<html id=\"html\">",
+              "code_after": "<html id=\"html\" lang=\"en\">",
+              "language": "html",
+              "patch_kind": "attribute",
+              "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+              "caveats": [
+                "Only the default page language is declared. Mark each passage in another language with its own lang attribute, or that text is still read in the page language.",
+                "Check that en is the language the page is written in. A wrong tag makes a screen reader choose the wrong voice and pronunciation rules."
+              ],
+              "wcag_refs": [
+                "3.1.1"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<html id=\"html\">",
+              "code_after": "<html id=\"html\" lang=\"en\">",
+              "language": "html",
+              "patch_kind": "attribute",
+              "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+              "caveats": [
+                "Only the default page language is declared. Mark each passage in another language with its own lang attribute, or that text is still read in the page language.",
+                "Check that en is the language the page is written in. A wrong tag makes a screen reader choose the wrong voice and pronunciation rules."
+              ],
+              "wcag_refs": [
+                "3.1.1"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643",
+        "patch_kind": "attribute",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<html id=\"html\">",
+              "code_after": "<html id=\"html\" lang=\"en\">",
+              "language": "html",
+              "patch_kind": "attribute",
+              "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+              "caveats": [
+                "Only the default page language is declared. Mark each passage in another language with its own lang attribute, or that text is still read in the page language.",
+                "Check that en is the language the page is written in. A wrong tag makes a screen reader choose the wrong voice and pronunciation rules."
+              ],
+              "wcag_refs": [
+                "3.1.1"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "multilingual_missing_lang",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643",
+        "patch_kind": "attribute",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<html id=\"html\">",
+              "code_after": "<html id=\"html\" lang=\"en\">",
+              "language": "html",
+              "patch_kind": "attribute",
+              "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+              "caveats": [
+                "Only the default page language is declared. Mark each passage in another language with its own lang attribute, or that text is still read in the page language.",
+                "Check that en is the language the page is written in. A wrong tag makes a screen reader choose the wrong voice and pronunciation rules."
+              ],
+              "wcag_refs": [
+                "3.1.1"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<html id=\"html\">",
+              "code_after": "<html id=\"html\" lang=\"en\">",
+              "language": "html",
+              "patch_kind": "attribute",
+              "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+              "caveats": [
+                "Only the default page language is declared. Mark each passage in another language with its own lang attribute, or that text is still read in the page language.",
+                "Check that en is the language the page is written in. A wrong tag makes a screen reader choose the wrong voice and pronunciation rules."
+              ],
+              "wcag_refs": [
+                "3.1.1"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643",
+        "patch_kind": "attribute",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<html id=\"html\">",
+              "code_after": "<html id=\"html\" lang=\"en\">",
+              "language": "html",
+              "patch_kind": "attribute",
+              "rationale": "Adds lang=\"en\" to the <html> start tag you confirmed as the page's primary language. Every existing attribute, the whole body content and the document structure stay unchanged.",
+              "caveats": [
+                "Only the default page language is declared. Mark each passage in another language with its own lang attribute, or that text is still read in the page language.",
+                "Check that en is the language the page is written in. A wrong tag makes a screen reader choose the wrong voice and pronunciation rules."
+              ],
+              "wcag_refs": [
+                "3.1.1"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "buttons_icon_toggle",
+      "rule_id": "button-name",
+      "node": "btn-svg-only",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "b67c9babc1f20bdd0cb5b50acb88bb83",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-svg-only\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "code_after": "<button id=\"btn-svg-only\" aria-label=\"Button\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-svg-only\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "code_after": "<button id=\"btn-svg-only\" aria-label=\"Button\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "b67c9babc1f20bdd0cb5b50acb88bb83",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-svg-only\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "code_after": "<button id=\"btn-svg-only\" aria-label=\"Button\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the button exposes a name. The label is taken from the visible text or role when present.",
+              "caveats": [
+                "The generated name comes from the button's visible text or role. Replace it with the action a person would recognise.",
+                "If the button already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "buttons_icon_toggle",
+      "rule_id": "button-name",
+      "node": "btn-svg-only",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "b67c9babc1f20bdd0cb5b50acb88bb83",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-svg-only\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "code_after": "<button id=\"btn-svg-only\" aria-label=\"Button\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-svg-only\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "code_after": "<button id=\"btn-svg-only\" aria-label=\"Button\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "b67c9babc1f20bdd0cb5b50acb88bb83",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-svg-only\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "code_after": "<button id=\"btn-svg-only\" aria-label=\"Button\">\n  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><rect width=\"16\" height=\"16\"></rect></svg>\n</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the button exposes a name. The label is taken from the visible text or role when present.",
+              "caveats": [
+                "The generated name comes from the button's visible text or role. Replace it with the action a person would recognise.",
+                "If the button already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "names_aria_label_content_substring",
+      "rule_id": "label-content-name-mismatch",
+      "node": "btn-reverse-fail",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "2c75005187c4096a1e66f49f3356ccfd",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-reverse-fail\" aria-label=\"Order\">Order summary</button>",
+              "code_after": "<button id=\"btn-reverse-fail\" aria-label=\"Order summary\">Order summary</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-reverse-fail\" aria-label=\"Order\">Order summary</button>",
+              "code_after": "<button id=\"btn-reverse-fail\" aria-label=\"Order summary\">Order summary</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "2c75005187c4096a1e66f49f3356ccfd",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-reverse-fail\" aria-label=\"Order\">Order summary</button>",
+              "code_after": "<button id=\"btn-reverse-fail\" aria-label=\"Order summary\">Order summary</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text from the captured context. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "names_aria_label_content_substring",
+      "rule_id": "label-content-name-mismatch",
+      "node": "btn-reverse-fail",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "2c75005187c4096a1e66f49f3356ccfd",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-reverse-fail\" aria-label=\"Order\">Order summary</button>",
+              "code_after": "<button id=\"btn-reverse-fail\" aria-label=\"Order summary\">Order summary</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-reverse-fail\" aria-label=\"Order\">Order summary</button>",
+              "code_after": "<button id=\"btn-reverse-fail\" aria-label=\"Order summary\">Order summary</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "2c75005187c4096a1e66f49f3356ccfd",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-reverse-fail\" aria-label=\"Order\">Order summary</button>",
+              "code_after": "<button id=\"btn-reverse-fail\" aria-label=\"Order summary\">Order summary</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "The element's accessible name came from its attributes and did not include the text a sighted user reads, so voice and screen reader users heard a different label. This patch sets aria-label to the captured visible text, the smallest change that satisfies the rule. Every string is copied from the page; nothing is invented.",
+              "caveats": [
+                "The accessible name now contains the element's own visible text from the captured context. Check that the wording still describes the action.",
+                "Only the first affected element is patched; apply the same change to the other elements the scan reported."
+              ],
+              "wcag_refs": [
+                "2.5.3"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "images_svg_and_longdesc",
+      "rule_id": "link-name",
+      "node": "link-with-image",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "f01e8c5c2bfbec5c900ccffe6ea60ec4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-with-image\" href=\"/more\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "code_after": "<a id=\"link-with-image\" href=\"/more\" aria-label=\"More\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-with-image\" href=\"/more\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "code_after": "<a id=\"link-with-image\" href=\"/more\" aria-label=\"More\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "f01e8c5c2bfbec5c900ccffe6ea60ec4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-with-image\" href=\"/more\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "code_after": "<a id=\"link-with-image\" href=\"/more\" aria-label=\"More\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the link exposes a name. The label is taken from the visible text when present.",
+              "caveats": [
+                "The generated name comes from the link's visible text. Replace it with the destination a person would recognise.",
+                "If the link already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "images_svg_and_longdesc",
+      "rule_id": "link-name",
+      "node": "link-with-image",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "f01e8c5c2bfbec5c900ccffe6ea60ec4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-with-image\" href=\"/more\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "code_after": "<a id=\"link-with-image\" href=\"/more\" aria-label=\"More\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-with-image\" href=\"/more\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "code_after": "<a id=\"link-with-image\" href=\"/more\" aria-label=\"More\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "f01e8c5c2bfbec5c900ccffe6ea60ec4",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-with-image\" href=\"/more\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "code_after": "<a id=\"link-with-image\" href=\"/more\" aria-label=\"More\">\n  <img src=\"info.png\" width=\"16\" height=\"16\">\n</a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the link exposes a name. The label is taken from the visible text when present.",
+              "caveats": [
+                "The generated name comes from the link's visible text. Replace it with the destination a person would recognise.",
+                "If the link already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "forms_fieldset_legend",
+      "rule_id": "label",
+      "node": "fieldset-no-legend",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "forms_fieldset_legend",
+      "rule_id": "label",
+      "node": "fieldset-no-legend",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "forms_fieldset_legend",
+      "rule_id": "select-name",
+      "node": "sel-optgroup",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "1ef8eefd1caf26a1b88d8cdfd388139d",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select id=\"sel-optgroup\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "code_after": "<select id=\"sel-optgroup\" aria-label=\"Button\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select id=\"sel-optgroup\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "code_after": "<select id=\"sel-optgroup\" aria-label=\"Button\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "1ef8eefd1caf26a1b88d8cdfd388139d",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select id=\"sel-optgroup\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "code_after": "<select id=\"sel-optgroup\" aria-label=\"Button\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "forms_fieldset_legend",
+      "rule_id": "select-name",
+      "node": "sel-optgroup",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "1ef8eefd1caf26a1b88d8cdfd388139d",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select id=\"sel-optgroup\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "code_after": "<select id=\"sel-optgroup\" aria-label=\"Button\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select id=\"sel-optgroup\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "code_after": "<select id=\"sel-optgroup\" aria-label=\"Button\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "1ef8eefd1caf26a1b88d8cdfd388139d",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<select id=\"sel-optgroup\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "code_after": "<select id=\"sel-optgroup\" aria-label=\"Button\">\n  <optgroup label=\" continent\">\n    <option>Africa</option>\n    <option>Asia</option>\n  </optgroup>\n</select>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "forms_required_indicator",
+      "rule_id": "label",
+      "node": "inp-aria-required-only",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "333be5f6f890c702e472008cd920424e",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\">",
+              "code_after": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\" aria-label=\"Inp aria required only\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute.",
+              "caveats": [
+                "The generated name comes from the field's name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\">",
+              "code_after": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\" aria-label=\"Inp aria required only\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute.",
+              "caveats": [
+                "The generated name comes from the field's name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "718eae193b495a2a1f0070ebe8bf23eb",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\">",
+              "code_after": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\" aria-label=\"Email address\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name comes from the associated visible label, if present.",
+              "caveats": [
+                "The generated name comes from the field's associated visible label, name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": false,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "forms_required_indicator",
+      "rule_id": "label",
+      "node": "inp-aria-required-only",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "333be5f6f890c702e472008cd920424e",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\">",
+              "code_after": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\" aria-label=\"Inp aria required only\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute.",
+              "caveats": [
+                "The generated name comes from the field's name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\">",
+              "code_after": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\" aria-label=\"Inp aria required only\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name is derived from the field's name attribute.",
+              "caveats": [
+                "The generated name comes from the field's name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "718eae193b495a2a1f0070ebe8bf23eb",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\">",
+              "code_after": "<input id=\"inp-aria-required-only\" type=\"text\" aria-required=\"true\" aria-label=\"Email address\">",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Gives the control an accessible name with aria-label, the smallest change that resolves the rule. The name comes from the associated visible label, if present.",
+              "caveats": [
+                "The generated name comes from the field's associated visible label, name or id. Replace it with the wording the page actually uses.",
+                "A visible label is better for everyone when there is room for one; the recommended patch uses that pattern."
+              ],
+              "wcag_refs": [
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": false,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "forms_required_indicator",
+      "rule_id": "label-content-name-mismatch",
+      "node": "inp-parentheses-mismatch",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "forms_required_indicator",
+      "rule_id": "label-content-name-mismatch",
+      "node": "inp-parentheses-mismatch",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "landmarks_basic",
+      "rule_id": "region",
+      "node": "nav-no-name",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "landmarks_basic",
+      "rule_id": "region",
+      "node": "nav-no-name",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "landmarks_basic",
+      "rule_id": "region",
+      "node": "no-main",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "landmarks_basic",
+      "rule_id": "region",
+      "node": "no-main",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "landmarks_duplicates",
+      "rule_id": "region",
+      "node": "nav-duplicate-unnamed",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "landmarks_duplicates",
+      "rule_id": "region",
+      "node": "nav-duplicate-unnamed",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "links_link_purpose",
+      "rule_id": "link-name",
+      "node": "link-click-here",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "links_link_purpose",
+      "rule_id": "link-name",
+      "node": "link-click-here",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "links_empty_and_title",
+      "rule_id": "link-name",
+      "node": "link-truly-empty",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5d931fa291756950f58c6c2c1dfc2d2f",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-truly-empty\" href=\"/x\"></a>",
+              "code_after": "<a id=\"link-truly-empty\" href=\"/x\" aria-label=\"X\"></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-truly-empty\" href=\"/x\"></a>",
+              "code_after": "<a id=\"link-truly-empty\" href=\"/x\" aria-label=\"X\"></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5d931fa291756950f58c6c2c1dfc2d2f",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-truly-empty\" href=\"/x\"></a>",
+              "code_after": "<a id=\"link-truly-empty\" href=\"/x\" aria-label=\"X\"></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the link exposes a name. The label is taken from the visible text when present.",
+              "caveats": [
+                "The generated name comes from the link's visible text. Replace it with the destination a person would recognise.",
+                "If the link already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "links_empty_and_title",
+      "rule_id": "link-name",
+      "node": "link-truly-empty",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5d931fa291756950f58c6c2c1dfc2d2f",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-truly-empty\" href=\"/x\"></a>",
+              "code_after": "<a id=\"link-truly-empty\" href=\"/x\" aria-label=\"X\"></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-truly-empty\" href=\"/x\"></a>",
+              "code_after": "<a id=\"link-truly-empty\" href=\"/x\" aria-label=\"X\"></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the element exposes a name. The placeholder is derived from the element's own attributes rather than invented page copy.",
+              "caveats": [
+                "The name is derived from the element's href, name or value. Replace it with the action or destination a person would recognise.",
+                "If the element already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "5d931fa291756950f58c6c2c1dfc2d2f",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<a id=\"link-truly-empty\" href=\"/x\"></a>",
+              "code_after": "<a id=\"link-truly-empty\" href=\"/x\" aria-label=\"X\"></a>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Adds an aria-label so the link exposes a name. The label is taken from the visible text when present.",
+              "caveats": [
+                "The generated name comes from the link's visible text. Replace it with the destination a person would recognise.",
+                "If the link already contains visible text, prefer a real accessible name from that text instead of aria-label."
+              ],
+              "wcag_refs": [
+                "2.4.4",
+                "4.1.2"
+              ]
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "tables_data",
+      "rule_id": "table",
+      "node": "table-no-headers",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "tables_data",
+      "rule_id": "table",
+      "node": "table-no-headers",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "focus_order_visual_mismatch",
+      "rule_id": "tabindex",
+      "node": "btn-positive",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "ea67de4276f0311ce50e436d821c0b6c",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-positive\" tabindex=\"2\">Positive tabindex</button>",
+              "code_after": "<button id=\"btn-positive\">Positive tabindex</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"2\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-positive\" tabindex=\"2\">Positive tabindex</button>",
+              "code_after": "<button id=\"btn-positive\">Positive tabindex</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"2\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "ea67de4276f0311ce50e436d821c0b6c",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-positive\" tabindex=\"2\">Positive tabindex</button>",
+              "code_after": "<button id=\"btn-positive\">Positive tabindex</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"2\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "focus_order_visual_mismatch",
+      "rule_id": "tabindex",
+      "node": "btn-positive",
+      "old_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "ea67de4276f0311ce50e436d821c0b6c",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-positive\" tabindex=\"2\">Positive tabindex</button>",
+              "code_after": "<button id=\"btn-positive\">Positive tabindex</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"2\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-positive\" tabindex=\"2\">Positive tabindex</button>",
+              "code_after": "<button id=\"btn-positive\">Positive tabindex</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"2\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": true,
+        "patch_hash": "ea67de4276f0311ce50e436d821c0b6c",
+        "patch_kind": "markup",
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": true,
+            "error": null,
+            "draft": {
+              "code_before": "<button id=\"btn-positive\" tabindex=\"2\">Positive tabindex</button>",
+              "code_after": "<button id=\"btn-positive\">Positive tabindex</button>",
+              "language": "html",
+              "patch_kind": "markup",
+              "rationale": "Removes tabindex=\"2\", which moved this element ahead of the content before it in the focus order. The element keeps its native focus behaviour and follows the document order again.",
+              "caveats": [
+                "Focus order follows the markup after this change. If the visual order differs from the DOM order, fix the DOM order instead of adding tabindex."
+              ],
+              "wcag_refs": []
+            }
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": true,
+        "old_patch_generated": true,
+        "new_patch_generated": true,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 1,
+        "new_successful_repeats": 1
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "keyboard_custom_widgets",
+      "rule_id": "nested-interactive",
+      "node": "widget-no-keyboard",
+      "old_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'nested-interactive' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'nested-interactive' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'nested-interactive' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": [],
+        "old_patch_generated": false,
+        "new_patch_generated": false,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 0,
+        "new_successful_repeats": 0
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "keyboard_custom_widgets",
+      "rule_id": "nested-interactive",
+      "node": "widget-no-keyboard",
+      "old_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'nested-interactive' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'nested-interactive' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'nested-interactive' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": [],
+        "old_patch_generated": false,
+        "new_patch_generated": false,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 0,
+        "new_successful_repeats": 0
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "dialogs_focus_management",
+      "rule_id": "aria-dialog-name",
+      "node": "dialog-unnamed",
+      "old_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-dialog-name' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-dialog-name' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-dialog-name' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": [],
+        "old_patch_generated": false,
+        "new_patch_generated": false,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 0,
+        "new_successful_repeats": 0
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "dialogs_focus_management",
+      "rule_id": "aria-dialog-name",
+      "node": "dialog-unnamed",
+      "old_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-dialog-name' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-dialog-name' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-dialog-name' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": [],
+        "old_patch_generated": false,
+        "new_patch_generated": false,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 0,
+        "new_successful_repeats": 0
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "multilingual_element_lang",
+      "rule_id": "valid-lang",
+      "node": "p-lang-invalid",
+      "old_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'valid-lang' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'valid-lang' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'valid-lang' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": [],
+        "old_patch_generated": false,
+        "new_patch_generated": false,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 0,
+        "new_successful_repeats": 0
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "multilingual_element_lang",
+      "rule_id": "valid-lang",
+      "node": "p-lang-invalid",
+      "old_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'valid-lang' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'valid-lang' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'valid-lang' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": [],
+        "old_patch_generated": false,
+        "new_patch_generated": false,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 0,
+        "new_successful_repeats": 0
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "multilingual_missing_page_lang",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "multilingual_missing_page_lang",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "colour_non_text",
+      "rule_id": "color-contrast",
+      "node": "input-border-low",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "colour_non_text",
+      "rule_id": "color-contrast",
+      "node": "input-border-low",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "edge_aria_hidden_focusable",
+      "rule_id": "aria-hidden-focus",
+      "node": "btn-in-hidden-aria",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "edge_aria_hidden_focusable",
+      "rule_id": "aria-hidden-focus",
+      "node": "btn-in-hidden-aria",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "edge_tabindex_inside_hidden",
+      "rule_id": "tabindex",
+      "node": "btn-tabindex-hidden-aria",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "edge_tabindex_inside_hidden",
+      "rule_id": "tabindex",
+      "node": "btn-tabindex-hidden-aria",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    },
+    {
+      "case_id": "aria_valid_attr_value_attribute_change",
+      "rule_id": "aria-valid-attr-value",
+      "node": "btn-pressed-bad",
+      "old_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-valid-attr-value' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-valid-attr-value' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-valid-attr-value' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": [],
+        "old_patch_generated": false,
+        "new_patch_generated": false,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 0,
+        "new_successful_repeats": 0
+      },
+      "repeat": 1
+    },
+    {
+      "case_id": "aria_valid_attr_value_attribute_change",
+      "rule_id": "aria-valid-attr-value",
+      "node": "btn-pressed-bad",
+      "old_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "results": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-valid-attr-value' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ],
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-valid-attr-value' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "new_pipeline": {
+        "patch_generated": false,
+        "patch_hash": null,
+        "patch_kind": null,
+        "repeats": 1,
+        "repeatable": false,
+        "results_serializable": [
+          {
+            "repeat": 1,
+            "success": false,
+            "error": "The offline provider has no safe repair for the 'aria-valid-attr-value' rule. Configure Gemini for a generated patch, or fix it by hand.",
+            "draft": null
+          }
+        ]
+      },
+      "comparison": {
+        "patches_equivalent": [],
+        "old_patch_generated": false,
+        "new_patch_generated": false,
+        "old_repeatable": false,
+        "new_repeatable": false,
+        "old_successful_repeats": 0,
+        "new_successful_repeats": 0
+      },
+      "repeat": 2
+    },
+    {
+      "case_id": "nested_interactive_structural",
+      "rule_id": "nested-interactive",
+      "node": "link-containing-button",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 1
+    },
+    {
+      "case_id": "nested_interactive_structural",
+      "rule_id": "nested-interactive",
+      "node": "link-containing-button",
+      "error": "Expected violation not found in axe output",
+      "old_pipeline": null,
+      "new_pipeline": null,
+      "comparison": null,
+      "repeat": 2
+    }
+  ],
+  "total_comparisons": 66,
+  "generated_at": "2026-12-16T15:46:34.348465+00:00",
+  "settings": {
+    "repair_repeats": 3,
+    "repair_provider": "null",
+    "repair_mode": "minimal",
+    "context_aware_provider": "null"
+  }
+}

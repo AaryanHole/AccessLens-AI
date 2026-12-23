@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "kind": "frozen_baseline",
+  "frozen_at": "2026-12-15T14:30:00+00:00",
+  "dataset_version": 1,
+  "dataset_snapshot": "benchmark/dataset.frozen.v1.json",
+  "dataset_sha256": "ede09edc225a67d53a082a2d7c3d7579b2afbff91fa7f1d4254e4a64c505a2f2",
+  "axe_core": {
+    "version": "4.14.1",
+    "bundle_path": "backend/app/scanner/vendor/axe.min.js",
+    "bundle_sha256": "29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c",
+    "bundle_bytes": 653780
+  },
+  "browser": {
+    "driver": "Playwright Python",
+    "driver_version": "1.65.3",
+    "chromium_version": "159.0.8154.6",
+    "headless": true,
+    "note": "Single browser in this baseline. No browser-specific comparison yet."
+  },
+  "configuration": {
+    "default_ruleset": "wcag2a,wcag2aa,wcag21a,wcag21aa,best-practice",
+    "rules_per_case": "inherits from case.ruleset or dataset.default_ruleset",
+    "repeats": 2,
+    "repair_repeats": 1,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "repair_provider": "null",
+    "repair_mode": "minimal",
+    "timeout_ms_render": 15000,
+    "timeout_ms_screenshot": 10000,
+    "page_timeout": "load",
+    "included_tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "best-practice"
+    ],
+    "excluded_rules": [],
+    "ground_truth_label_space": [
+      "violation",
+      "pass",
+      "ambiguous"
+    ]
+  },
+  "ground_truth_review": {
+    "reviewed_at": "2026-12-15",
+    "reviewer": "independent benchmark review (AccessLens Phase 1B)",
+    "decision_summary": [
+      "94 labelled checks inspected against WCAG 2.1, HTML and ARIA.",
+      "2 ambiguous cases correctly excluded from precision/recall: images/img-aria-label (role=img with aria-label but no alt) and contrast/p-over-image (text over background image).",
+      "5 false-negative cases are real axe artefacts in this configuration, not label errors: forms/inp-placeholder (label rule did not flag placeholder-only field), forms/inp-two-labels (form-field-multiple-labels returned incomplete), keyboard/link-nested-button (nested-interactive returned pass), aria/btn-broken-ref (aria-valid-attr-value returned incomplete), dialogs/btn-in-hidden (aria-hidden-focus returned pass).",
+      "2 unlabelled axe findings should be added as checks: aria/listbox-bad-child aria-input-field-name, and dialogs/hidden-overlay aria-hidden-focus incomplete. Pending confirmation before labelling.",
+      "No labels were changed to improve scores."
+    ],
+    "false_negative_cases": {
+      "forms__inp-placeholder": {
+        "rule_id": "label",
+        "node": "inp-placeholder",
+        "expected": "violation",
+        "observed_in_run": "pass",
+        "outcome_class": "confirmed_violation",
+        "manual_review_required": true,
+        "wcag": "1.3.1, 3.3.2, 4.1.2",
+        "evidence": "A placeholder is not a programmatic label. axe 4.14.1 did not flag this under the label rule in this fixture, so the benchmark does not count it as detected. The label is correct; this is a real detection gap for the rule."
+      },
+      "forms__inp-two-labels": {
+        "rule_id": "form-field-multiple-labels",
+        "node": "inp-two-labels",
+        "expected": "violation",
+        "observed_in_run": "incomplete",
+        "outcome_class": "confirmed_violation",
+        "manual_review_required": true,
+        "wcag": "3.3.2, 1.3.1",
+        "evidence": "Two different label elements point at the same control. axe returned 'incomplete' rather than a confirmed violation. The benchmark correctly excludes incomplete from the confusion matrix. Label is correct; this is a real incomplete outcome."
+      },
+      "keyboard__link-nested-button": {
+        "rule_id": "nested-interactive",
+        "node": "link-nested-button",
+        "expected": "violation",
+        "observed_in_run": "pass",
+        "outcome_class": "confirmed_violation",
+        "manual_review_required": true,
+        "wcag": "4.1.2, 2.1.1",
+        "evidence": "A button is nested inside a link, creating two interactive controls for one gesture. axe 4.14.1 returned 'pass' in this fixture. The label is correct; this is a real detection gap for the rule."
+      },
+      "aria__btn-broken-ref": {
+        "rule_id": "aria-valid-attr-value",
+        "node": "btn-broken-ref",
+        "expected": "violation",
+        "observed_in_run": "incomplete",
+        "outcome_class": "confirmed_violation",
+        "manual_review_required": true,
+        "wcag": "4.1.2",
+        "evidence": "aria-labelledby references a nonexistent id. axe returned 'incomplete'. The benchmark correctly excludes it from the confusion matrix. Label is correct."
+      },
+      "dialogs__btn-in-hidden": {
+        "rule_id": "aria-hidden-focus",
+        "node": "btn-in-hidden",
+        "expected": "violation",
+        "observed_in_run": "pass",
+        "outcome_class": "confirmed_violation",
+        "manual_review_required": true,
+        "wcag": "4.1.2",
+        "evidence": "A focusable button is inside an aria-hidden container. axe returned 'pass' in this fixture. The label is correct; this is a real detection gap for the rule."
+      }
+    },
+    "ambiguous_cases": {
+      "images__img-aria-label": {
+        "rule_id": "image-alt",
+        "node": "img-aria-label",
+        "expected": "ambiguous",
+        "observed_in_run": "pass",
+        "outcome_class": "ambiguous",
+        "manual_review_required": true,
+        "wcag": "1.1.1, 4.1.2",
+        "evidence": "role=img with aria-label gives an accessible name, but the HTML alt attribute is still missing. Automated tools may report either outcome; manual review decides. Correctly excluded."
+      },
+      "contrast__p-over-image": {
+        "rule_id": "color-contrast",
+        "node": "p-over-image",
+        "expected": "ambiguous",
+        "observed_in_run": "incomplete",
+        "outcome_class": "ambiguous",
+        "manual_review_required": true,
+        "wcag": "1.4.3",
+        "evidence": "Text over a background image cannot be reliably measured by a CSS-only automated rule. Correctly excluded."
+      }
+    },
+    "pending_comparisons": {
+      "aria__listbox-bad-child__aria-input-field-name": {
+        "rule_id": "aria-input-field-name",
+        "node": "listbox-bad-child",
+        "status": "pending_label",
+        "reason": "axe reported an unlabelled violation on this element. Candidate for a new labelled check after confirmation."
+      },
+      "dialogs__hidden-overlay__aria-hidden-focus_incomplete": {
+        "rule_id": "aria-hidden-focus",
+        "node": "hidden-overlay",
+        "status": "pending_label",
+        "reason": "axe reported an unlabelled incomplete on this element. Candidate for a new labelled check after confirmation."
+      }
+    }
+  },
+  "previous_baseline_results": {
+    "dataset": {
+      "cases": 12,
+      "labelled_checks": 94,
+      "repair_specs": 10,
+      "by_expected": {
+        "violation": 33,
+        "pass": 59,
+        "ambiguous": 2
+      }
+    },
+    "detection": {
+      "overall": {
+        "tp": 28,
+        "fp": 0,
+        "fn": 5,
+        "tn": 59,
+        "checks": 92,
+        "precision": 1.0,
+        "recall": 0.848,
+        "f1": 0.918
+      },
+      "repeatability": {
+        "rate": 1.0,
+        "repeatable_cases": 12,
+        "compared_cases": 12
+      }
+    },
+    "repairs": {
+      "attempted": 10,
+      "patch_generation": 10,
+      "target_identification": 10,
+      "resolution": 10,
+      "resolution_of_all_cases": 10,
+      "unrelated_preservation": 10,
+      "regression": 0,
+      "repeatability": "not_measured",
+      "refused": 0,
+      "invalid": 0,
+      "not_detected": 0,
+      "errors": 0
+    }
+  },
+  "current_results": {
+    "note": "Identical to previous_baseline_results for this freeze. This baseline is a versioned snapshot of the v1 run, not a re-score.",
+    "dataset": {
+      "cases": 12,
+      "labelled_checks": 94,
+      "repair_specs": 10,
+      "by_expected": {
+        "violation": 33,
+        "pass": 59,
+        "ambiguous": 2
+      }
+    },
+    "detection": {
+      "overall": {
+        "tp": 28,
+        "fp": 0,
+        "fn": 5,
+        "tn": 59,
+        "checks": 92,
+        "precision": 1.0,
+        "recall": 0.848,
+        "f1": 0.918
+      },
+      "repeatability": {
+        "rate": 1.0,
+        "repeatable_cases": 12,
+        "compared_cases": 12
+      }
+    },
+    "repairs": {
+      "attempted": 10,
+      "patch_generation": 10,
+      "target_identification": 10,
+      "resolution": 10,
+      "resolution_of_all_cases": 10,
+      "unrelated_preservation": 10,
+      "regression": 0,
+      "repeatability": "not_measured",
+      "refused": 0,
+      "invalid": 0,
+      "not_detected": 0,
+      "errors": 0
+    }
+  },
+  "source_files": {
+    "dataset": "benchmark/dataset.json",
+    "report": "benchmark/reports/benchmark-report.json",
+    "summary": "benchmark/reports/summary.md",
+    "evaluator": "benchmark/evaluator.py",
+    "runner": "benchmark/runner.py",
+    "cli": "benchmark/run_benchmark.py"
+  },
+  "known_limits": [
+    "Single browser; no browser-specific comparison yet.",
+    "Single axe version 4.14.1; no cross-version comparison yet.",
+    "Repair repeatability is not measured in v1 (repair_repeats=1).",
+    "Semantic correctness and keyboard/interaction regressions are not yet scored; manual annotation is planned.",
+    "Independent checker and W3C ACT evidence are planned for Stage 5."
+  ],
+  "dataset_snapshot_sha256": "a81f6a76dbde5bad9a87af7391cfe360d9634e7d6875cb944dd11dd781582986",
+  "current_dataset": {
+    "version": 2,
+    "cases": 48,
+    "labelled_checks": 225
+  }
+}

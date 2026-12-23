@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" id="html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark: colour contrast</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:2rem;color:#111;background:#fff}
+p{margin:1rem 0}
+.low{color:#cccccc;background-color:#ffffff}
+.pass{color:#111111;background-color:#ffffff}
+.large-pass{color:#808080;background-color:#ffffff;font-size:24px}
+.small-fail{color:#808080;background-color:#ffffff;font-size:14px}
+.over-image{color:#333333;background-color:#000000;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Crect width='10' height='10' fill='%23000000'/%3E%3C/svg%3E")}
+</style>
+</head>
+<body>
+<main>
+<h1>Colour contrast</h1>
+<p class="low" id="p-low">Low-contrast release note text that is hard to read.</p>
+<p class="pass" id="p-pass">Normal text with high contrast.</p>
+<p class="large-pass" id="p-large-pass">Large heading-sized text in mid grey.</p>
+<p class="small-fail" id="p-small-fail">Small text in mid grey.</p>
+<p class="over-image" id="p-over-image">Text placed over a background image.</p>
+</main>
+</body>
+</html>

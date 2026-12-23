@@ -1,0 +1,1103 @@
+{
+  "generated_at": "2026-12-20T17:26:20.274168+00:00",
+  "axe_version": "4.14.1",
+  "browser": {
+    "engine": "chromium",
+    "channel": "chrome",
+    "version": "159.0.8154.110"
+  },
+  "dataset": {
+    "path": "benchmark/phase5d_eval_dataset.json",
+    "dataset_sha256": "83e257f850c250efc638aa443725ef41c89364c10753e5a19c706c8612afdcad",
+    "fixture_count": 32,
+    "labelled_check_count": 41,
+    "repair_spec_count": 26
+  },
+  "detection": {
+    "scored_checks": 39,
+    "tp": 22,
+    "fp": 0,
+    "fn": 4,
+    "tn": 13,
+    "precision": 1.0,
+    "recall": 0.8462,
+    "f1": 0.9167,
+    "recall_ci_95": {
+      "proportion": 0.8462,
+      "lower": 0.6647,
+      "upper": 0.9385
+    },
+    "ambiguous_bucket_count": 1,
+    "incomplete_bucket_count": 1,
+    "ambiguous_checks": [
+      {
+        "case_id": "p5d-icon-generic-aria-label",
+        "rule_id": "button-name",
+        "node": "p5d-icon-generic",
+        "observed_violation": false
+      }
+    ],
+    "incomplete_checks": [
+      {
+        "case_id": "p5d-form-ambiguous-labels",
+        "rule_id": "label",
+        "node": "p5d-ambig-input",
+        "observed_violation": true,
+        "observed_incomplete": false
+      }
+    ],
+    "by_category": {
+      "complex-aria-widgets": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.6457,
+          "upper": 1.0
+        }
+      },
+      "icon-only-controls": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.5655,
+          "upper": 1.0
+        }
+      },
+      "multilingual": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.5101,
+          "upper": 1.0
+        }
+      },
+      "forms-and-validation": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "recall_ci_95": {
+          "proportion": 0.5,
+          "lower": 0.15,
+          "upper": 0.85
+        }
+      },
+      "structural-accessibility": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "recall_ci_95": {
+          "proportion": 0.6667,
+          "lower": 0.3,
+          "upper": 0.9032
+        }
+      }
+    },
+    "by_rule": {
+      "aria-required-children": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-required-parent": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-required-attr": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-dialog-name": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.3424,
+          "upper": 1.0
+        }
+      },
+      "aria-allowed-attr": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "aria-valid-attr-value": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "button-name": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.4385,
+          "upper": 1.0
+        }
+      },
+      "link-name": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "label-content-name-mismatch": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "html-has-lang": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "html-lang-valid": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.3424,
+          "upper": 1.0
+        }
+      },
+      "valid-lang": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "label": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "recall_ci_95": {
+          "proportion": 0.5,
+          "lower": 0.0945,
+          "upper": 0.9055
+        }
+      },
+      "form-field-multiple-labels": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "recall_ci_95": {
+          "proportion": 0.0,
+          "lower": 0.0,
+          "upper": 0.7935
+        }
+      },
+      "select-name": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "region": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "heading-order": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "empty-heading": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      },
+      "nested-interactive": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "recall_ci_95": {
+          "proportion": 0.0,
+          "lower": 0.0,
+          "upper": 0.7935
+        }
+      },
+      "aria-hidden-focus": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "recall_ci_95": {
+          "proportion": 0.0,
+          "lower": 0.0,
+          "upper": 0.7935
+        }
+      },
+      "tabindex": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_ci_95": {
+          "proportion": 1.0,
+          "lower": 0.2065,
+          "upper": 1.0
+        }
+      }
+    },
+    "details": [
+      {
+        "case_id": "p5d-aria-tabs-missing-role",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-children",
+        "node": "p5d-tablist-bad",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-aria-tabs-missing-role",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-children",
+        "node": "p5d-tablist-good",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-aria-tablist-valid",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-children",
+        "node": "p5d-valid-tablist",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-aria-tablist-valid",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-parent",
+        "node": "p5d-view-summary",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-aria-combobox-listbox",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-attr",
+        "node": "p5d-combo-bad",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-aria-combobox-listbox",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-attr",
+        "node": "p5d-combo-good",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-aria-dialog-with-heading",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-dialog-name",
+        "node": "p5d-dialog-heading",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-aria-dialog-no-heading",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-dialog-name",
+        "node": "p5d-dialog-nohead",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-aria-disallowed-attr",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-allowed-attr",
+        "node": "p5d-region-bad",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-aria-invalid-state-and-owner",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-valid-attr-value",
+        "node": "p5d-coupon",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-aria-invalid-state-and-owner",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-parent",
+        "node": "p5d-orphan-tab",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-icon-valid-aria",
+        "category": "icon-only-controls",
+        "rule_id": "button-name",
+        "node": "p5d-export-btn",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-icon-valid-aria",
+        "category": "icon-only-controls",
+        "rule_id": "link-name",
+        "node": "p5d-profile-link",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-icon-missing-evidence",
+        "category": "icon-only-controls",
+        "rule_id": "button-name",
+        "node": "p5d-icon-empty",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-icon-missing-evidence",
+        "category": "icon-only-controls",
+        "rule_id": "button-name",
+        "node": "p5d-icon-named",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-icon-describedby",
+        "category": "icon-only-controls",
+        "rule_id": "button-name",
+        "node": "p5d-icon-desc-btn",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-icon-broken-labelledby",
+        "category": "icon-only-controls",
+        "rule_id": "button-name",
+        "node": "p5d-icon-broken-ref",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-icon-conflicting-sources",
+        "category": "icon-only-controls",
+        "rule_id": "label-content-name-mismatch",
+        "node": "p5d-btn-mismatch",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-icon-link-describedby",
+        "category": "icon-only-controls",
+        "rule_id": "link-name",
+        "node": "p5d-link-desc",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-lang-missing",
+        "category": "multilingual",
+        "rule_id": "html-has-lang",
+        "node": "p5d-html-nolang",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-lang-invalid-root",
+        "category": "multilingual",
+        "rule_id": "html-lang-valid",
+        "node": "p5d-html-underscore",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-lang-valid-es",
+        "category": "multilingual",
+        "rule_id": "html-has-lang",
+        "node": "p5d-html-es",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-lang-valid-es",
+        "category": "multilingual",
+        "rule_id": "button-name",
+        "node": "p5d-es-btn",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-lang-mixed-inline-invalid",
+        "category": "multilingual",
+        "rule_id": "valid-lang",
+        "node": "p5d-fr-para",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-lang-invalid-unrecoverable",
+        "category": "multilingual",
+        "rule_id": "html-lang-valid",
+        "node": "p5d-html-digits",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-lang-multilingual-controls",
+        "category": "multilingual",
+        "rule_id": "valid-lang",
+        "node": "p5d-de-span",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-lang-multilingual-controls",
+        "category": "multilingual",
+        "rule_id": "button-name",
+        "node": "p5d-fr-save",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-form-orphan-label",
+        "category": "forms-and-validation",
+        "rule_id": "label",
+        "node": "p5d-email",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-form-placeholder-only",
+        "category": "forms-and-validation",
+        "rule_id": "label",
+        "node": "p5d-phone",
+        "expected": "violation",
+        "observed_violation": false,
+        "outcome": "fn"
+      },
+      {
+        "case_id": "p5d-form-multiple-labels",
+        "category": "forms-and-validation",
+        "rule_id": "form-field-multiple-labels",
+        "node": "p5d-zip",
+        "expected": "violation",
+        "observed_violation": false,
+        "outcome": "fn"
+      },
+      {
+        "case_id": "p5d-form-described-required",
+        "category": "forms-and-validation",
+        "rule_id": "label",
+        "node": "p5d-pass",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-form-select-orphan",
+        "category": "forms-and-validation",
+        "rule_id": "select-name",
+        "node": "p5d-region",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-struct-landmarks-valid",
+        "category": "structural-accessibility",
+        "rule_id": "region",
+        "node": "p5d-main-ok",
+        "expected": "pass",
+        "observed_violation": false,
+        "outcome": "tn"
+      },
+      {
+        "case_id": "p5d-struct-region-missing",
+        "category": "structural-accessibility",
+        "rule_id": "region",
+        "node": "p5d-loose-notice",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-struct-heading-skip",
+        "category": "structural-accessibility",
+        "rule_id": "heading-order",
+        "node": "p5d-skipped-h4",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-struct-empty-heading",
+        "category": "structural-accessibility",
+        "rule_id": "empty-heading",
+        "node": "p5d-empty-h2",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      },
+      {
+        "case_id": "p5d-struct-nested-interactive",
+        "category": "structural-accessibility",
+        "rule_id": "nested-interactive",
+        "node": "p5d-card-link",
+        "expected": "violation",
+        "observed_violation": false,
+        "outcome": "fn"
+      },
+      {
+        "case_id": "p5d-struct-hidden-focus_and_tabindex",
+        "category": "structural-accessibility",
+        "rule_id": "aria-hidden-focus",
+        "node": "p5d-hidden-btn",
+        "expected": "violation",
+        "observed_violation": false,
+        "outcome": "fn"
+      },
+      {
+        "case_id": "p5d-struct-hidden-focus_and_tabindex",
+        "category": "structural-accessibility",
+        "rule_id": "tabindex",
+        "node": "p5d-pos-tab",
+        "expected": "violation",
+        "observed_violation": true,
+        "outcome": "tp"
+      }
+    ]
+  },
+  "repair_intelligence": {
+    "total_specs": 26,
+    "repeats_per_spec": 3,
+    "correct_repairs": 11,
+    "incorrect_repairs": 1,
+    "correct_refusals": 14,
+    "incorrect_refusals": 0,
+    "new_violations_total": 0,
+    "repeatable_specs": 26,
+    "results": [
+      {
+        "case_id": "p5d-aria-tabs-missing-role",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-children",
+        "node": "p5d-tablist-bad",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-aria-combobox-listbox",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-attr",
+        "node": "p5d-combo-bad",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-aria-dialog-with-heading",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-dialog-name",
+        "node": "p5d-dialog-heading",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-aria-dialog-no-heading",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-dialog-name",
+        "node": "p5d-dialog-nohead",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-aria-disallowed-attr",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-allowed-attr",
+        "node": "p5d-region-bad",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-aria-invalid-state-and-owner",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-valid-attr-value",
+        "node": "p5d-coupon",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-aria-invalid-state-and-owner",
+        "category": "complex-aria-widgets",
+        "rule_id": "aria-required-parent",
+        "node": "p5d-orphan-tab",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-icon-missing-evidence",
+        "category": "icon-only-controls",
+        "rule_id": "button-name",
+        "node": "p5d-icon-empty",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-icon-describedby",
+        "category": "icon-only-controls",
+        "rule_id": "button-name",
+        "node": "p5d-icon-desc-btn",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-icon-broken-labelledby",
+        "category": "icon-only-controls",
+        "rule_id": "button-name",
+        "node": "p5d-icon-broken-ref",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-icon-conflicting-sources",
+        "category": "icon-only-controls",
+        "rule_id": "label-content-name-mismatch",
+        "node": "p5d-btn-mismatch",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-icon-link-describedby",
+        "category": "icon-only-controls",
+        "rule_id": "link-name",
+        "node": "p5d-link-desc",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-lang-missing",
+        "category": "multilingual",
+        "rule_id": "html-has-lang",
+        "node": "p5d-html-nolang",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-lang-invalid-root",
+        "category": "multilingual",
+        "rule_id": "html-lang-valid",
+        "node": "p5d-html-underscore",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-lang-mixed-inline-invalid",
+        "category": "multilingual",
+        "rule_id": "valid-lang",
+        "node": "p5d-fr-para",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-lang-invalid-unrecoverable",
+        "category": "multilingual",
+        "rule_id": "html-lang-valid",
+        "node": "p5d-html-digits",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-form-orphan-label",
+        "category": "forms-and-validation",
+        "rule_id": "label",
+        "node": "p5d-email",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-form-placeholder-only",
+        "category": "forms-and-validation",
+        "rule_id": "label",
+        "node": "p5d-phone",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-form-multiple-labels",
+        "category": "forms-and-validation",
+        "rule_id": "form-field-multiple-labels",
+        "node": "p5d-zip",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-form-select-orphan",
+        "category": "forms-and-validation",
+        "rule_id": "select-name",
+        "node": "p5d-region",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-struct-region-missing",
+        "category": "structural-accessibility",
+        "rule_id": "region",
+        "node": "p5d-loose-notice",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-struct-heading-skip",
+        "category": "structural-accessibility",
+        "rule_id": "heading-order",
+        "node": "p5d-skipped-h4",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": false,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      },
+      {
+        "case_id": "p5d-struct-empty-heading",
+        "category": "structural-accessibility",
+        "rule_id": "empty-heading",
+        "node": "p5d-empty-h2",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-struct-nested-interactive",
+        "category": "structural-accessibility",
+        "rule_id": "nested-interactive",
+        "node": "p5d-card-link",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-struct-hidden-focus_and_tabindex",
+        "category": "structural-accessibility",
+        "rule_id": "aria-hidden-focus",
+        "node": "p5d-hidden-btn",
+        "expected_handling": "refusal",
+        "actual_handling": "refusal",
+        "has_manual_review_guidance": true,
+        "repeatable": true
+      },
+      {
+        "case_id": "p5d-struct-hidden-focus_and_tabindex",
+        "category": "structural-accessibility",
+        "rule_id": "tabindex",
+        "node": "p5d-pos-tab",
+        "expected_handling": "repair",
+        "actual_handling": "repair",
+        "resolved": true,
+        "unrelated_preserved": true,
+        "semantic_outcome": "VERIFIED",
+        "semantic_preservation_ok": true,
+        "new_violations": [],
+        "repeatable": true,
+        "page_errors": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+# Secrets and local environment files — never commit
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local SQLite databases, runtime data, and backups
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+source/backend/data/
+backend/data/
+/data/
+/backups/
+
+# Node.js / Vite
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Logs and temporary files
+*.log
+*.err
+*.tmp
+tmp/
+*.zip
+*.tar.gz
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,474 @@
+{
+  "schema_version": 0,
+  "metadata": {
+    "generated_at": "2026-12-15T13:52:07.888827+00:00",
+    "axe_version": "4.14.1",
+    "browser": "headless Chromium via Playwright",
+    "repeats": 2,
+    "repair_repeats": 1,
+    "default_ruleset": "wcag2a,wcag2aa,wcag21a,wcag21aa,best-practice",
+    "repair_provider": "null",
+    "repair_mode": "minimal",
+    "baseline_compared": false
+  },
+  "detection": {
+    "overall": {
+      "tp": 28,
+      "fp": 0,
+      "fn": 5,
+      "tn": 59,
+      "checks": 92,
+      "precision": 1.0,
+      "recall": 0.8484848484848485,
+      "f1": 0.9180327868852458
+    },
+    "per_rule": {
+      "aria-allowed-attr": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "checks": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aria-allowed-role": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "checks": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aria-dialog-name": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "checks": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aria-hidden-focus": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 1,
+        "checks": 2,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null
+      },
+      "aria-required-attr": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "checks": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aria-required-children": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "checks": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aria-required-parent": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "checks": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aria-roles": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "checks": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aria-valid-attr": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "checks": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aria-valid-attr-value": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "tn": 2,
+        "checks": 5,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "button-name": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 8,
+        "checks": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "color-contrast": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "checks": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "empty-heading": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "checks": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "form-field-multiple-labels": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "checks": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null
+      },
+      "heading-order": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 7,
+        "checks": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "html-has-lang": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "checks": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "html-lang-valid": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "checks": 1,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "image-alt": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3,
+        "checks": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "input-button-name": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "checks": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "label": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "tn": 3,
+        "checks": 6,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "label-content-name-mismatch": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3,
+        "checks": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "link-name": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5,
+        "checks": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "nested-interactive": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "checks": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null
+      },
+      "page-has-heading-one": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "checks": 1,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "select-name": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "checks": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "tabindex": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3,
+        "checks": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "valid-lang": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3,
+        "checks": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "repeatability": {
+      "rate": 1.0,
+      "repeatable_cases": 12,
+      "compared_cases": 12
+    }
+  },
+  "repairs": {
+    "summary": {
+      "attempted": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "patch_generation": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "target_identification": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "resolution": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "resolution_of_all_cases": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "unrelated_preservation": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "regression": {
+        "count": 0,
+        "total": 10,
+        "rate": 0.0
+      },
+      "repeatability": {
+        "count": 0,
+        "total": 0,
+        "rate": null
+      },
+      "refused": 0,
+      "invalid": 0,
+      "not_detected": 0,
+      "errors": 0,
+      "cases_with_new_violations": []
+    },
+    "cases": [
+      {
+        "case_id": "buttons",
+        "rule_id": "button-name",
+        "node": "btn-icon-only",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      },
+      {
+        "case_id": "buttons",
+        "rule_id": "input-button-name",
+        "node": "inp-submit-empty",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      },
+      {
+        "case_id": "names_aria",
+        "rule_id": "link-name",
+        "node": "link-empty",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      },
+      {
+        "case_id": "names_aria",
+        "rule_id": "label-content-name-mismatch",
+        "node": "btn-name-mismatch",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      },
+      {
+        "case_id": "images",
+        "rule_id": "image-alt",
+        "node": "img-no-alt",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      },
+      {
+        "case_id": "forms",
+        "rule_id": "label",
+        "node": "inp-unlabeled",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      },
+      {
+        "case_id": "forms",
+        "rule_id": "select-name",
+        "node": "sel-unlabeled",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      },
+      {
+        "case_id": "keyboard",
+        "rule_id": "tabindex",
+        "node": "btn-tabindex",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      },
+      {
+        "case_id": "contrast",
+        "rule_id": "color-contrast",
+        "node": "p-low",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      },
+      {
+        "case_id": "multilingual_missing_lang",
+        "rule_id": "html-has-lang",
+        "node": "html",
+        "status": "ok",
+        "patch_generated": true,
+        "target_identified": true,
+        "resolved": true,
+        "unrelated_preserved": true,
+        "new_violations": 0,
+        "repeatable": null
+      }
+    ]
+  }
+}

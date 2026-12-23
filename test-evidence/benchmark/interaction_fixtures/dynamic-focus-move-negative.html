@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Interaction fixture</title></head><body>
+<button id="refresh3" type="button" data-safe-interaction>Load details</button>
+<div id="content">Initial status</div>
+<script>
+document.getElementById('refresh3').addEventListener('click', function () {
+  var content = document.getElementById('content');
+  content.textContent = 'Updated details';
+  content.setAttribute('tabindex', '-1');
+  content.focus();
+});
+</script>
+</body></html>

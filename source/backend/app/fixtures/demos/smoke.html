@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>AccessLens smoke fixture</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 2rem auto;
+        max-width: 40rem;
+        color: #1b2430;
+        background: #ffffff;
+      }
+      .muted {
+        /* 2.1:1 against white on purpose. */
+        color: #b9bec6;
+      }
+      header {
+        border-bottom: 1px solid #e3e6ea;
+        padding-bottom: 1rem;
+      }
+      main {
+        display: grid;
+        gap: 1.25rem;
+        padding-top: 1.25rem;
+      }
+      img {
+        width: 160px;
+        height: 90px;
+        background: #d8dde4;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Quarterly accessibility report</h1>
+      <p class="muted">Prepared for the internal review board.</p>
+    </header>
+    <main>
+      <p>
+        This page exists to prove that a real scan produces real findings. It is
+        not a demo lesson and it is not shown to visitors.
+      </p>
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
+      <form action="#" method="get">
+        <p>
+          <label for="team">Team</label>
+          <input id="team" name="team" type="text" />
+        </p>
+        <p>
+          <input name="email" type="email" />
+        </p>
+      </form>
+      <p><a href="#missing">Read the full report</a></p>
+      <p><a href="#section-2"><span aria-hidden="true">→</span></a></p>
+      <section id="section-2">
+        <h2>Findings</h2>
+        <p class="muted">Contrast on this line is intentionally too low.</p>
+      </section>
+    </main>
+  </body>
+</html>

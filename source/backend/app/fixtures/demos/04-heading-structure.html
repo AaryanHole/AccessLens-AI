@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo 4 — Heading structure chaos</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: #1b2430;
+        background: #ffffff;
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 40rem;
+        margin: 0 auto;
+        padding: 2rem 1.5rem 3rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      h2 {
+        font-size: 1.35rem;
+        margin-top: 1.75rem;
+      }
+      h3 {
+        font-size: 1.1rem;
+        margin-top: 1.25rem;
+      }
+      h4 {
+        font-size: 1rem;
+        margin-top: 1rem;
+      }
+      .note {
+        color: #4a515a;
+        font-size: 0.9rem;
+      }
+      a {
+        color: #0b5cad;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Accessibility field guide</h1>
+      <p class="note">
+        This page is a teaching fixture. Its heading levels jump around, so the
+        document outline a screen reader announces does not match the visual one.
+      </p>
+
+      <h3>Contrast is measured, not guessed</h3>
+      <p>
+        A ratio of 4.5:1 is the AA requirement for normal body text. Tools can measure
+        it precisely; the design review usually cannot.
+      </p>
+
+      <h2></h2>
+      <p>
+        The section above has an empty heading, which announces nothing at all and
+        leaves a gap in the outline.
+      </p>
+
+      <h4>Test with a keyboard</h4>
+      <p>
+        Tab through the page and watch where focus goes. If you cannot see it, a
+        keyboard user cannot either.
+      </p>
+
+      <p><a href="#checklist">Download the print checklist</a></p>
+    </main>
+  </body>
+</html>

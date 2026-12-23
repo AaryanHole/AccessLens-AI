@@ -1,0 +1,24 @@
+{
+  "dataset": "benchmark/phase4_eval_dataset.json",
+  "dataset_sha256": "cb1906ea88b7559ca7c79674a68354f1e3a3feabe38b1cd4bcc971a14d40c424",
+  "fixture_count": 15,
+  "fixture_hashes": {
+    "p4_ambiguous.html": "b972b8d31d16a06a9ac112718ab343ee9eeccc02fc43cf18fb53d487bc09fb18",
+    "p4_aria_forms.html": "a59aa60ae9c4c271ee5fcca165366494c98a3fd5375828234efaa914adbdc6c5",
+    "p4_contrast.html": "279c4ac50a94732367aec133fb0ac3abfe1d6215903fe4a077abe145f433655e",
+    "p4_dialog.html": "a0ad9e3e591f852badadb94c77c355aa514060249aabd6935cae8c605553ff0a",
+    "p4_empty_link.html": "e467e4c57eebc57b2fba7404f7ccf4e3593604410a3fb583b0eb03702b34001b",
+    "p4_form_fields.html": "f96602491bf00b3a59b4970b8b6024c1dd09f19889e9091233a36328e6a84bfd",
+    "p4_headings.html": "99986e55dfc5b5e095d2beee3b9aca7440ecf6190ffd0fb9345e0be32aa94c76",
+    "p4_icon_button.html": "819942168c458b1a78d4c32976607111f46af8ae0f29db9f3adf306bb4570b00",
+    "p4_image_alt.html": "b309d1a26d1983d6468d6df29f7b02a7f58d75e8a8a8ae4389eee788e9d58f5b",
+    "p4_label_content.html": "b40cabdc6529004d2d1ea19eeafc65a02e524069933dd517d2eb2155b90fdf66",
+    "p4_landmarks.html": "2125d102f0870c2eda6df89f7bc5e6bfc2b7c0581fcac63b9008c3cf69218f10",
+    "p4_missing_lang.html": "5cc51008a83a6dfa69cbf5e7b9827b76e4cb65d58de7a251956c2b76974abf1d",
+    "p4_multilingual.html": "3b69e07bc96a7629fa2a7486bae8c9279303c935f8d73a0eed336b5a7beaa49f",
+    "p4_nested_interactive.html": "2eca9e5b9694124fe34711fce26580553e1eedcf2e26939fd88830e44434f2cd",
+    "p4_tabindex.html": "c11e97d7d8a1dcae2a69155af1cedd79ba4a42c671fff1f13f2294abfb7d33a9"
+  },
+  "labelled_check_count": 64,
+  "repair_spec_count": 11
+}

@@ -1,0 +1,1514 @@
+{
+  "generated_at": "2026-12-17T06:43:12.825375+00:00",
+  "dataset": "benchmark/phase4_eval_dataset.json",
+  "dataset_sha256": "cb1906ea88b7559ca7c79674a68354f1e3a3feabe38b1cd4bcc971a14d40c424",
+  "manifest": "benchmark/phase4b_eval_manifest.json",
+  "manifest_valid": true,
+  "problems": [],
+  "provenance": {
+    "authored_date": "2026-12-17",
+    "author": "AccessLens project (hand-authored labels)",
+    "method": "Each check states the DOM condition and the WCAG/ARIA basis. Fixtures were authored separately for the intended condition and checked for that DOM condition; expected outcomes were not taken from tool output.",
+    "independent_of": [
+      "axe-core",
+      "AccessLens scanner output",
+      "original/context-aware/Phase 3C/Phase 4 pipelines"
+    ],
+    "human_semantic_review": "pending; no completed human reviews",
+    "categories": [
+      "accessible-name",
+      "aria",
+      "contrast",
+      "dialogs",
+      "forms",
+      "headings",
+      "images",
+      "keyboard-navigation",
+      "landmarks",
+      "multilingual"
+    ],
+    "fixture_count": 15,
+    "labelled_check_count": 64,
+    "repair_spec_count": 11,
+    "label_derivation": "Expected outcomes are derived from the DOM condition described in each check evidence field and from WCAG/ARIA requirements, not from tool output."
+  },
+  "counts": {
+    "cases": 15,
+    "checks": 64,
+    "repair_specs": 11,
+    "categories": [
+      "accessible-name",
+      "aria",
+      "contrast",
+      "dialogs",
+      "forms",
+      "headings",
+      "images",
+      "keyboard-navigation",
+      "landmarks",
+      "multilingual"
+    ],
+    "expected": {
+      "ambiguous": 1,
+      "incomplete": 1,
+      "pass": 41,
+      "violation": 21
+    }
+  },
+  "fixture_independence": {
+    "fixtures_dir": "phase4_eval_fixtures",
+    "fixture_count": 15,
+    "independent_unseen": true
+  },
+  "axe_version": "4.14.1",
+  "browsers": {
+    "chromium": {
+      "browser": {
+        "engine": "chromium",
+        "status": "ran",
+        "version": "159.0.8154.6",
+        "errors": []
+      },
+      "score": {
+        "scored_checks": 62,
+        "tp": 19,
+        "fp": 0,
+        "fn": 2,
+        "tn": 41,
+        "precision": 1.0,
+        "recall": 0.9047619047619048,
+        "f1": 0.9500000000000001,
+        "precision_ci95": {
+          "proportion": 1.0,
+          "lower": 0.8318156346315496,
+          "upper": 1.0
+        },
+        "recall_ci95": {
+          "proportion": 0.9047619047619048,
+          "lower": 0.7108541613925933,
+          "upper": 0.9734817912030528
+        },
+        "incomplete_excluded": 1,
+        "errors": 0,
+        "ambiguous_or_incomplete_checks": {
+          "total": 2,
+          "reported_incomplete": 1,
+          "reported_violation": 0,
+          "not_reported": 1
+        },
+        "false_negatives": [
+          {
+            "case_id": "p4_dialogs",
+            "category": "dialogs",
+            "rule_id": "aria-hidden-focus",
+            "node": "p4-hidden-region",
+            "expected": "violation",
+            "actual": "incomplete",
+            "evidence": "The aria-hidden region contains a focusable button, so keyboard users can reach hidden content (WCAG 4.1.2)."
+          },
+          {
+            "case_id": "p4-aria-forms",
+            "category": "aria",
+            "rule_id": "label",
+            "node": "p4-placeholder-input",
+            "expected": "violation",
+            "actual": "not_reported",
+            "evidence": "placeholder='Email' is not a programmatic label and disappears on input (WCAG 3.3.2, 4.1.2)."
+          }
+        ],
+        "false_positives": [],
+        "by_category": {
+          "accessible-name": {
+            "checks": 9,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "tn": 6
+          },
+          "aria": {
+            "checks": 9,
+            "tp": 4,
+            "fp": 0,
+            "fn": 1,
+            "tn": 4
+          },
+          "contrast": {
+            "checks": 3,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 2
+          },
+          "dialogs": {
+            "checks": 5,
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "tn": 3
+          },
+          "forms": {
+            "checks": 11,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 7
+          },
+          "headings": {
+            "checks": 4,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 2
+          },
+          "images": {
+            "checks": 4,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 3
+          },
+          "keyboard-navigation": {
+            "checks": 7,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5
+          },
+          "landmarks": {
+            "checks": 4,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 3
+          },
+          "multilingual": {
+            "checks": 8,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 6
+          }
+        }
+      },
+      "results": [
+        {
+          "case_id": "p4-icon-action",
+          "category": "accessible-name",
+          "rule_id": "button-name",
+          "node": "p4-search-icon",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The button contains only an aria-hidden icon; it has no accessible name (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-icon-action",
+          "category": "accessible-name",
+          "rule_id": "button-name",
+          "node": "p4-named-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has visible text 'Search catalogue', which gives it an accessible name (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-icon-action",
+          "category": "accessible-name",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-nested-control",
+          "category": "keyboard-navigation",
+          "rule_id": "nested-interactive",
+          "node": "p4-nested-widget",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "A link is nested inside a button; two interactive controls share one tab stop (WCAG 4.1.2, 2.1.1)."
+        },
+        {
+          "case_id": "p4-nested-control",
+          "category": "keyboard-navigation",
+          "rule_id": "nested-interactive",
+          "node": "p4-plain-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button contains only text and no interactive child."
+        },
+        {
+          "case_id": "p4-nested-control",
+          "category": "keyboard-navigation",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-delete-label",
+          "category": "accessible-name",
+          "rule_id": "label-content-name-mismatch",
+          "node": "p4-delete-item",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "Visible text 'Delete' is not contained in the accessible name 'Remove' (WCAG 2.5.3)."
+        },
+        {
+          "case_id": "p4-delete-label",
+          "category": "accessible-name",
+          "rule_id": "label-content-name-mismatch",
+          "node": "p4-matched-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "Accessible name 'Save draft' contains the visible text 'Save draft' (WCAG 2.5.3)."
+        },
+        {
+          "case_id": "p4-delete-label",
+          "category": "accessible-name",
+          "rule_id": "button-name",
+          "node": "p4-matched-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has the accessible name 'Save draft' (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-install-link",
+          "category": "accessible-name",
+          "rule_id": "link-name",
+          "node": "p4-install-link",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The link has no text, image alternative or ARIA name (WCAG 4.1.2, 2.4.4)."
+        },
+        {
+          "case_id": "p4-install-link",
+          "category": "accessible-name",
+          "rule_id": "link-name",
+          "node": "p4-guide-link",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The link has visible text 'Guides home'."
+        },
+        {
+          "case_id": "p4-install-link",
+          "category": "accessible-name",
+          "rule_id": "label-content-name-mismatch",
+          "node": "p4-guide-link",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The link has no aria-label or aria-labelledby that conflicts with visible text."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "label",
+          "node": "p4-email-input",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The email input has no label element, aria-label or aria-labelledby (WCAG 4.1.2, 3.3.2)."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "select-name",
+          "node": "p4-country-select",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The country select has no programmatic label (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "label",
+          "node": "p4-phone-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "A label element with matching for/id associates 'Phone' with the input."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "select-name",
+          "node": "p4-state-select",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "A label element with matching for/id associates 'State' with the select."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "form-field-multiple-labels",
+          "node": "p4-phone-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The phone input has exactly one programmatic label."
+        },
+        {
+          "case_id": "p4-revenue-image",
+          "category": "images",
+          "rule_id": "image-alt",
+          "node": "p4-revenue-chart",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The meaningful chart image has no alt attribute (WCAG 1.1.1)."
+        },
+        {
+          "case_id": "p4-revenue-image",
+          "category": "images",
+          "rule_id": "image-alt",
+          "node": "p4-decorative-image",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The spacer image has alt='' and is marked decorative."
+        },
+        {
+          "case_id": "p4-revenue-image",
+          "category": "images",
+          "rule_id": "image-alt",
+          "node": "p4-described-image",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The logo image has alt='AccessLens logo'."
+        },
+        {
+          "case_id": "p4-revenue-image",
+          "category": "images",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-step-order",
+          "category": "keyboard-navigation",
+          "rule_id": "tabindex",
+          "node": "p4-second-step",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "tabindex='2' changes the sequential focus order (WCAG 2.4.3)."
+        },
+        {
+          "case_id": "p4-step-order",
+          "category": "keyboard-navigation",
+          "rule_id": "tabindex",
+          "node": "p4-first-step",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has no positive tabindex."
+        },
+        {
+          "case_id": "p4-step-order",
+          "category": "keyboard-navigation",
+          "rule_id": "tabindex",
+          "node": "p4-zero-tabindex",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "tabindex='0' keeps natural focus order and is allowed."
+        },
+        {
+          "case_id": "p4-step-order",
+          "category": "keyboard-navigation",
+          "rule_id": "button-name",
+          "node": "p4-second-step",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has visible text 'Second'."
+        },
+        {
+          "case_id": "p4-low-contrast-notice",
+          "category": "contrast",
+          "rule_id": "color-contrast",
+          "node": "p4-low-contrast",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "#b3b3b3 on #ffffff is about 2.1:1, below 4.5:1 for normal text (WCAG 1.4.3)."
+        },
+        {
+          "case_id": "p4-low-contrast-notice",
+          "category": "contrast",
+          "rule_id": "color-contrast",
+          "node": "p4-good-contrast",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "#111111 on #ffffff exceeds the 4.5:1 threshold."
+        },
+        {
+          "case_id": "p4-low-contrast-notice",
+          "category": "contrast",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-missing-page-language",
+          "category": "multilingual",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The html element has no lang attribute (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-missing-page-language",
+          "category": "multilingual",
+          "rule_id": "button-name",
+          "node": "p4-lang-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has visible text and an aria-label 'Continue'."
+        },
+        {
+          "case_id": "p4-missing-page-language",
+          "category": "multilingual",
+          "rule_id": "region",
+          "node": "p4-lang-paragraph",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The paragraph is inside a main landmark."
+        },
+        {
+          "case_id": "p4-landmarks",
+          "category": "landmarks",
+          "rule_id": "region",
+          "node": "p4-stray-content",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "Text content is outside header, nav, main and footer landmarks (WCAG 1.3.1, 2.4.1)."
+        },
+        {
+          "case_id": "p4-landmarks",
+          "category": "landmarks",
+          "rule_id": "region",
+          "node": "p4-main-content",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The products content is inside a main landmark."
+        },
+        {
+          "case_id": "p4-landmarks",
+          "category": "landmarks",
+          "rule_id": "region",
+          "node": "p4-primary-nav",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The navigation is inside a nav landmark."
+        },
+        {
+          "case_id": "p4-landmarks",
+          "category": "landmarks",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-headings",
+          "category": "headings",
+          "rule_id": "heading-order",
+          "node": "p4-skip-heading",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The h4 follows an h2 and skips heading level 3 (WCAG 1.3.1, best practice)."
+        },
+        {
+          "case_id": "p4-headings",
+          "category": "headings",
+          "rule_id": "heading-order",
+          "node": "p4-good-heading",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The h2 follows the page h1 in order."
+        },
+        {
+          "case_id": "p4-headings",
+          "category": "headings",
+          "rule_id": "empty-heading",
+          "node": "p4-empty-heading",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The heading has no text content (WCAG 1.3.1, 2.4.6)."
+        },
+        {
+          "case_id": "p4-headings",
+          "category": "headings",
+          "rule_id": "empty-heading",
+          "node": "p4-good-heading",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The heading has visible text 'Summary'."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "aria-dialog-name",
+          "node": "p4-unnamed-dialog",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The dialog has no aria-label, aria-labelledby or title (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "aria-dialog-name",
+          "node": "p4-named-dialog",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "aria-labelledby points to the visible heading 'Confirm action'."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "aria-hidden-focus",
+          "node": "p4-hidden-region",
+          "expected": "violation",
+          "actual": "incomplete",
+          "evidence": "The aria-hidden region contains a focusable button, so keyboard users can reach hidden content (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "button-name",
+          "node": "p4-dialog-confirm-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has visible text 'Confirm'."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "valid-lang",
+          "node": "p4-bad-lang",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "lang='zzzz' is not a valid language tag (WCAG 3.1.2)."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "valid-lang",
+          "node": "p4-spanish",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "lang='es' is a valid language tag."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "valid-lang",
+          "node": "p4-good-french",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "lang='fr' is a valid language tag."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "html-lang-valid",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "lang='en' is a valid primary language tag."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "aria-required-attr",
+          "node": "p4-bad-checkbox",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "role='checkbox' requires aria-checked (WAI-ARIA 1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "aria-required-attr",
+          "node": "p4-good-checkbox",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The checkbox role declares aria-checked='false'."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "aria-allowed-attr",
+          "node": "p4-bad-aria",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "aria-checked is not allowed on a native button role without a checkbox role (WAI-ARIA 1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "aria-allowed-attr",
+          "node": "p4-good-aria",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "aria-pressed is allowed on a button (WAI-ARIA 1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "label",
+          "node": "p4-required-input",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The input has aria-required but no accessible name (WCAG 4.1.2, 3.3.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "label",
+          "node": "p4-labeled-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "A label element with matching for/id names the input."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "label",
+          "node": "p4-placeholder-input",
+          "expected": "violation",
+          "actual": "not_reported",
+          "evidence": "placeholder='Email' is not a programmatic label and disappears on input (WCAG 3.3.2, 4.1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "select-name",
+          "node": "p4-unlabeled-select",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The select has no programmatic label (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "form-field-multiple-labels",
+          "node": "p4-labeled-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The labeled input has exactly one programmatic label."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "image-alt",
+          "node": "p4-empty-alt-meaningful",
+          "expected": "ambiguous",
+          "actual": "not_reported",
+          "evidence": "Empty alt marks the image decorative, but whether the chart conveys meaning cannot be decided from markup alone (WCAG 1.1.1)."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "color-contrast",
+          "node": "p4-over-image",
+          "expected": "incomplete",
+          "actual": "incomplete",
+          "evidence": "Text is over a patterned background image; contrast cannot be confirmed from computed colours alone (WCAG 1.4.3)."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "color-contrast",
+          "node": "p4-plain-pass",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "#111111 on #ffffff exceeds the 4.5:1 threshold."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "button-name",
+          "node": "p4-icon-with-aria-label",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The icon button has aria-label='Open settings' (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "label",
+          "node": "p4-aria-label-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The search input has aria-label='Search products'."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        }
+      ]
+    },
+    "firefox": {
+      "browser": {
+        "engine": "firefox",
+        "status": "ran",
+        "version": "159.0",
+        "errors": []
+      },
+      "score": {
+        "scored_checks": 62,
+        "tp": 19,
+        "fp": 0,
+        "fn": 2,
+        "tn": 41,
+        "precision": 1.0,
+        "recall": 0.9047619047619048,
+        "f1": 0.9500000000000001,
+        "precision_ci95": {
+          "proportion": 1.0,
+          "lower": 0.8318156346315496,
+          "upper": 1.0
+        },
+        "recall_ci95": {
+          "proportion": 0.9047619047619048,
+          "lower": 0.7108541613925933,
+          "upper": 0.9734817912030528
+        },
+        "incomplete_excluded": 1,
+        "errors": 0,
+        "ambiguous_or_incomplete_checks": {
+          "total": 2,
+          "reported_incomplete": 1,
+          "reported_violation": 0,
+          "not_reported": 1
+        },
+        "false_negatives": [
+          {
+            "case_id": "p4_dialogs",
+            "category": "dialogs",
+            "rule_id": "aria-hidden-focus",
+            "node": "p4-hidden-region",
+            "expected": "violation",
+            "actual": "incomplete",
+            "evidence": "The aria-hidden region contains a focusable button, so keyboard users can reach hidden content (WCAG 4.1.2)."
+          },
+          {
+            "case_id": "p4-aria-forms",
+            "category": "aria",
+            "rule_id": "label",
+            "node": "p4-placeholder-input",
+            "expected": "violation",
+            "actual": "not_reported",
+            "evidence": "placeholder='Email' is not a programmatic label and disappears on input (WCAG 3.3.2, 4.1.2)."
+          }
+        ],
+        "false_positives": [],
+        "by_category": {
+          "accessible-name": {
+            "checks": 9,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "tn": 6
+          },
+          "aria": {
+            "checks": 9,
+            "tp": 4,
+            "fp": 0,
+            "fn": 1,
+            "tn": 4
+          },
+          "contrast": {
+            "checks": 3,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 2
+          },
+          "dialogs": {
+            "checks": 5,
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "tn": 3
+          },
+          "forms": {
+            "checks": 11,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 7
+          },
+          "headings": {
+            "checks": 4,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 2
+          },
+          "images": {
+            "checks": 4,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 3
+          },
+          "keyboard-navigation": {
+            "checks": 7,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5
+          },
+          "landmarks": {
+            "checks": 4,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 3
+          },
+          "multilingual": {
+            "checks": 8,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 6
+          }
+        }
+      },
+      "results": [
+        {
+          "case_id": "p4-icon-action",
+          "category": "accessible-name",
+          "rule_id": "button-name",
+          "node": "p4-search-icon",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The button contains only an aria-hidden icon; it has no accessible name (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-icon-action",
+          "category": "accessible-name",
+          "rule_id": "button-name",
+          "node": "p4-named-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has visible text 'Search catalogue', which gives it an accessible name (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-icon-action",
+          "category": "accessible-name",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-nested-control",
+          "category": "keyboard-navigation",
+          "rule_id": "nested-interactive",
+          "node": "p4-nested-widget",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "A link is nested inside a button; two interactive controls share one tab stop (WCAG 4.1.2, 2.1.1)."
+        },
+        {
+          "case_id": "p4-nested-control",
+          "category": "keyboard-navigation",
+          "rule_id": "nested-interactive",
+          "node": "p4-plain-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button contains only text and no interactive child."
+        },
+        {
+          "case_id": "p4-nested-control",
+          "category": "keyboard-navigation",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-delete-label",
+          "category": "accessible-name",
+          "rule_id": "label-content-name-mismatch",
+          "node": "p4-delete-item",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "Visible text 'Delete' is not contained in the accessible name 'Remove' (WCAG 2.5.3)."
+        },
+        {
+          "case_id": "p4-delete-label",
+          "category": "accessible-name",
+          "rule_id": "label-content-name-mismatch",
+          "node": "p4-matched-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "Accessible name 'Save draft' contains the visible text 'Save draft' (WCAG 2.5.3)."
+        },
+        {
+          "case_id": "p4-delete-label",
+          "category": "accessible-name",
+          "rule_id": "button-name",
+          "node": "p4-matched-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has the accessible name 'Save draft' (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-install-link",
+          "category": "accessible-name",
+          "rule_id": "link-name",
+          "node": "p4-install-link",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The link has no text, image alternative or ARIA name (WCAG 4.1.2, 2.4.4)."
+        },
+        {
+          "case_id": "p4-install-link",
+          "category": "accessible-name",
+          "rule_id": "link-name",
+          "node": "p4-guide-link",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The link has visible text 'Guides home'."
+        },
+        {
+          "case_id": "p4-install-link",
+          "category": "accessible-name",
+          "rule_id": "label-content-name-mismatch",
+          "node": "p4-guide-link",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The link has no aria-label or aria-labelledby that conflicts with visible text."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "label",
+          "node": "p4-email-input",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The email input has no label element, aria-label or aria-labelledby (WCAG 4.1.2, 3.3.2)."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "select-name",
+          "node": "p4-country-select",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The country select has no programmatic label (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "label",
+          "node": "p4-phone-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "A label element with matching for/id associates 'Phone' with the input."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "select-name",
+          "node": "p4-state-select",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "A label element with matching for/id associates 'State' with the select."
+        },
+        {
+          "case_id": "p4-contact-fields",
+          "category": "forms",
+          "rule_id": "form-field-multiple-labels",
+          "node": "p4-phone-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The phone input has exactly one programmatic label."
+        },
+        {
+          "case_id": "p4-revenue-image",
+          "category": "images",
+          "rule_id": "image-alt",
+          "node": "p4-revenue-chart",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The meaningful chart image has no alt attribute (WCAG 1.1.1)."
+        },
+        {
+          "case_id": "p4-revenue-image",
+          "category": "images",
+          "rule_id": "image-alt",
+          "node": "p4-decorative-image",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The spacer image has alt='' and is marked decorative."
+        },
+        {
+          "case_id": "p4-revenue-image",
+          "category": "images",
+          "rule_id": "image-alt",
+          "node": "p4-described-image",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The logo image has alt='AccessLens logo'."
+        },
+        {
+          "case_id": "p4-revenue-image",
+          "category": "images",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-step-order",
+          "category": "keyboard-navigation",
+          "rule_id": "tabindex",
+          "node": "p4-second-step",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "tabindex='2' changes the sequential focus order (WCAG 2.4.3)."
+        },
+        {
+          "case_id": "p4-step-order",
+          "category": "keyboard-navigation",
+          "rule_id": "tabindex",
+          "node": "p4-first-step",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has no positive tabindex."
+        },
+        {
+          "case_id": "p4-step-order",
+          "category": "keyboard-navigation",
+          "rule_id": "tabindex",
+          "node": "p4-zero-tabindex",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "tabindex='0' keeps natural focus order and is allowed."
+        },
+        {
+          "case_id": "p4-step-order",
+          "category": "keyboard-navigation",
+          "rule_id": "button-name",
+          "node": "p4-second-step",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has visible text 'Second'."
+        },
+        {
+          "case_id": "p4-low-contrast-notice",
+          "category": "contrast",
+          "rule_id": "color-contrast",
+          "node": "p4-low-contrast",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "#b3b3b3 on #ffffff is about 2.1:1, below 4.5:1 for normal text (WCAG 1.4.3)."
+        },
+        {
+          "case_id": "p4-low-contrast-notice",
+          "category": "contrast",
+          "rule_id": "color-contrast",
+          "node": "p4-good-contrast",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "#111111 on #ffffff exceeds the 4.5:1 threshold."
+        },
+        {
+          "case_id": "p4-low-contrast-notice",
+          "category": "contrast",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-missing-page-language",
+          "category": "multilingual",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The html element has no lang attribute (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-missing-page-language",
+          "category": "multilingual",
+          "rule_id": "button-name",
+          "node": "p4-lang-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has visible text and an aria-label 'Continue'."
+        },
+        {
+          "case_id": "p4-missing-page-language",
+          "category": "multilingual",
+          "rule_id": "region",
+          "node": "p4-lang-paragraph",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The paragraph is inside a main landmark."
+        },
+        {
+          "case_id": "p4-landmarks",
+          "category": "landmarks",
+          "rule_id": "region",
+          "node": "p4-stray-content",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "Text content is outside header, nav, main and footer landmarks (WCAG 1.3.1, 2.4.1)."
+        },
+        {
+          "case_id": "p4-landmarks",
+          "category": "landmarks",
+          "rule_id": "region",
+          "node": "p4-main-content",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The products content is inside a main landmark."
+        },
+        {
+          "case_id": "p4-landmarks",
+          "category": "landmarks",
+          "rule_id": "region",
+          "node": "p4-primary-nav",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The navigation is inside a nav landmark."
+        },
+        {
+          "case_id": "p4-landmarks",
+          "category": "landmarks",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-headings",
+          "category": "headings",
+          "rule_id": "heading-order",
+          "node": "p4-skip-heading",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The h4 follows an h2 and skips heading level 3 (WCAG 1.3.1, best practice)."
+        },
+        {
+          "case_id": "p4-headings",
+          "category": "headings",
+          "rule_id": "heading-order",
+          "node": "p4-good-heading",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The h2 follows the page h1 in order."
+        },
+        {
+          "case_id": "p4-headings",
+          "category": "headings",
+          "rule_id": "empty-heading",
+          "node": "p4-empty-heading",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The heading has no text content (WCAG 1.3.1, 2.4.6)."
+        },
+        {
+          "case_id": "p4-headings",
+          "category": "headings",
+          "rule_id": "empty-heading",
+          "node": "p4-good-heading",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The heading has visible text 'Summary'."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "aria-dialog-name",
+          "node": "p4-unnamed-dialog",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The dialog has no aria-label, aria-labelledby or title (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "aria-dialog-name",
+          "node": "p4-named-dialog",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "aria-labelledby points to the visible heading 'Confirm action'."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "aria-hidden-focus",
+          "node": "p4-hidden-region",
+          "expected": "violation",
+          "actual": "incomplete",
+          "evidence": "The aria-hidden region contains a focusable button, so keyboard users can reach hidden content (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "button-name",
+          "node": "p4-dialog-confirm-button",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The button has visible text 'Confirm'."
+        },
+        {
+          "case_id": "p4_dialogs",
+          "category": "dialogs",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "valid-lang",
+          "node": "p4-bad-lang",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "lang='zzzz' is not a valid language tag (WCAG 3.1.2)."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "valid-lang",
+          "node": "p4-spanish",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "lang='es' is a valid language tag."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "valid-lang",
+          "node": "p4-good-french",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "lang='fr' is a valid language tag."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        },
+        {
+          "case_id": "p4-multilingual",
+          "category": "multilingual",
+          "rule_id": "html-lang-valid",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "lang='en' is a valid primary language tag."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "aria-required-attr",
+          "node": "p4-bad-checkbox",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "role='checkbox' requires aria-checked (WAI-ARIA 1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "aria-required-attr",
+          "node": "p4-good-checkbox",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The checkbox role declares aria-checked='false'."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "aria-allowed-attr",
+          "node": "p4-bad-aria",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "aria-checked is not allowed on a native button role without a checkbox role (WAI-ARIA 1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "aria-allowed-attr",
+          "node": "p4-good-aria",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "aria-pressed is allowed on a button (WAI-ARIA 1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "label",
+          "node": "p4-required-input",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The input has aria-required but no accessible name (WCAG 4.1.2, 3.3.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "label",
+          "node": "p4-labeled-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "A label element with matching for/id names the input."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "label",
+          "node": "p4-placeholder-input",
+          "expected": "violation",
+          "actual": "not_reported",
+          "evidence": "placeholder='Email' is not a programmatic label and disappears on input (WCAG 3.3.2, 4.1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "select-name",
+          "node": "p4-unlabeled-select",
+          "expected": "violation",
+          "actual": "violation",
+          "evidence": "The select has no programmatic label (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-aria-forms",
+          "category": "aria",
+          "rule_id": "form-field-multiple-labels",
+          "node": "p4-labeled-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The labeled input has exactly one programmatic label."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "image-alt",
+          "node": "p4-empty-alt-meaningful",
+          "expected": "ambiguous",
+          "actual": "not_reported",
+          "evidence": "Empty alt marks the image decorative, but whether the chart conveys meaning cannot be decided from markup alone (WCAG 1.1.1)."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "color-contrast",
+          "node": "p4-over-image",
+          "expected": "incomplete",
+          "actual": "incomplete",
+          "evidence": "Text is over a patterned background image; contrast cannot be confirmed from computed colours alone (WCAG 1.4.3)."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "color-contrast",
+          "node": "p4-plain-pass",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "#111111 on #ffffff exceeds the 4.5:1 threshold."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "button-name",
+          "node": "p4-icon-with-aria-label",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The icon button has aria-label='Open settings' (WCAG 4.1.2)."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "label",
+          "node": "p4-aria-label-input",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The search input has aria-label='Search products'."
+        },
+        {
+          "case_id": "p4-ambiguous-cases",
+          "category": "forms",
+          "rule_id": "html-has-lang",
+          "node": "html",
+          "expected": "pass",
+          "actual": "not_reported",
+          "evidence": "The html element declares lang='en' (WCAG 3.1.1)."
+        }
+      ]
+    }
+  },
+  "browser_differences": [],
+  "act_registry": {
+    "format_version": "ACT Rules Format 1.1",
+    "total_rules": 14,
+    "official_w3c_rules": [
+      "button-name",
+      "color-contrast",
+      "html-has-lang",
+      "image-alt",
+      "link-name"
+    ],
+    "proposed_w3c_rules": [
+      "aria-allowed-attr",
+      "aria-required-attr",
+      "label",
+      "label-content-name-mismatch"
+    ],
+    "internal_accesslens_rules": [
+      "aria-dialog-name",
+      "form-field-multiple-labels",
+      "nested-interactive",
+      "region",
+      "tabindex"
+    ],
+    "missing_metadata": {},
+    "complete": true
+  },
+  "limitations": [
+    "This validation runs the pinned axe bundle used by AccessLens on labelled checks; it does not run the full API scan pipeline or the Playwright interaction probes on every fixture.",
+    "Ground truth is hand-authored from WCAG/ARIA expectations, not from an external human evaluation.",
+    "The dataset is small (64 checks, 15 fixtures); confidence intervals are wide.",
+    "Ambiguous and incomplete labels are reported separately and excluded from the confusion matrix.",
+    "Firefox and Chromium use the same pinned axe version; browser differences in rendered output are reported, not hidden."
+  ]
+}

@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import "./styles/a11y.css";
+
+@theme {
+  --font-sans:
+    "Inter var", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas,
+    monospace;
+
+  /* Deep navy/charcoal surface scale */
+  --color-ink-950: #05070c;
+  --color-ink-900: #070b14;
+  --color-ink-850: #090e19;
+  --color-ink-800: #0c1320;
+  --color-ink-700: #121b2d;
+  --color-ink-600: #1a2740;
+
+  /* Text scale */
+  --color-mist-50: #f5f8fc;
+  --color-mist-200: #d3dcea;
+  --color-mist-300: #b3c0d3;
+  --color-mist-400: #8b9ab1;
+  --color-mist-500: #7e8fa7;
+  --color-mist-600: #72839b;
+
+  /* Brand accent: a restrained aqua */
+  --color-accent-200: #c2fff4;
+  --color-accent-300: #86f4e2;
+  --color-accent-400: #45e0c6;
+  --color-accent-500: #16c4a8;
+  --color-accent-600: #0d9c88;
+
+  /* Secondary accent: indigo for paired gradients */
+  --color-iris-300: #c0c3ff;
+  --color-iris-400: #9498ff;
+  --color-iris-500: #6f74f2;
+
+  /* Severity — never used as the only signal */
+  --color-critical-300: #ffb0bc;
+  --color-critical-400: #ff6b81;
+  --color-critical-500: #e54861;
+  --color-serious-300: #ffc7a6;
+  --color-serious-400: #ff9f6b;
+  --color-serious-500: #e8763a;
+  --color-moderate-300: #ffe4a8;
+  --color-moderate-400: #ffd479;
+  --color-moderate-500: #d9a520;
+  --color-minor-300: #bdceff;
+  --color-minor-400: #8fb8ff;
+  --color-minor-500: #5b8bd6;
+  --color-ok-400: #58e0a0;
+
+  --radius-card: 1rem;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scrollbar-color: var(--color-ink-600) transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-ink-950);
+    color: var(--color-mist-300);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "ss01";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Ambient light: two restrained gradients, fixed behind all content. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(58rem 38rem at 10% -12%, rgb(69 224 198 / 0.09), transparent 62%),
+      radial-gradient(52rem 34rem at 94% -6%, rgb(111 116 242 / 0.1), transparent 64%),
+      radial-gradient(40rem 30rem at 50% 108%, rgb(22 196 168 / 0.05), transparent 60%);
+  }
+
+  #root {
+    position: relative;
+    z-index: 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-mist-50);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: rgb(69 224 198 / 0.28);
+    color: var(--color-mist-50);
+  }
+}

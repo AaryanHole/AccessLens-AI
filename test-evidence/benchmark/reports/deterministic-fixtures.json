@@ -1,0 +1,233 @@
+{
+  "fixture": "backend/app/scanner/deterministic_fixtures.html",
+  "note": "Synthetic fixtures for the complementary deterministic checks. These are not part of the frozen v1/v2 benchmark ground truth.",
+  "rules": {
+    "focusable-inside-hidden": {
+      "present": true,
+      "expected_positives": 5,
+      "detected_true_positives": 5,
+      "false_positives": [],
+      "false_negatives": [],
+      "unexpected": [],
+      "confirmed_findings": 1,
+      "manual_review_findings": 4,
+      "findings": [
+        {
+          "rule": "focusable-inside-hidden",
+          "target": "a href=#inside text=link inside aria-hidden",
+          "selector": "#focusable-inside-aria-hidden",
+          "target_id": "focusable-inside-aria-hidden",
+          "hiding_ancestor": "div aria-hidden=true",
+          "hiding_mechanism": "aria-hidden-true",
+          "hiding_ancestor_tag": "div",
+          "hiding_ancestor_attrs": {
+            "aria-hidden": "true"
+          },
+          "computed_style": {},
+          "node_inside_hidden": true,
+          "note": "The ancestor has aria-hidden=true."
+        },
+        {
+          "rule": "focusable-inside-hidden",
+          "target": "input",
+          "selector": "#focusable-inside-display-none",
+          "target_id": "focusable-inside-display-none",
+          "hiding_ancestor": "div",
+          "hiding_mechanism": "display-none",
+          "hiding_ancestor_tag": "div",
+          "hiding_ancestor_attrs": {
+            "class": "hidden-display",
+            "style": "display:none"
+          },
+          "computed_style": {},
+          "node_inside_hidden": true,
+          "note": "The ancestor has CSS display: none."
+        },
+        {
+          "rule": "focusable-inside-hidden",
+          "target": "button text=button inside visibility hidden",
+          "selector": "#focusable-inside-visibility-hidden",
+          "target_id": "focusable-inside-visibility-hidden",
+          "hiding_ancestor": "div",
+          "hiding_mechanism": "visibility-hidden",
+          "hiding_ancestor_tag": "div",
+          "hiding_ancestor_attrs": {
+            "class": "hidden-visibility",
+            "style": "visibility:hidden"
+          },
+          "computed_style": {},
+          "node_inside_hidden": true,
+          "note": "The ancestor has CSS visibility: hidden."
+        },
+        {
+          "rule": "focusable-inside-hidden",
+          "target": "textarea text=textarea inside hidden",
+          "selector": "#focusable-inside-hidden-attr",
+          "target_id": "focusable-inside-hidden-attr",
+          "hiding_ancestor": "div hidden",
+          "hiding_mechanism": "hidden-attribute",
+          "hiding_ancestor_tag": "div",
+          "hiding_ancestor_attrs": {
+            "hidden": ""
+          },
+          "computed_style": {},
+          "node_inside_hidden": true,
+          "note": "The ancestor has the HTML hidden attribute."
+        },
+        {
+          "rule": "focusable-inside-hidden",
+          "target": "select",
+          "selector": "#focusable-inside-nested-hidden",
+          "target_id": "focusable-inside-nested-hidden",
+          "hiding_ancestor": "div",
+          "hiding_mechanism": "display-none",
+          "hiding_ancestor_tag": "div",
+          "hiding_ancestor_attrs": {
+            "class": "hidden-display",
+            "style": "display:none"
+          },
+          "computed_style": {},
+          "node_inside_hidden": true,
+          "note": "The ancestor has CSS display: none."
+        }
+      ],
+      "confidence_tiers": [
+        "high"
+      ],
+      "manual_review_count": 4,
+      "evidence_bearing": true,
+      "metrics": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "aria-reference-target-exists": {
+      "present": true,
+      "expected_confirmed_positives": 6,
+      "detected_confirmed_true_positives": 6,
+      "low_confidence_unresolved": [
+        {
+          "selector": "ref-empty",
+          "attribute": "aria-labelledby",
+          "target_id": ""
+        }
+      ],
+      "manual_review_count": 2,
+      "false_positives": [],
+      "false_negatives": [],
+      "missed_low_confidence": 0,
+      "confirmed_findings": 5,
+      "manual_review_findings": 2,
+      "findings": [
+        {
+          "rule": "aria-reference-target-exists",
+          "referencing_element": "div#ref-host",
+          "referencing_id": "ref-host",
+          "selector": "#ref-host",
+          "attribute": "aria-labelledby",
+          "missing_target_id": "missing-labelledby",
+          "target_id_is_empty": false,
+          "element_present_but_not_rendered": false,
+          "confidence": "high",
+          "note": "No element with id='missing-labelledby' exists in the document."
+        },
+        {
+          "rule": "aria-reference-target-exists",
+          "referencing_element": "input#ref-input-missing",
+          "referencing_id": "ref-input-missing",
+          "selector": "#ref-input-missing",
+          "attribute": "aria-describedby",
+          "missing_target_id": "missing-describedby",
+          "target_id_is_empty": false,
+          "element_present_but_not_rendered": false,
+          "confidence": "high",
+          "note": "No element with id='missing-describedby' exists in the document."
+        },
+        {
+          "rule": "aria-reference-target-exists",
+          "referencing_element": "button#ref-button-missing",
+          "referencing_id": "ref-button-missing",
+          "selector": "#ref-button-missing",
+          "attribute": "aria-controls",
+          "missing_target_id": "missing-controls",
+          "target_id_is_empty": false,
+          "element_present_but_not_rendered": false,
+          "confidence": "high",
+          "note": "No element with id='missing-controls' exists in the document."
+        },
+        {
+          "rule": "aria-reference-target-exists",
+          "referencing_element": "div#ref-host-multi",
+          "referencing_id": "ref-host-multi",
+          "selector": "#ref-host-multi",
+          "attribute": "aria-labelledby",
+          "missing_target_id": "missing-one",
+          "target_id_is_empty": false,
+          "element_present_but_not_rendered": false,
+          "confidence": "high",
+          "note": "No element with id='missing-one' exists in the document."
+        },
+        {
+          "rule": "aria-reference-target-exists",
+          "referencing_element": "div#ref-host-multi",
+          "referencing_id": "ref-host-multi",
+          "selector": "#ref-host-multi",
+          "attribute": "aria-labelledby",
+          "missing_target_id": "missing-two",
+          "target_id_is_empty": false,
+          "element_present_but_not_rendered": false,
+          "confidence": "high",
+          "note": "No element with id='missing-two' exists in the document."
+        },
+        {
+          "rule": "aria-reference-target-exists",
+          "referencing_element": "div#ref-host-hidden-present",
+          "referencing_id": "ref-host-hidden-present",
+          "selector": "#ref-host-hidden-present",
+          "attribute": "aria-labelledby",
+          "missing_target_id": "present-but-hidden",
+          "target_id_is_empty": false,
+          "element_present_but_not_rendered": true,
+          "confidence": "medium",
+          "note": "An element with id='present-but-hidden' exists in the document but is not rendered."
+        },
+        {
+          "rule": "aria-reference-target-exists",
+          "referencing_element": "div#ref-empty",
+          "referencing_id": "ref-empty",
+          "selector": "#ref-empty",
+          "attribute": "aria-labelledby",
+          "missing_target_id": "",
+          "target_id_is_empty": true,
+          "element_present_but_not_rendered": false,
+          "confidence": "low",
+          "note": "The referenced ID value is empty; treat the relationship as unresolved."
+        }
+      ],
+      "confidence_tiers": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "evidence_bearing": true,
+      "metrics": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "total_findings": 12,
+  "triage_clusters": 12,
+  "manual_review_required": 6,
+  "all_evidence_bearing": true
+}

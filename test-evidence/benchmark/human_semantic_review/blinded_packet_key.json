@@ -1,0 +1,453 @@
+{
+  "packet_version": 1,
+  "items": {
+    "HSR-001": {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node": "btn-icon-only",
+      "patch_hash": "5b67c63e0c714c70edd8f86de0a911a5",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        }
+      ]
+    },
+    "HSR-002": {
+      "case_id": "buttons",
+      "rule_id": "input-button-name",
+      "node": "inp-submit-empty",
+      "patch_hash": "1c2a0ece5c8b0c7d647809935d87b4a7",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        }
+      ]
+    },
+    "HSR-003": {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node": "link-empty",
+      "patch_hash": "d0d246e0f52c229b7e643203c2c99605",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-004": {
+      "case_id": "names_aria",
+      "rule_id": "label-content-name-mismatch",
+      "node": "btn-name-mismatch",
+      "patch_hash": "f494961777babac93231faa36575f725",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-005": {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node": "img-no-alt",
+      "patch_hash": "e2e97d7ca19ca578175aa3a9995461c4",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-006": {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node": "inp-unlabeled",
+      "patch_hash": "7efc219c9f28a4579e7de3a3a4dad0d4",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        }
+      ]
+    },
+    "HSR-007": {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node": "inp-unlabeled",
+      "patch_hash": "aab92bba7830e80b36cea3ecd4830071",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-008": {
+      "case_id": "forms",
+      "rule_id": "select-name",
+      "node": "sel-unlabeled",
+      "patch_hash": "6992c829e3130046ca7b0faa1b62545c",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-009": {
+      "case_id": "keyboard",
+      "rule_id": "tabindex",
+      "node": "btn-tabindex",
+      "patch_hash": "e78d2fcfebff74f424a9ca995fd2dd41",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-010": {
+      "case_id": "contrast",
+      "rule_id": "color-contrast",
+      "node": "p-low",
+      "patch_hash": "66ecfb7e5a220e0518343135907d6938",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-011": {
+      "case_id": "multilingual_missing_lang",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "patch_hash": "5fe539dd27b720a10d6b6085d5e4a643",
+      "sources": [
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-012": {
+      "case_id": "p4-icon-action",
+      "rule_id": "button-name",
+      "node": "p4-search-icon",
+      "patch_hash": "6b2ad33cd10f8b7b141039f5dfec765d",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "context_aware"
+        }
+      ]
+    },
+    "HSR-013": {
+      "case_id": "p4-delete-label",
+      "rule_id": "label-content-name-mismatch",
+      "node": "p4-delete-item",
+      "patch_hash": "8920d07b7c146129edc56ccdd2229081",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-014": {
+      "case_id": "p4-install-link",
+      "rule_id": "link-name",
+      "node": "p4-install-link",
+      "patch_hash": "9d0732ef91ff8610b8e50a6c8e6fddcc",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-015": {
+      "case_id": "p4-contact-fields",
+      "rule_id": "label",
+      "node": "p4-email-input",
+      "patch_hash": "a0a529e443baa5189d68ae59bb8788a2",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "original"
+        }
+      ]
+    },
+    "HSR-016": {
+      "case_id": "p4-contact-fields",
+      "rule_id": "label",
+      "node": "p4-email-input",
+      "patch_hash": "160917ecf4dddc6b084f2271cc56b92a",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-017": {
+      "case_id": "p4-contact-fields",
+      "rule_id": "select-name",
+      "node": "p4-country-select",
+      "patch_hash": "cade962633ef08ee66c6f97dc867cacf",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-018": {
+      "case_id": "p4-revenue-image",
+      "rule_id": "image-alt",
+      "node": "p4-revenue-chart",
+      "patch_hash": "2fd7b27d9f5569daeae08025569214a5",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-019": {
+      "case_id": "p4-step-order",
+      "rule_id": "tabindex",
+      "node": "p4-second-step",
+      "patch_hash": "9a080998099879eeb2d1ab1578b191a8",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-020": {
+      "case_id": "p4-low-contrast-notice",
+      "rule_id": "color-contrast",
+      "node": "p4-low-contrast",
+      "patch_hash": "3cb454873a335332dbd3011094963347",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    },
+    "HSR-021": {
+      "case_id": "p4-missing-page-language",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "patch_hash": "74cd5c901b343af8e701d4ec0e7e9788",
+      "sources": [
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "original"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "context_aware"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase3c"
+        },
+        {
+          "report": "phase4-independent-comparison.json",
+          "pipeline": "phase4"
+        }
+      ]
+    }
+  }
+}

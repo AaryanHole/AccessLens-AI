@@ -1,0 +1,10 @@
+# Runtime dependencies, pinned to the versions installed and tested on 2026-12-05.
+# Python 3.11+ (verified here on 3.14.6). SQLite only; no external services.
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+sqlalchemy==2.1.10
+aiosqlite==0.22.1
+playwright==1.65.3
+httpx==0.29.0

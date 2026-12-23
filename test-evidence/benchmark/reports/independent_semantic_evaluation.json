@@ -1,0 +1,142 @@
+{
+  "description": "Independent semantic evaluation for Phase 3B. Checks whether repaired accessible names, labels, roles and relationships are actually appropriate, beyond just disappearance of an axe violation.",
+  "generated_at": "2026-12-16T15:46:00+00:00",
+  "note": "These expected outcomes are independently reviewed. Disappearance of an axe violation is not sufficient proof of semantic correctness.",
+  "evaluations": [
+    {
+      "case_id": "buttons",
+      "rule_id": "button-name",
+      "node": "btn-icon-only",
+      "repair_applied": "aria-label='Button'",
+      "expected_outcome": "acceptable",
+      "rationale": "The button has no visible text, only an SVG icon. Adding aria-label='Button' provides a programmatic name. While 'Button' is generic, it is better than no name. A more specific label like 'Search' would be ideal but requires human judgment about the icon's purpose.",
+      "semantic_correctness": "partially_acceptable",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "link-name",
+      "node": "link-empty",
+      "repair_applied": "aria-label='Help'",
+      "expected_outcome": "acceptable",
+      "rationale": "The link has an href='/help' and no visible text. Deriving the label from the href path ('Help') is reasonable when no better evidence is available. The label accurately describes the link's destination.",
+      "semantic_correctness": "acceptable",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "names_aria",
+      "rule_id": "label-content-name-mismatch",
+      "node": "btn-name-mismatch",
+      "repair_applied": "aria-label='Delete' (was 'Remove')",
+      "expected_outcome": "acceptable",
+      "rationale": "The visible text is 'Delete' but the accessible name was 'Remove'. WCAG 2.5.3 requires the accessible name to contain the visible text. Changing aria-label to 'Delete' makes the name match what the user sees. This is semantically correct.",
+      "semantic_correctness": "acceptable",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "images",
+      "rule_id": "image-alt",
+      "node": "img-no-alt",
+      "repair_applied": "alt=''",
+      "expected_outcome": "acceptable_with_caveat",
+      "rationale": "Adding an empty alt attribute marks the image as decorative. This is correct if the image is genuinely decorative (which the fixture suggests). However, if the image conveys information, empty alt would be wrong. The repair is semantically acceptable for decorative images but requires human verification.",
+      "semantic_correctness": "acceptable_with_caveat",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "label",
+      "node": "inp-unlabeled",
+      "repair_applied": "aria-label='Backup email' (old) or 'Inp unlabeled' (new)",
+      "expected_outcome": "acceptable_with_caveat",
+      "rationale": "Both repairs add an aria-label to an unlabeled input. The old pipeline derives the label from the name attribute ('backup_email' → 'Backup email'), which is more meaningful. The new pipeline uses the id ('inp-unlabeled' → 'Inp unlabeled'), which is less descriptive. Both are semantically valid but the old version is better.",
+      "semantic_correctness": "acceptable_with_caveat",
+      "improvement_over_no_repair": true,
+      "comparison_note": "Old pipeline produced a more meaningful label than the new context-aware pipeline for this case."
+    },
+    {
+      "case_id": "forms",
+      "rule_id": "select-name",
+      "node": "sel-unlabeled",
+      "repair_applied": "aria-label='Topic'",
+      "expected_outcome": "acceptable",
+      "rationale": "The select has name='topic'. Deriving 'Topic' from the name attribute is reasonable and semantically appropriate for a select control.",
+      "semantic_correctness": "acceptable",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "keyboard",
+      "rule_id": "tabindex",
+      "node": "btn-tabindex",
+      "repair_applied": "Removed tabindex='3'",
+      "expected_outcome": "acceptable",
+      "rationale": "Removing a positive tabindex restores the natural focus order. This is semantically correct and preserves the element's functionality.",
+      "semantic_correctness": "acceptable",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "contrast",
+      "rule_id": "color-contrast",
+      "node": "p-low",
+      "repair_applied": "CSS: color: #000000 !important",
+      "expected_outcome": "acceptable",
+      "rationale": "Changing low-contrast text to black on white provides sufficient contrast. This is semantically correct and preserves readability.",
+      "semantic_correctness": "acceptable",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "multilingual_missing_lang",
+      "rule_id": "html-has-lang",
+      "node": "html",
+      "repair_applied": "lang='en'",
+      "expected_outcome": "acceptable",
+      "rationale": "Adding lang='en' to the html element declares the page language. The benchmark confirms 'en' as the correct language. This is semantically correct.",
+      "semantic_correctness": "acceptable",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "buttons_icon_toggle",
+      "rule_id": "button-name",
+      "node": "btn-svg-only",
+      "repair_applied": "aria-label='Button'",
+      "expected_outcome": "acceptable",
+      "rationale": "The button contains only an SVG icon with no text. Adding aria-label provides a name. 'Button' is generic but better than no name.",
+      "semantic_correctness": "partially_acceptable",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "names_aria_label_content_substring",
+      "rule_id": "label-content-name-mismatch",
+      "node": "btn-reverse-fail",
+      "repair_applied": "aria-label changed to contain visible text",
+      "expected_outcome": "acceptable",
+      "rationale": "The visible text does not contain the accessible name and vice versa. The repair makes the name contain the visible text, satisfying WCAG 2.5.3.",
+      "semantic_correctness": "acceptable",
+      "improvement_over_no_repair": true
+    },
+    {
+      "case_id": "images_svg_and_longdesc",
+      "rule_id": "link-name",
+      "node": "link-with-image",
+      "repair_applied": "aria-label='More'",
+      "expected_outcome": "acceptable",
+      "rationale": "The link contains only an image with no alt text. Deriving 'More' from the href='/more' is reasonable when no better evidence is available.",
+      "semantic_correctness": "acceptable",
+      "improvement_over_no_repair": true
+    }
+  ],
+  "summary": {
+    "total_evaluations": 12,
+    "acceptable": 8,
+    "acceptable_with_caveat": 2,
+    "partially_acceptable": 2,
+    "unacceptable": 0,
+    "all_improve_over_no_repair": true
+  },
+  "limitations": [
+    "Evaluations are based on fixture markup, not rendered pages.",
+    "Some repairs use generic labels ('Button') when more specific labels would require human judgment.",
+    "The empty alt repair for images is correct only if the image is decorative.",
+    "Independent semantic review was performed by the implementation team, not by an external accessibility expert."
+  ]
+}

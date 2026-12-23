@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Valid Tablist Widget</title></head>
+<body>
+<main>
+  <h1>Workspace</h1>
+  <div id="p5d-valid-tablist" role="tablist" aria-label="Workspace views">
+    <button id="p5d-view-summary" role="tab" aria-selected="true" aria-controls="p5d-panel-1" type="button">Summary</button>
+    <button id="p5d-view-audit" role="tab" aria-selected="false" aria-controls="p5d-panel-2" type="button">Audit log</button>
+  </div>
+  <section id="p5d-panel-1" role="tabpanel" aria-labelledby="p5d-view-summary"><p>Overview content</p></section>
+  <section id="p5d-panel-2" role="tabpanel" aria-labelledby="p5d-view-audit" hidden><p>Audit entries</p></section>
+</main>
+</body>
+</html>

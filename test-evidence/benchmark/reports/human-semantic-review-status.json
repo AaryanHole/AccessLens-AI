@@ -1,0 +1,70 @@
+{
+  "status": "pending_no_completed_reviews",
+  "packet_items": 21,
+  "completed_review_rows": 0,
+  "reviewers": [],
+  "paired_items": 0,
+  "items_missing_second_review": [
+    "HSR-001",
+    "HSR-002",
+    "HSR-003",
+    "HSR-004",
+    "HSR-005",
+    "HSR-006",
+    "HSR-007",
+    "HSR-008",
+    "HSR-009",
+    "HSR-010",
+    "HSR-011",
+    "HSR-012",
+    "HSR-013",
+    "HSR-014",
+    "HSR-015",
+    "HSR-016",
+    "HSR-017",
+    "HSR-018",
+    "HSR-019",
+    "HSR-020",
+    "HSR-021"
+  ],
+  "overall_agreement": {
+    "agree": 0,
+    "total": 0,
+    "rate": null
+  },
+  "cohens_kappa_accept_vs_not_accept": null,
+  "dimension_agreement": {
+    "usefulness": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    },
+    "accessible_name_quality": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    },
+    "preservation": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    },
+    "aria_correctness": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    },
+    "regression_risk": {
+      "agree": 0,
+      "total": 0,
+      "rate": null
+    }
+  },
+  "disagreements_requiring_adjudication": [],
+  "validation_errors": [],
+  "note": "No human semantic validation is claimed until at least two independent reviewers complete every item. Automated semantic heuristics are stored separately and are not human judgements.",
+  "packet_built_from": [
+    "benchmark\\reports\\phase4-comparison.json",
+    "benchmark\\reports\\phase4-independent-comparison.json"
+  ]
+}

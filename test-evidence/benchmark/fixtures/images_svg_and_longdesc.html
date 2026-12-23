@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Images: SVG and long descriptions</title>
+</head>
+<body>
+<h1>Images: SVG images and long descriptions</h1>
+<svg id="svg-titled" width="100" height="100" viewBox="0 0 100 100" role="img" aria-labelledby="svg-title">
+  <title id="svg-title">Quarterly sales chart</title>
+  <desc>Bar chart of Q1 to Q4 sales.</desc>
+  <rect width="100" height="100"/>
+</svg>
+
+<img id="img-describedby" src="chart.png" alt="Sales chart" aria-describedby="chart-desc">
+<p id="chart-desc">This chart shows quarterly sales from Q1 to Q4.</p>
+
+<a id="link-with-image" href="/more">
+  <img src="info.png" width="16" height="16">
+</a>
+
+<button id="img-button">
+  <img src="search.png" alt="Search" width="16" height="16">
+</button>
+</body>
+</html>

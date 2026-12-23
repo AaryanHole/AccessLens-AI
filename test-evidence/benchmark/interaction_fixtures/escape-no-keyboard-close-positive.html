@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Interaction fixture</title></head><body>
+<button id="open" aria-haspopup="dialog" aria-controls="dlg">Open</button>
+<div id="dlg" role="dialog" aria-label="Dialog" style="display:none">
+  <div id="fake-close" role="button">Close</div>
+</div>
+<script>
+document.getElementById('open').addEventListener('click', function () {
+  document.getElementById('dlg').style.display = 'block';
+});
+document.getElementById('fake-close').addEventListener('click', function () {
+  document.getElementById('dlg').style.display = 'none';
+  document.getElementById('open').focus();
+});
+</script>
+</body></html>
