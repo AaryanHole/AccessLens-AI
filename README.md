@@ -44,7 +44,7 @@ AccessLens AI closes the loop with a local-first, evidence-driven pipeline:
 
 - **SSRF-Protected Page Scanner:** Single-page scanning with 4-gate URL guard (syntax, DNS/IP canonicalization, per-request network guard, final URL validation), isolated Playwright contexts, and service workers blocked.
 - **Built-in Demo Fixtures:** Local HTML demo fixtures (`source/backend/app/fixtures/demos/`) for safe testing without external network access (`01-low-contrast`, `02-unlabeled-form`, `03-keyboard-trap`, `04-heading-structure`, accessible counterparts, and `smoke.html`).
-- **Deterministic Offline AI Rulebook (`NullProvider`):** Explains and generates repairs for supported rules with zero API keys and zero external network calls.
+- **Deterministic Offline AI Rulebook (`NullProvider`):** Explains and generates repairs for supported rules with zero external AI API keys and zero external network calls (scanning externally hosted websites still requires network access to those websites; built-in demo fixtures work fully offline).
 - **Optional Google Gemini Integration:** When explicitly configured, uses `gemini-2.5-flash` (configurable) with strict validators, timeouts, and daily call limits.
 - **AI Repair Studio:** Deduplicated patch generation keyed by `target_selector`, attribute/subtree conflict detection, and safe refusal when DOM evidence is insufficient.
 - **Independent Repair Sandbox:** Reconstructs captured pages locally, applies patches only to the sandbox copy, and verifies `axe-core` plus semantic/DOM preservation checks before reporting results.
@@ -90,11 +90,11 @@ AccessLens AI closes the loop with a local-first, evidence-driven pipeline:
 ## 6. Prerequisites & Required Versions
 
 - **Python `3.11+`** (pinned dependencies tested on Python `3.14.6` on `2026-12-05`)
-- **Node.js `18+` & `npm`** (Vite `8.4.1`, React `19.3.1`, TypeScript `7.0.2`)
+- **Node.js `22.12+` or a supported newer LTS release, & `npm`** (consistent with Vite `8.4.1`, React `19.3.1`, TypeScript `7.0.2`)
 - **Playwright Chromium** (~130 MB download via `playwright install chromium`)
 - **Git** (optional, for version control)
 - **No external database server required** (uses local SQLite)
-- **No API key required** for default offline mode
+- **No API key required** for default offline rulebook mode (network access is only needed to install dependencies, use optional Gemini, or scan externally hosted websites)
 
 ---
 
@@ -103,11 +103,15 @@ AccessLens AI closes the loop with a local-first, evidence-driven pipeline:
 All commands below assume your working directory is `source/` inside this submission folder (`C:\AccessLensAI_Devpost_Submission\source`).
 
 ### Automated Setup (Windows PowerShell)
-The repository includes a safe, re-runnable setup script that sets up the backend virtualenv, installs Python packages (including a fallback for Windows Application Control if SQLAlchemy's C extension is blocked), installs Playwright Chromium, creates `.env` from `.env.example`, and installs frontend packages:
+The repository includes a safe, re-runnable setup script that sets up **both** the backend and frontend: it creates `backend/.venv`, upgrades `pip`, installs `backend/requirements.txt` and `backend/requirements-dev.txt` (including a pure-Python fallback if Windows Application Control blocks SQLAlchemy's C extension), installs Playwright Chromium, creates `.env` from `.env.example` if missing, and runs `npm ci` (or `npm install` if no lockfile exists) inside `frontend/`:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/setup.ps1
 ```
+
+*(Note: `scripts/setup.ps1` does not copy `frontend/.env.example` to `frontend/.env`; that file is optional because `VITE_API_BASE_URL` defaults to `/api/v1`.)*
+
+If you use `scripts/setup.ps1`, you can skip Sections 8 and 9 unless you want to customize `.env` or override `VITE_API_BASE_URL`.
 
 ### Manual Backend Setup
 
@@ -140,13 +144,13 @@ python -m playwright install chromium
 
 ## 8. Frontend Installation
 
-From `source/frontend/`:
+Skip this section if you already ran `scripts/setup.ps1`. Otherwise, from `source/frontend/`:
 
 ```bash
-# Reproducible install using package-lock.json
+# Reproducible install using package-lock.json (matches scripts/setup.ps1)
 npm ci
 
-# Or standard install
+# Or standard install (only if package-lock.json is absent)
 npm install
 ```
 
@@ -211,7 +215,7 @@ All backend settings use the `ACCESSLENS_` prefix to prevent ambient `HOST`/`POR
 ### AI Configuration (Offline vs. Optional Gemini)
 
 - **Offline Deterministic Rulebook (Default):**  
-  With `ACCESSLENS_AI_PROVIDER=null` (or when `ACCESSLENS_GEMINI_API_KEY` is empty), AccessLens AI runs completely offline using its deterministic rulebook (`NullProvider`). No API key and no network connection are required for supported rules.
+  With `ACCESSLENS_AI_PROVIDER=null` (or when `ACCESSLENS_GEMINI_API_KEY` is empty), AccessLens AI runs its explanation and repair rulebook locally using `NullProvider`. No external AI API key or network connection is required for supported rules. However, **scanning externally hosted websites still requires network access to those target websites** (built-in local demo fixtures can be scanned completely offline).
 - **Core Functionality Independence:**  
   Scanning, explaining supported findings, generating deterministic repairs, sandbox verification, and Manual Review do **not** depend on Gemini availability.
 - **Optional Google Gemini:**  
@@ -269,19 +273,22 @@ npm run dev
 
 In production mode, FastAPI serves **both** the API and the built frontend (`frontend/dist`) from `http://127.0.0.1:8000`, and arbitrary URL scanning is **disabled by default** (`ACCESSLENS_ENV=production`) unless `ACCESSLENS_ALLOW_ARBITRARY_URL_SCANS=true` is explicitly set.
 
-**Windows PowerShell:**
+**Windows PowerShell (recommended):**
+Use `scripts/start_prod.ps1`, which creates `.env` from `.env.example` if missing, builds `frontend/dist` if `index.html` is absent, sets `ACCESSLENS_ENV=production`, and starts Uvicorn:
 ```powershell
 cd source
 powershell -ExecutionPolicy Bypass -File scripts/start_prod.ps1
 ```
 
-**Manual production build + start (from `source/`):**
+**macOS / Linux (Bash/Zsh):**
+Build the frontend first (if `frontend/dist/index.html` is not yet built), then set `ACCESSLENS_ENV=production` inline when starting Uvicorn from `source/`:
 ```bash
-cd frontend
+cd source/frontend
 npm run build
 cd ..
 ACCESSLENS_ENV=production backend/.venv/bin/python -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000
 ```
+*(Or export it for the shell session: `export ACCESSLENS_ENV=production` before running `uvicorn`.)*
 
 For non-loopback hosting, `ACCESSLENS_API_TOKEN` **must** be set; otherwise the backend refuses to start by design.
 
@@ -375,7 +382,7 @@ npm run build
 - **Automated coverage boundary:** `axe-core 4.14.1` plus deterministic semantic checks cover only a subset of WCAG 2.1/2.2 A/AA criteria. Complex keyboard, screen-reader, and UX judgments require Manual Review.
 - **Internal scoring metric:** The **AccessLens Health Score** is an internal progress metric, not a formal WCAG conformance statement or certification.
 - **Responsible AI & evidence grounding:**
-  - Default mode is 100% offline and deterministic (`NullProvider`).
+  - Default mode uses the local deterministic rulebook (`NullProvider`) with no external AI API or network connection required for supported rules; scanning externally hosted websites requires network access to those websites.
   - Optional Gemini calls are strictly bounded by timeout, daily call limit, and response validators.
   - AccessLens AI refuses to fabricate missing DOM evidence (such as inventing form labels or meaningful alt text) and routes ambiguous/unsafe findings to **Manual Review**.
-- **Verification note for this submission package:** Because this submission folder (`C:\AccessLensAI_Devpost_Submission`) intentionally excludes `backend/.venv`, `frontend/node_modules`, and runtime databases to remain clean and portable, running the full app or test suite from this folder requires first running `scripts/setup.ps1` (or the manual install steps in Sections 7–8).
+- **Verification note for this submission package:** Because this submission folder (`C:\AccessLensAI_Devpost_Submission`) intentionally excludes `backend/.venv`, `frontend/node_modules`, and runtime databases to remain clean and portable, live installation and runtime startup testing have not been executed inside this clean folder; running the app or test suite from this folder requires first running `scripts/setup.ps1` (or the manual install steps in Sections 7–8).
